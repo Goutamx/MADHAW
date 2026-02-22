@@ -81,7 +81,6 @@
   .card-title{font-family:'Fredoka One',cursive;font-size:1.25rem;margin-bottom:14px;display:flex;align-items:center;gap:8px}
   .card-title .title-icon{font-size:1.5rem}
 
-  /* COUNTDOWN */
   .countdown-top-message{text-align:center;font-family:'Fredoka One',cursive;font-size:1.3rem;margin-bottom:16px;padding:14px 18px;border-radius:var(--radius-sm);background:linear-gradient(135deg,#fef3c7,#fde68a);border:2px dashed #f59e0b;color:#92400e}
   .countdown-top-message .days-num{font-size:1.8rem;color:var(--accent-red);display:inline-block;animation:pulse 1.5s ease-in-out infinite}
   @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
@@ -97,21 +96,17 @@
   .plain-cal-day .pcd-weekday{font-size:0.55rem;font-weight:700;opacity:0.7}
   .plain-cal-day .pcd-label{font-size:0.48rem;font-weight:800;line-height:1.1;margin-top:1px;text-transform:uppercase}
 
-  /* Past days - dull/grey */
   .plain-cal-day.pcd-past{background:#f0f0f0;color:#b0b0b0;border-color:#e0e0e0}
   .plain-cal-day.pcd-past .pcd-num{color:#c0c0c0}
   .plain-cal-day.pcd-past .pcd-label{color:#aaa}
 
-  /* Today - yellow shade with star */
   .plain-cal-day.pcd-today{background:linear-gradient(135deg,#fef9c3,#fde68a,#fcd34d);color:#78350f;border-color:#f59e0b;box-shadow:0 0 20px rgba(245,158,11,0.5);animation:glowToday 2s ease-in-out infinite;z-index:2}
   @keyframes glowToday{0%,100%{box-shadow:0 0 15px rgba(245,158,11,0.35)}50%{box-shadow:0 0 30px rgba(245,158,11,0.7)}}
   .plain-cal-day.pcd-today::after{content:'⭐';position:absolute;top:-6px;right:-4px;font-size:0.9rem;filter:drop-shadow(0 1px 3px rgba(0,0,0,0.25));animation:starPulse 2s ease-in-out infinite}
   @keyframes starPulse{0%,100%{transform:scale(1) rotate(0deg)}50%{transform:scale(1.2) rotate(15deg)}}
 
-  /* Future normal days - plain white */
   .plain-cal-day.pcd-future{background:#ffffff;color:var(--text-dark);border-color:#e5e7eb}
 
-  /* Exam days - colorful backgrounds */
   .plain-cal-day.pcd-exam{border-width:3px}
   .plain-cal-day.pcd-exam-sst{background:linear-gradient(135deg,#dbeafe,#bfdbfe);border-color:#3b82f6}
   .plain-cal-day.pcd-exam-sst .pcd-label{color:#1e40af}
@@ -128,16 +123,12 @@
   .plain-cal-day.pcd-exam-gk{background:linear-gradient(135deg,#fef9c3,#fef08a);border-color:#eab308}
   .plain-cal-day.pcd-exam-gk .pcd-label{color:#854d0e}
 
-  /* Past exam days - muted version */
   .plain-cal-day.pcd-past.pcd-exam{opacity:0.6}
-
-  /* Today + exam combo */
   .plain-cal-day.pcd-today.pcd-exam{background:linear-gradient(135deg,#fef9c3,#fde68a);border-color:#f59e0b!important}
 
   .day-counter-badge{position:absolute;top:2px;left:2px;background:var(--accent-purple);color:white;font-family:'Fredoka One',cursive;font-size:0.45rem;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center}
   .plain-cal-day.pcd-past .day-counter-badge{background:#ccc}
 
-  /* DATESHEET */
   .datesheet-table{width:100%;border-collapse:separate;border-spacing:0 6px;margin-top:16px}
   .datesheet-table th{font-family:'Fredoka One',cursive;font-size:0.85rem;color:var(--accent-purple);text-align:left;padding:8px 12px;border-bottom:3px dashed #e5e7eb}
   .datesheet-table td{padding:10px 12px;font-weight:600;font-size:0.9rem;border-radius:10px}
@@ -162,17 +153,12 @@
   .badge-leave{background:#f3f4f6;color:#6b7280}
   .badge-sunday{background:#fce7f3;color:#be185d}
 
-  /* TIMETABLE */
   .streak-display{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:var(--radius-sm);background:linear-gradient(135deg,#fef3c7,#fed7aa);border:2px dashed var(--accent-orange);margin-bottom:14px;font-family:'Fredoka One',cursive;font-size:1.1rem;color:#9a3412}
   .streak-fire{font-size:1.5rem;animation:fireWiggle 1s ease-in-out infinite}
   @keyframes fireWiggle{0%,100%{transform:rotate(0deg) scale(1)}25%{transform:rotate(-5deg) scale(1.1)}75%{transform:rotate(5deg) scale(1.1)}}
   .streak-num{font-size:1.6rem;color:var(--accent-red)}
 
-  .streak-rule-info{
-    text-align:center;font-size:0.78rem;font-weight:700;color:var(--text-light);
-    margin-bottom:14px;padding:8px 14px;border-radius:var(--radius-sm);
-    background:#f0f9ff;border:2px solid #bae6fd;
-  }
+  .streak-rule-info{text-align:center;font-size:0.78rem;font-weight:700;color:var(--text-light);margin-bottom:14px;padding:8px 14px;border-radius:var(--radius-sm);background:#f0f9ff;border:2px solid #bae6fd}
   .streak-rule-info .rule-highlight{color:var(--accent-purple);font-weight:800}
 
   .timetable-list{display:flex;flex-direction:column;gap:8px}
@@ -193,12 +179,7 @@
   .tt-sticker{font-size:1.4rem;opacity:0;transition:all 0.3s ease;transform:scale(0)}
   .timetable-item.checked .tt-sticker{opacity:1;transform:scale(1)}
 
-  .tt-delete-btn{
-    width:28px;height:28px;border-radius:8px;border:none;
-    background:#fee2e2;color:var(--accent-red);font-size:0.85rem;
-    cursor:pointer;display:flex;align-items:center;justify-content:center;
-    transition:all 0.2s ease;opacity:0;flex-shrink:0;
-  }
+  .tt-delete-btn{width:28px;height:28px;border-radius:8px;border:none;background:#fee2e2;color:var(--accent-red);font-size:0.85rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s ease;opacity:0;flex-shrink:0}
   .timetable-item:hover .tt-delete-btn{opacity:1}
   .tt-delete-btn:hover{background:var(--accent-red);color:white;transform:scale(1.1)}
 
@@ -206,104 +187,46 @@
   .all-done-banner.show{display:block}
   @keyframes celebrateAllDone{0%{transform:scale(0.8);opacity:0}50%{transform:scale(1.05)}100%{transform:scale(1);opacity:1}}
 
-  /* ADD SESSION FORM */
-  .add-session-area{
-    margin-top:16px;padding:16px;border-radius:var(--radius-sm);
-    background:linear-gradient(135deg,#f0f9ff,#eff6ff);
-    border:2px dashed #93c5fd;
-  }
-
-  .add-session-title{
-    font-family:'Fredoka One',cursive;font-size:0.95rem;color:var(--accent-blue);
-    margin-bottom:10px;display:flex;align-items:center;gap:6px;
-  }
-
+  .add-session-area{margin-top:16px;padding:16px;border-radius:var(--radius-sm);background:linear-gradient(135deg,#f0f9ff,#eff6ff);border:2px dashed #93c5fd}
+  .add-session-title{font-family:'Fredoka One',cursive;font-size:0.95rem;color:var(--accent-blue);margin-bottom:10px;display:flex;align-items:center;gap:6px}
   .add-session-form{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end}
-
   .add-session-field{display:flex;flex-direction:column;gap:3px}
   .add-session-field label{font-size:0.7rem;font-weight:700;color:var(--text-light);text-transform:uppercase;letter-spacing:0.3px}
-  .add-session-field input{
-    padding:8px 12px;border:3px solid #e5e7eb;border-radius:10px;
-    font-family:'Nunito',sans-serif;font-size:0.85rem;font-weight:600;
-    outline:none;transition:border-color 0.3s ease;
-  }
+  .add-session-field input{padding:8px 12px;border:3px solid #e5e7eb;border-radius:10px;font-family:'Nunito',sans-serif;font-size:0.85rem;font-weight:600;outline:none;transition:border-color 0.3s ease}
   .add-session-field input:focus{border-color:var(--accent-purple)}
   .add-session-field input.field-name{width:160px}
   .add-session-field input.field-time{width:130px}
-
-  .add-session-btn{
-    padding:8px 18px;border:none;border-radius:10px;
-    background:linear-gradient(135deg,var(--accent-green),#10b981);
-    color:white;font-family:'Fredoka One',cursive;font-size:0.9rem;
-    cursor:pointer;transition:all 0.2s ease;height:38px;
-  }
+  .add-session-btn{padding:8px 18px;border:none;border-radius:10px;background:linear-gradient(135deg,var(--accent-green),#10b981);color:white;font-family:'Fredoka One',cursive;font-size:0.9rem;cursor:pointer;transition:all 0.2s ease;height:38px}
   .add-session-btn:hover{transform:scale(1.05);box-shadow:0 4px 15px rgba(52,211,153,0.4)}
 
-  .min-streak-setting{
-    margin-top:12px;display:flex;align-items:center;gap:8px;
-    justify-content:center;flex-wrap:wrap;
-  }
+  .min-streak-setting{margin-top:12px;display:flex;align-items:center;gap:8px;justify-content:center;flex-wrap:wrap}
   .min-streak-setting label{font-size:0.8rem;font-weight:700;color:var(--text-dark)}
-  .min-streak-select{
-    padding:5px 10px;border:3px solid #e5e7eb;border-radius:8px;
-    font-family:'Nunito',sans-serif;font-size:0.85rem;font-weight:700;
-    outline:none;cursor:pointer;background:white;color:var(--accent-purple);
-    transition:border-color 0.3s ease;
-  }
+  .min-streak-select{padding:5px 10px;border:3px solid #e5e7eb;border-radius:8px;font-family:'Nunito',sans-serif;font-size:0.85rem;font-weight:700;outline:none;cursor:pointer;background:white;color:var(--accent-purple);transition:border-color 0.3s ease}
   .min-streak-select:focus{border-color:var(--accent-purple)}
   .min-streak-hint{font-size:0.7rem;color:var(--text-light);font-weight:600;text-align:center;margin-top:4px}
 
-  /* EDIT MODE */
-  .edit-session-overlay{
-    position:fixed;top:0;left:0;right:0;bottom:0;
-    background:rgba(0,0,0,0.4);z-index:500;
-    display:flex;align-items:center;justify-content:center;
-    animation:fadeIn 0.2s ease;
-  }
-  .edit-session-modal{
-    background:white;border-radius:var(--radius);padding:28px;
-    box-shadow:0 20px 60px rgba(0,0,0,0.2);max-width:400px;width:90%;
-    animation:popIn 0.3s ease;
-  }
+  .edit-session-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.4);z-index:500;display:flex;align-items:center;justify-content:center;animation:fadeIn 0.2s ease}
+  .edit-session-modal{background:white;border-radius:var(--radius);padding:28px;box-shadow:0 20px 60px rgba(0,0,0,0.2);max-width:400px;width:90%;animation:popIn 0.3s ease}
   @keyframes popIn{from{transform:scale(0.85);opacity:0}to{transform:scale(1);opacity:1}}
-
   .edit-modal-title{font-family:'Fredoka One',cursive;font-size:1.2rem;color:var(--accent-purple);margin-bottom:16px;text-align:center}
   .edit-modal-field{margin-bottom:12px}
   .edit-modal-field label{display:block;font-size:0.75rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:3px}
-  .edit-modal-field input{
-    width:100%;padding:10px 14px;border:3px solid #e5e7eb;border-radius:10px;
-    font-family:'Nunito',sans-serif;font-size:0.9rem;font-weight:600;outline:none;
-    transition:border-color 0.3s ease;
-  }
+  .edit-modal-field input{width:100%;padding:10px 14px;border:3px solid #e5e7eb;border-radius:10px;font-family:'Nunito',sans-serif;font-size:0.9rem;font-weight:600;outline:none;transition:border-color 0.3s ease}
   .edit-modal-field input:focus{border-color:var(--accent-purple)}
   .edit-modal-buttons{display:flex;gap:10px;margin-top:18px}
-  .edit-modal-btn{
-    flex:1;padding:10px;border:none;border-radius:10px;
-    font-family:'Fredoka One',cursive;font-size:0.95rem;cursor:pointer;
-    transition:all 0.2s ease;
-  }
+  .edit-modal-btn{flex:1;padding:10px;border:none;border-radius:10px;font-family:'Fredoka One',cursive;font-size:0.95rem;cursor:pointer;transition:all 0.2s ease}
   .edit-modal-btn.save-btn{background:linear-gradient(135deg,var(--accent-green),#10b981);color:white}
   .edit-modal-btn.save-btn:hover{transform:scale(1.03);box-shadow:0 4px 15px rgba(52,211,153,0.4)}
   .edit-modal-btn.cancel-btn{background:#f3f4f6;color:var(--text-dark)}
   .edit-modal-btn.cancel-btn:hover{background:#e5e7eb}
 
-  .tt-edit-btn{
-    width:28px;height:28px;border-radius:8px;border:none;
-    background:#ede9fe;color:var(--accent-purple);font-size:0.85rem;
-    cursor:pointer;display:flex;align-items:center;justify-content:center;
-    transition:all 0.2s ease;opacity:0;flex-shrink:0;
-  }
+  .tt-edit-btn{width:28px;height:28px;border-radius:8px;border:none;background:#ede9fe;color:var(--accent-purple);font-size:0.85rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s ease;opacity:0;flex-shrink:0}
   .timetable-item:hover .tt-edit-btn{opacity:1}
   .tt-edit-btn:hover{background:var(--accent-purple);color:white;transform:scale(1.1)}
 
-  /* Session count display */
-  .session-count-display{
-    text-align:center;font-size:0.75rem;font-weight:700;color:var(--text-light);
-    margin-bottom:10px;padding:6px 12px;border-radius:8px;background:#f3f4f6;
-  }
+  .session-count-display{text-align:center;font-size:0.75rem;font-weight:700;color:var(--text-light);margin-bottom:10px;padding:6px 12px;border-radius:8px;background:#f3f4f6}
   .session-count-display span{color:var(--accent-purple);font-weight:800}
 
-  /* SYLLABUS */
   .syllabus-container{max-width:900px;margin:0 auto}
   .syllabus-progress-bar{background:#e5e7eb;border-radius:20px;height:24px;overflow:hidden;margin-bottom:20px;position:relative;border:2px solid #d1d5db}
   .syllabus-progress-fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#34d399,#10b981,#059669);transition:width 0.5s ease;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;min-width:40px}
@@ -349,7 +272,6 @@
   .syllabus-subject.border-gk{border-color:#fde68a}
   .syllabus-subject.border-drawing{border-color:#fda4af}
 
-  /* TODO */
   .todo-board{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   .todo-column{background:var(--bg-card);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow-soft);border:3px solid transparent;min-height:350px;display:flex;flex-direction:column}
   .todo-column.today-col{border-color:#93c5fd;background:linear-gradient(180deg,#eff6ff,#fff)}
@@ -400,333 +322,151 @@
   .stat-value{font-family:'Fredoka One',cursive;font-size:1.6rem;color:var(--accent-purple)}
   .stat-label{font-size:0.7rem;font-weight:700;color:var(--text-light);text-transform:uppercase;letter-spacing:0.5px}
 
+  .badges-card{border-top:5px solid #fbbf24 !important}
+  .badges-container{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+  .badge-item{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;border:3px solid #e5e7eb;background:#f9fafb;transition:all 0.3s ease;position:relative;cursor:default}
+  .badge-item.earned{background:linear-gradient(135deg,#fef3c7,#fde68a);border-color:#f59e0b;animation:badgeShine 2s ease-in-out infinite;cursor:pointer}
+  .badge-item.earned:hover{transform:scale(1.15) rotate(5deg)}
+  .badge-item:not(.earned){filter:grayscale(1);opacity:0.4}
+  .badge-tooltip{position:absolute;bottom:-32px;left:50%;transform:translateX(-50%);background:#1f2937;color:white;padding:5px 10px;border-radius:8px;font-size:0.65rem;font-family:'Nunito',sans-serif;font-weight:700;white-space:nowrap;opacity:0;transition:opacity 0.2s ease;pointer-events:none;z-index:10}
+  .badge-item:hover .badge-tooltip{opacity:1}
+  @keyframes badgeShine{0%,100%{box-shadow:0 0 8px rgba(251,191,36,0.3)}50%{box-shadow:0 0 20px rgba(251,191,36,0.6)}}
+  .badge-earned-count{text-align:center;font-size:0.8rem;font-weight:700;color:var(--text-light);margin-top:12px}
+  .badge-earned-count span{color:var(--accent-purple);font-weight:800}
+
+  .xp-container{background:linear-gradient(135deg,#7c3aed,#ec4899);border-radius:var(--radius);padding:16px 20px;margin-bottom:20px;color:white;display:flex;align-items:center;gap:15px;box-shadow:0 4px 20px rgba(124,58,237,0.3)}
+  .xp-level{width:55px;height:55px;border-radius:50%;background:white;display:flex;align-items:center;justify-content:center;font-family:'Fredoka One',cursive;font-size:1.4rem;color:#7c3aed;border:4px solid #fbbf24;flex-shrink:0;box-shadow:0 4px 15px rgba(0,0,0,0.2)}
+  .xp-info{flex:1}
+  .xp-title{font-family:'Fredoka One',cursive;font-size:1.05rem;margin-bottom:6px;text-shadow:0 2px 4px rgba(0,0,0,0.2)}
+  .xp-bar{background:rgba(255,255,255,0.3);border-radius:10px;height:14px;overflow:hidden;box-shadow:inset 0 2px 4px rgba(0,0,0,0.1)}
+  .xp-fill{height:100%;background:linear-gradient(90deg,#fbbf24,#f59e0b);border-radius:10px;transition:width 0.5s ease;position:relative}
+  .xp-fill::after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.3),transparent);animation:xpShimmer 2s ease-in-out infinite}
+  @keyframes xpShimmer{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+  .xp-text{font-size:0.8rem;margin-top:5px;opacity:0.95;font-weight:600}
+
+  .floating-heart{position:fixed;pointer-events:none;z-index:9999;font-size:1.3rem;animation:heartFloat 1s ease-out forwards}
+  @keyframes heartFloat{0%{opacity:1;transform:translateY(0) scale(1) rotate(0deg)}100%{opacity:0;transform:translateY(-100px) scale(0.5) rotate(20deg)}}
+
   .confetti-piece{position:fixed;z-index:9999;pointer-events:none}
   @keyframes confettiFall{0%{transform:translateY(-100vh) rotate(0deg);opacity:1}100%{transform:translateY(100vh) rotate(720deg);opacity:0}}
+
+  .toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--accent-green),#10b981);color:white;padding:12px 24px;border-radius:var(--radius-sm);font-family:'Fredoka One',cursive;font-size:0.95rem;box-shadow:0 4px 20px rgba(0,0,0,0.2);z-index:9999;animation:toastIn 0.3s ease}
+  .toast.error{background:linear-gradient(135deg,var(--accent-red),#dc2626)}
+  @keyframes toastIn{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+
+  .daily-popup-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.6);z-index:10000;display:flex;align-items:center;justify-content:center;animation:fadeIn 0.3s ease}
+  .daily-popup{background:white;border-radius:28px;padding:35px 45px;text-align:center;box-shadow:0 25px 80px rgba(0,0,0,0.3);animation:popupBounce 0.5s ease;border:4px solid #fbbf24;max-width:380px;width:90%}
+  .daily-popup-emoji{font-size:5rem;display:block;margin-bottom:15px;animation:popupEmojiWiggle 2s ease-in-out infinite}
+  @keyframes popupEmojiWiggle{0%,100%{transform:rotate(0deg) scale(1)}25%{transform:rotate(-5deg) scale(1.05)}75%{transform:rotate(5deg) scale(1.05)}}
+  .daily-popup-title{font-family:'Fredoka One',cursive;font-size:1.5rem;color:var(--accent-purple);margin-bottom:10px}
+  .daily-popup-text{font-size:1rem;color:var(--text-light);font-weight:600;margin-bottom:20px;line-height:1.5}
+  .daily-popup-btn{background:linear-gradient(135deg,#7c3aed,#ec4899);color:white;border:none;padding:14px 35px;border-radius:30px;font-family:'Fredoka One',cursive;font-size:1.1rem;cursor:pointer;transition:all 0.3s ease;box-shadow:0 4px 20px rgba(124,58,237,0.4)}
+  .daily-popup-btn:hover{transform:scale(1.05);box-shadow:0 6px 25px rgba(124,58,237,0.5)}
+  @keyframes popupBounce{0%{transform:scale(0);opacity:0}60%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+  .level-up-popup{background:linear-gradient(135deg,#fef3c7,#fde68a);border-color:#f59e0b}
+  .level-up-popup .daily-popup-title{color:#92400e}
 
   .mobile-menu-btn{display:none;position:fixed;top:14px;left:14px;z-index:200;width:44px;height:44px;border-radius:50%;border:3px solid var(--accent-purple);background:white;font-size:1.3rem;cursor:pointer;box-shadow:var(--shadow-soft);transition:all 0.3s ease;align-items:center;justify-content:center}
   .mobile-menu-btn:hover{background:var(--accent-purple);color:white}
 
-  /* Toast notification */
-  .toast{
-    position:fixed;bottom:30px;left:50%;transform:translateX(-50%);
-    background:linear-gradient(135deg,var(--accent-green),#10b981);
-    color:white;padding:12px 24px;border-radius:var(--radius-sm);
-    font-family:'Fredoka One',cursive;font-size:0.95rem;
-    box-shadow:0 4px 20px rgba(0,0,0,0.2);z-index:9999;
-    animation:toastIn 0.3s ease;
-  }
-  .toast.error{background:linear-gradient(135deg,var(--accent-red),#dc2626)}
-  @keyframes toastIn{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+  .chat-widget{position:fixed;bottom:20px;right:20px;z-index:1000}
+  .chat-toggle{cursor:pointer;position:relative;transition:transform 0.3s ease;filter:drop-shadow(0 8px 25px rgba(0,0,0,0.15))}
+  .chat-toggle:hover{transform:scale(1.1)}
+  .chat-toggle:active{transform:scale(0.95)}
+  .chat-notification{position:absolute;top:-8px;right:-8px;background:linear-gradient(135deg,#ff6b9d,#ec4899);color:white;width:26px;height:26px;border-radius:50%;display:none;align-items:center;justify-content:center;font-family:'Fredoka One',cursive;font-size:0.8rem;border:3px solid white;animation:notificationPulse 2s ease-in-out infinite;z-index:5}
+  @keyframes notificationPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+  .panda-emotion-container{width:100px;height:100px;position:relative;display:flex;align-items:center;justify-content:center}
+  .panda-emoji{font-size:5rem;display:inline-block;position:relative;z-index:2}
+  .panda-extras{position:absolute;font-size:1.5rem;z-index:1;pointer-events:none}
+  .panda-happy .panda-emoji{animation:happyBounce 1s ease-in-out infinite}
+  @keyframes happyBounce{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+  .panda-happy .sparkle1{top:5px;left:10px;animation:sparkle 1.5s ease-in-out infinite}
+  .panda-happy .sparkle2{top:0;right:15px;animation:sparkle 1.5s ease-in-out infinite 0.5s}
+  .panda-happy .sparkle3{bottom:15px;right:5px;animation:sparkle 1.5s ease-in-out infinite 1s}
+  @keyframes sparkle{0%,100%{opacity:1;transform:scale(1) rotate(0deg)}50%{opacity:0.5;transform:scale(1.4) rotate(180deg)}}
+  .panda-waving .panda-emoji{animation:wavingPanda 0.8s ease-in-out infinite}
+  @keyframes wavingPanda{0%,100%{transform:rotate(0deg)}25%{transform:rotate(-15deg)}75%{transform:rotate(15deg)}}
+  .panda-waving .hand{top:10px;right:-5px;font-size:2.5rem;animation:handWave 0.5s ease-in-out infinite}
+  @keyframes handWave{0%,100%{transform:rotate(0deg)}50%{transform:rotate(40deg)}}
+  .panda-love .panda-emoji{animation:lovePulse 1s ease-in-out infinite}
+  @keyframes lovePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+  .panda-love .heart1{top:-5px;left:5px;animation:heartFloatAnim 1.5s ease-in-out infinite;color:#ff6b9d}
+  .panda-love .heart2{top:5px;right:0;animation:heartFloatAnim 1.5s ease-in-out infinite 0.3s;color:#ec4899}
+  .panda-love .heart3{bottom:10px;left:0;animation:heartFloatAnim 1.5s ease-in-out infinite 0.6s;color:#f43f5e}
+  .panda-love .heart4{bottom:5px;right:5px;animation:heartFloatAnim 1.5s ease-in-out infinite 0.9s;color:#ff6b9d}
+  @keyframes heartFloatAnim{0%,100%{transform:translateY(0) scale(1);opacity:1}50%{transform:translateY(-18px) scale(1.3);opacity:0.7}}
+  .panda-excited .panda-emoji{animation:excitedJump 0.4s ease-in-out infinite}
+  @keyframes excitedJump{0%,100%{transform:translateY(0) scale(1) rotate(-5deg)}50%{transform:translateY(-25px) scale(1.15) rotate(5deg)}}
+  .panda-excited .star1{top:-10px;left:5px;animation:starSpin 1s linear infinite;color:#fbbf24}
+  .panda-excited .star2{top:-5px;right:0;animation:starSpin 1s linear infinite 0.25s;color:#f59e0b}
+  .panda-excited .star3{bottom:5px;left:-5px;animation:starSpin 1s linear infinite 0.5s;color:#fbbf24}
+  .panda-excited .star4{bottom:10px;right:-5px;animation:starSpin 1s linear infinite 0.75s;color:#f59e0b}
+  @keyframes starSpin{0%{transform:rotate(0deg) scale(1)}50%{transform:rotate(180deg) scale(1.4)}100%{transform:rotate(360deg) scale(1)}}
+  .panda-thinking .panda-emoji{animation:thinkingTilt 2s ease-in-out infinite}
+  @keyframes thinkingTilt{0%,100%{transform:rotate(0deg)}50%{transform:rotate(12deg)}}
+  .panda-thinking .thought{top:-15px;right:-10px;font-size:2.2rem;animation:thoughtPulse 2s ease-in-out infinite}
+  .panda-thinking .dots{top:25px;right:30px;font-size:1rem;animation:dotsAppear 1.5s ease-in-out infinite;color:#6b7280}
+  @keyframes thoughtPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+  @keyframes dotsAppear{0%,100%{opacity:0.3}50%{opacity:1}}
+  .panda-sleepy .panda-emoji{animation:sleepyBreath 3s ease-in-out infinite;filter:brightness(0.95)}
+  @keyframes sleepyBreath{0%,100%{transform:scale(1) rotate(-5deg)}50%{transform:scale(1.05) rotate(-5deg)}}
+  .panda-sleepy .zzz1{top:-15px;right:0;animation:zzzFloat 2s ease-in-out infinite;font-size:1.6rem}
+  .panda-sleepy .zzz2{top:-5px;right:-15px;animation:zzzFloat 2s ease-in-out infinite 0.5s;font-size:1.3rem;opacity:0.7}
+  .panda-sleepy .zzz3{top:10px;right:-25px;animation:zzzFloat 2s ease-in-out infinite 1s;font-size:1rem;opacity:0.5}
+  @keyframes zzzFloat{0%,100%{transform:translateY(0) translateX(0);opacity:1}50%{transform:translateY(-12px) translateX(8px);opacity:0.4}}
+  .panda-celebrating .panda-emoji{animation:celebrateJump 0.5s ease-in-out infinite}
+  @keyframes celebrateJump{0%,100%{transform:translateY(0) rotate(0deg)}25%{transform:translateY(-18px) rotate(-12deg)}75%{transform:translateY(-18px) rotate(12deg)}}
+  .panda-celebrating .confetti1{top:-15px;left:10px;animation:confettiPop 1s ease-in-out infinite}
+  .panda-celebrating .confetti2{top:-10px;right:15px;animation:confettiPop 1s ease-in-out infinite 0.2s}
+  .panda-celebrating .confetti3{top:5px;left:0;animation:confettiPop 1s ease-in-out infinite 0.4s}
+  .panda-celebrating .confetti4{top:0;right:0;animation:confettiPop 1s ease-in-out infinite 0.6s}
+  .panda-celebrating .party{bottom:5px;right:-10px;font-size:2rem;animation:partyWiggle 0.5s ease-in-out infinite}
+  @keyframes confettiPop{0%{transform:translateY(0) rotate(0deg);opacity:1}100%{transform:translateY(60px) rotate(360deg);opacity:0}}
+  @keyframes partyWiggle{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
 
-  /* ============================================
-     NEW FEATURES - MASCOT, BADGES, XP, HEARTS, POPUP
-     ============================================ */
-
-  /* 1. MASCOT HELPER */
-  .mascot-helper {
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    font-size: 3.5rem;
-    cursor: pointer;
-    animation: mascotBounce 2s ease-in-out infinite;
-    filter: drop-shadow(0 4px 15px rgba(0,0,0,0.2));
-    z-index: 50;
-    transition: transform 0.3s ease;
-  }
-  .mascot-helper:hover {
-    transform: scale(1.2) rotate(10deg);
-    animation: none;
-  }
-  .mascot-speech {
-    position: fixed;
-    bottom: 95px;
-    right: 20px;
-    background: white;
-    padding: 14px 18px;
-    border-radius: 20px;
-    border: 3px solid #fbbf24;
-    font-family: 'Fredoka One', cursive;
-    font-size: 0.9rem;
-    max-width: 220px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
-    z-index: 50;
-    animation: speechPop 0.3s ease;
-    text-align: center;
-    color: var(--text-dark);
-  }
-  .mascot-speech::after {
-    content: '';
-    position: absolute;
-    bottom: -12px;
-    right: 35px;
-    border-left: 12px solid transparent;
-    border-right: 12px solid transparent;
-    border-top: 12px solid white;
-  }
-  .mascot-speech::before {
-    content: '';
-    position: absolute;
-    bottom: -16px;
-    right: 33px;
-    border-left: 14px solid transparent;
-    border-right: 14px solid transparent;
-    border-top: 14px solid #fbbf24;
-  }
-  @keyframes mascotBounce {
-    0%, 100% { transform: translateY(0) rotate(0deg); }
-    25% { transform: translateY(-8px) rotate(-3deg); }
-    75% { transform: translateY(-8px) rotate(3deg); }
-  }
-  @keyframes speechPop {
-    from { opacity: 0; transform: scale(0.8) translateY(10px); }
-    to { opacity: 1; transform: scale(1) translateY(0); }
-  }
-
-  /* 2. ACHIEVEMENT BADGES */
-  .badges-card {
-    border-top: 5px solid #fbbf24 !important;
-  }
-  .badges-container {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    justify-content: center;
-    margin-top: 10px;
-  }
-  .badge-item {
-    width: 52px;
-    height: 52px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.6rem;
-    border: 3px solid #e5e7eb;
-    background: #f9fafb;
-    transition: all 0.3s ease;
-    position: relative;
-    cursor: default;
-  }
-  .badge-item.earned {
-    background: linear-gradient(135deg, #fef3c7, #fde68a);
-    border-color: #f59e0b;
-    animation: badgeShine 2s ease-in-out infinite;
-    cursor: pointer;
-  }
-  .badge-item.earned:hover {
-    transform: scale(1.15) rotate(5deg);
-  }
-  .badge-item:not(.earned) {
-    filter: grayscale(1);
-    opacity: 0.4;
-  }
-  .badge-tooltip {
-    position: absolute;
-    bottom: -32px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #1f2937;
-    color: white;
-    padding: 5px 10px;
-    border-radius: 8px;
-    font-size: 0.65rem;
-    font-family: 'Nunito', sans-serif;
-    font-weight: 700;
-    white-space: nowrap;
-    opacity: 0;
-    transition: opacity 0.2s ease;
-    pointer-events: none;
-    z-index: 10;
-  }
-  .badge-item:hover .badge-tooltip {
-    opacity: 1;
-  }
-  @keyframes badgeShine {
-    0%, 100% { box-shadow: 0 0 8px rgba(251, 191, 36, 0.3); }
-    50% { box-shadow: 0 0 20px rgba(251, 191, 36, 0.6); }
-  }
-  .badge-earned-count {
-    text-align: center;
-    font-size: 0.8rem;
-    font-weight: 700;
-    color: var(--text-light);
-    margin-top: 12px;
-  }
-  .badge-earned-count span {
-    color: var(--accent-purple);
-    font-weight: 800;
-  }
-
-  /* 3. XP PROGRESS BAR */
-  .xp-container {
-    background: linear-gradient(135deg, #7c3aed, #ec4899);
-    border-radius: var(--radius);
-    padding: 16px 20px;
-    margin-bottom: 20px;
-    color: white;
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    box-shadow: 0 4px 20px rgba(124, 58, 237, 0.3);
-  }
-  .xp-level {
-    width: 55px;
-    height: 55px;
-    border-radius: 50%;
-    background: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-family: 'Fredoka One', cursive;
-    font-size: 1.4rem;
-    color: #7c3aed;
-    border: 4px solid #fbbf24;
-    flex-shrink: 0;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-  }
-  .xp-info {
-    flex: 1;
-  }
-  .xp-title {
-    font-family: 'Fredoka One', cursive;
-    font-size: 1.05rem;
-    margin-bottom: 6px;
-    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
-  }
-  .xp-bar {
-    background: rgba(255,255,255,0.3);
-    border-radius: 10px;
-    height: 14px;
-    overflow: hidden;
-    box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
-  }
-  .xp-fill {
-    height: 100%;
-    background: linear-gradient(90deg, #fbbf24, #f59e0b);
-    border-radius: 10px;
-    transition: width 0.5s ease;
-    position: relative;
-  }
-  .xp-fill::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
-    animation: xpShimmer 2s ease-in-out infinite;
-  }
-  @keyframes xpShimmer {
-    0% { transform: translateX(-100%); }
-    100% { transform: translateX(100%); }
-  }
-  .xp-text {
-    font-size: 0.8rem;
-    margin-top: 5px;
-    opacity: 0.95;
-    font-weight: 600;
-  }
-
-  /* 7. FLOATING HEARTS */
-  .floating-heart {
-    position: fixed;
-    pointer-events: none;
-    z-index: 9999;
-    font-size: 1.3rem;
-    animation: heartFloat 1s ease-out forwards;
-  }
-  @keyframes heartFloat {
-    0% {
-      opacity: 1;
-      transform: translateY(0) scale(1) rotate(0deg);
-    }
-    100% {
-      opacity: 0;
-      transform: translateY(-100px) scale(0.5) rotate(20deg);
-    }
-  }
-
-  /* 8. DAILY MOTIVATIONAL POPUP */
-  .daily-popup-overlay {
-    position: fixed;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: rgba(0, 0, 0, 0.6);
-    z-index: 10000;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    animation: fadeIn 0.3s ease;
-  }
-  .daily-popup {
-    background: white;
-    border-radius: 28px;
-    padding: 35px 45px;
-    text-align: center;
-    box-shadow: 0 25px 80px rgba(0,0,0,0.3);
-    animation: popupBounce 0.5s ease;
-    border: 4px solid #fbbf24;
-    max-width: 380px;
-    width: 90%;
-  }
-  .daily-popup-emoji {
-    font-size: 5rem;
-    display: block;
-    margin-bottom: 15px;
-    animation: popupEmojiWiggle 2s ease-in-out infinite;
-  }
-  @keyframes popupEmojiWiggle {
-    0%, 100% { transform: rotate(0deg) scale(1); }
-    25% { transform: rotate(-5deg) scale(1.05); }
-    75% { transform: rotate(5deg) scale(1.05); }
-  }
-  .daily-popup-title {
-    font-family: 'Fredoka One', cursive;
-    font-size: 1.5rem;
-    color: var(--accent-purple);
-    margin-bottom: 10px;
-  }
-  .daily-popup-text {
-    font-size: 1rem;
-    color: var(--text-light);
-    font-weight: 600;
-    margin-bottom: 20px;
-    line-height: 1.5;
-  }
-  .daily-popup-btn {
-    background: linear-gradient(135deg, #7c3aed, #ec4899);
-    color: white;
-    border: none;
-    padding: 14px 35px;
-    border-radius: 30px;
-    font-family: 'Fredoka One', cursive;
-    font-size: 1.1rem;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    box-shadow: 0 4px 20px rgba(124, 58, 237, 0.4);
-  }
-  .daily-popup-btn:hover {
-    transform: scale(1.05);
-    box-shadow: 0 6px 25px rgba(124, 58, 237, 0.5);
-  }
-  @keyframes popupBounce {
-    0% { transform: scale(0); opacity: 0; }
-    60% { transform: scale(1.1); }
-    100% { transform: scale(1); opacity: 1; }
-  }
-
-  /* Level up celebration */
-  .level-up-popup {
-    background: linear-gradient(135deg, #fef3c7, #fde68a);
-    border-color: #f59e0b;
-  }
-  .level-up-popup .daily-popup-title {
-    color: #92400e;
-  }
+  .chat-window{position:absolute;bottom:115px;right:0;width:360px;height:520px;background:white;border-radius:24px;box-shadow:0 15px 50px rgba(0,0,0,0.2);display:flex;flex-direction:column;overflow:hidden;animation:chatSlideUp 0.3s ease;border:4px solid #7c3aed}
+  @keyframes chatSlideUp{from{opacity:0;transform:translateY(20px) scale(0.95)}to{opacity:1;transform:translateY(0) scale(1)}}
+  .chat-header{background:linear-gradient(135deg,#7c3aed,#ec4899);color:white;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+  .chat-header-left{display:flex;align-items:center;gap:12px}
+  .chat-panda-avatar{font-size:2.2rem;width:50px;height:50px;background:white;border-radius:50%;display:flex;align-items:center;justify-content:center;border:3px solid rgba(255,255,255,0.5)}
+  .chat-header-info{display:flex;flex-direction:column;gap:2px}
+  .chat-header-name{font-family:'Fredoka One',cursive;font-size:1.15rem}
+  .chat-header-status{font-size:0.75rem;opacity:0.9;font-weight:600}
+  .chat-header-actions{display:flex;gap:8px}
+  .chat-header-btn{width:32px;height:32px;background:rgba(255,255,255,0.2);border:none;border-radius:50%;color:white;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s ease}
+  .chat-header-btn:hover{background:rgba(255,255,255,0.35);transform:scale(1.1)}
+  .chat-messages{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:14px;background:linear-gradient(180deg,#fef9ef 0%,#ffffff 100%)}
+  .chat-message{display:flex;gap:10px;animation:messageSlideIn 0.3s ease}
+  @keyframes messageSlideIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  .chat-message.user{flex-direction:row-reverse}
+  .chat-message-avatar{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;background:linear-gradient(135deg,#e0e7ff,#ddd6fe);border:2px solid #7c3aed}
+  .chat-message.user .chat-message-avatar{background:linear-gradient(135deg,#fce7f3,#fbcfe8);border-color:#ec4899}
+  .chat-message-bubble{max-width:72%;display:flex;flex-direction:column;gap:4px}
+  .chat-message-text{background:white;padding:12px 16px;border-radius:20px 20px 20px 6px;font-size:0.9rem;line-height:1.5;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,0.06);border:2px solid #f3f4f6;white-space:pre-line}
+  .chat-message.user .chat-message-text{background:linear-gradient(135deg,#7c3aed,#6d28d9);color:white;border-radius:20px 20px 6px 20px;border-color:#7c3aed}
+  .chat-message-time{font-size:0.65rem;color:#9ca3af;padding:0 10px;font-weight:600}
+  .chat-message.user .chat-message-time{text-align:right}
+  .chat-typing{display:flex;gap:10px;align-items:center}
+  .chat-typing-avatar{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;background:linear-gradient(135deg,#e0e7ff,#ddd6fe);border:2px solid #7c3aed}
+  .chat-typing-dots{background:white;padding:14px 18px;border-radius:20px;box-shadow:0 2px 10px rgba(0,0,0,0.06);border:2px solid #f3f4f6;display:flex;gap:5px}
+  .typing-dot{width:9px;height:9px;background:#9ca3af;border-radius:50%;animation:typingBounce 1.4s ease-in-out infinite}
+  .typing-dot:nth-child(2){animation-delay:0.2s}
+  .typing-dot:nth-child(3){animation-delay:0.4s}
+  @keyframes typingBounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-10px)}}
+  .chat-quick-replies{padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px;background:white;border-top:2px solid #f3f4f6;flex-shrink:0}
+  .quick-reply-btn{padding:8px 14px;background:linear-gradient(135deg,#eff6ff,#e0e7ff);border:2px solid #7c3aed;border-radius:20px;font-family:'Nunito',sans-serif;font-size:0.78rem;font-weight:700;color:#5b21b6;cursor:pointer;transition:all 0.2s ease}
+  .quick-reply-btn:hover{background:linear-gradient(135deg,#7c3aed,#6d28d9);color:white;transform:scale(1.05)}
+  .chat-input-area{padding:14px 16px;background:white;border-top:2px solid #f3f4f6;display:flex;gap:10px;align-items:center;flex-shrink:0}
+  .chat-input{flex:1;padding:12px 16px;border:3px solid #e5e7eb;border-radius:25px;font-family:'Nunito',sans-serif;font-size:0.9rem;font-weight:600;outline:none;transition:border-color 0.3s ease}
+  .chat-input:focus{border-color:#7c3aed}
+  .chat-send-btn{width:45px;height:45px;background:linear-gradient(135deg,#7c3aed,#6d28d9);border:none;border-radius:50%;color:white;font-size:1.2rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s ease;flex-shrink:0}
+  .chat-send-btn:hover{transform:scale(1.1);box-shadow:0 5px 20px rgba(124,58,237,0.4)}
+  .chat-send-btn:active{transform:scale(0.95)}
+  .send-icon{display:block;transform:translateX(2px)}
+  #timerBadge{background:linear-gradient(135deg,#34d399,#10b981);color:white;padding:4px 10px;border-radius:15px;font-size:0.7rem;font-weight:700;display:flex;align-items:center;gap:5px;margin-top:4px;animation:timerPulse 2s ease-in-out infinite}
+  @keyframes timerPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.85;transform:scale(1.02)}}
+  #timerBadge.paused{background:linear-gradient(135deg,#fbbf24,#f59e0b);animation:pausedPulse 1s ease-in-out infinite}
+  @keyframes pausedPulse{0%,100%{opacity:1}50%{opacity:0.6}}
 
   @media(max-width:900px){
     .mobile-menu-btn{display:flex}
@@ -740,10 +480,12 @@
     .plain-cal-day .pcd-num{font-size:0.95rem}
     .add-session-form{flex-direction:column}
     .add-session-field input.field-name,.add-session-field input.field-time{width:100%}
-    .mascot-helper{font-size:2.8rem;bottom:15px;right:15px}
-    .mascot-speech{bottom:80px;right:10px;max-width:180px;font-size:0.8rem;padding:10px 14px}
     .xp-container{flex-direction:column;text-align:center;gap:10px}
     .xp-level{width:50px;height:50px;font-size:1.2rem}
+    .chat-widget{bottom:15px;right:15px}
+    .panda-emotion-container{width:85px;height:85px}
+    .panda-emoji{font-size:4rem}
+    .chat-window{width:calc(100vw - 30px);max-width:360px;height:70vh;max-height:520px;right:-10px}
   }
   @media(max-width:480px){
     .home-grid{grid-template-columns:1fr}
@@ -751,6 +493,8 @@
     .plain-cal-grid{grid-template-columns:repeat(3,1fr)}
     .badges-container{gap:8px}
     .badge-item{width:44px;height:44px;font-size:1.3rem}
+    .chat-window{bottom:100px;width:calc(100vw - 20px);height:65vh}
+    .quick-reply-btn{font-size:0.7rem;padding:6px 10px}
   }
 </style>
 </head>
@@ -780,12 +524,8 @@
   </aside>
 
   <main class="main-content">
-
-    <!-- HOME -->
     <div class="page-section active" id="page-home">
       <div class="home-header"><span class="wave-emoji">👋</span><h1>Exam Sprint 2026</h1><p id="homeSubtitle">Let's crush it today! 💪</p></div>
-      
-      <!-- XP BAR -->
       <div class="xp-container">
         <div class="xp-level" id="xpLevel">1</div>
         <div class="xp-info">
@@ -794,7 +534,6 @@
           <div class="xp-text"><span id="xpCurrent">0</span> / <span id="xpNeeded">100</span> XP to next level</div>
         </div>
       </div>
-      
       <div class="motivation-banner"><span class="motto-emoji">🌟</span><span class="motto-text" id="mottoText">Loading...</span></div>
       <div class="quick-stats">
         <div class="stat-card"><span class="stat-emoji">📅</span><div class="stat-value" id="statDaysLeft">-</div><div class="stat-label">Days to 1st Exam</div></div>
@@ -803,14 +542,11 @@
         <div class="stat-card"><span class="stat-emoji">📝</span><div class="stat-value" id="statTodos">0</div><div class="stat-label">To-Dos</div></div>
         <div class="stat-card"><span class="stat-emoji">📋</span><div class="stat-value" id="statSyllabus">0%</div><div class="stat-label">Syllabus Done</div></div>
       </div>
-      
-      <!-- BADGES CARD -->
       <div class="card badges-card" style="margin-bottom:20px">
         <div class="card-title"><span class="title-icon">🏅</span> My Badges</div>
         <div class="badges-container" id="badgesContainer"></div>
         <div class="badge-earned-count" id="badgeEarnedCount">0 of 8 badges earned</div>
       </div>
-      
       <div class="home-grid">
         <div class="card card-pink" onclick="navigateTo('countdown')" style="cursor:pointer"><div class="card-title"><span class="title-icon">📅</span> Countdown</div><div id="miniCountdown" style="text-align:center;font-family:'Fredoka One',cursive;font-size:1rem;color:var(--accent-red)">Loading...</div></div>
         <div class="card card-blue" onclick="navigateTo('timetable')" style="cursor:pointer"><div class="card-title"><span class="title-icon">📚</span> Today's Study</div><div id="miniTimetable" style="text-align:center;font-family:'Fredoka One',cursive;font-size:1rem;color:var(--accent-blue)">Loading...</div></div>
@@ -820,7 +556,6 @@
       </div>
     </div>
 
-    <!-- COUNTDOWN -->
     <div class="page-section" id="page-countdown">
       <div class="card card-orange" style="max-width:800px;margin:0 auto">
         <div class="card-title"><span class="title-icon">📅</span> Exam Countdown Calendar</div>
@@ -830,7 +565,6 @@
       </div>
     </div>
 
-    <!-- DATESHEET -->
     <div class="page-section" id="page-datesheet">
       <div style="max-width:900px;margin:0 auto">
         <div class="card card-red">
@@ -840,47 +574,36 @@
       </div>
     </div>
 
-    <!-- TIMETABLE -->
     <div class="page-section" id="page-timetable">
-      <div class="card card-green" style="max-width:650px;margin:0 auto">
-        <div class="card-title"><span class="title-icon">📚</span> Daily Timetable Checklist</div>
-        <div class="streak-display"><span class="streak-fire">🔥</span> Streak: <span class="streak-num" id="streakNum">0</span> days <span class="streak-fire">🔥</span></div>
-        <div class="streak-rule-info" id="streakRuleInfo">
-          ✨ Complete at least <span class="rule-highlight" id="minCheckDisplay">2</span> sessions to keep your streak! ✨
-        </div>
-        <div class="session-count-display">📋 Total Sessions: <span id="sessionCountNum">0</span></div>
-        <div class="timetable-list" id="timetableList"></div>
-        <div class="all-done-banner" id="allDoneBanner">🎉 ALL DONE! You're a SUPERSTAR! 🌟🎊</div>
-
-        <!-- Add Session -->
-        <div class="add-session-area">
-          <div class="add-session-title">➕ Add New Session</div>
-          <div class="add-session-form">
-            <div class="add-session-field">
-              <label>Session Name</label>
-              <input type="text" class="field-name" id="newSessionName" placeholder="e.g. Night Revision" onkeydown="if(event.key==='Enter')addCustomSession()">
-            </div>
-            <div class="add-session-field">
-              <label>Time</label>
-              <input type="text" class="field-time" id="newSessionTime" placeholder="e.g. 9:00 – 10:00" onkeydown="if(event.key==='Enter')addCustomSession()">
-            </div>
-            <button class="add-session-btn" onclick="addCustomSession()">+ Add</button>
-          </div>
-          <div class="min-streak-setting">
-            <label>🎯 Min sessions for streak:</label>
-            <select class="min-streak-select" id="minStreakSelect" onchange="changeMinStreak()">
-              <option value="1">1</option>
-              <option value="2" selected>2</option>
-              <option value="3">3</option>
-              <option value="4">4</option>
-            </select>
-          </div>
-          <div class="min-streak-hint">Complete this many (or more) sessions in a day to keep your streak going!</div>
-        </div>
+  <div class="card card-green" style="max-width:650px;margin:0 auto">
+    <div class="card-title"><span class="title-icon">📚</span> Daily Timetable Checklist</div>
+    <div class="streak-display"><span class="streak-fire">🔥</span> Streak: <span class="streak-num" id="streakNum">0</span> days <span class="streak-fire">🔥</span></div>
+    <div class="streak-rule-info" id="streakRuleInfo">✨ Complete at least <span class="rule-highlight" id="minCheckDisplay">2</span> sessions to keep your streak! ✨</div>
+    <div class="session-count-display">📋 Total Sessions: <span id="sessionCountNum">0</span></div>
+    <div class="timetable-list" id="timetableList"></div>
+    <div class="all-done-banner" id="allDoneBanner">🎉 ALL DONE! You're a SUPERSTAR! 🌟🎊</div>
+    <div class="add-session-area">
+      <div class="add-session-title">➕ Add New Session</div>
+      <div class="add-session-form">
+        <div class="add-session-field"><label>Session Name</label><input type="text" class="field-name" id="newSessionName" placeholder="e.g. Night Revision" onkeydown="if(event.key==='Enter')addCustomSession()"></div>
+        <div class="add-session-field"><label>Time</label><input type="text" class="field-time" id="newSessionTime" placeholder="e.g. 9:00 – 10:00" onkeydown="if(event.key==='Enter')addCustomSession()"></div>
+        <button class="add-session-btn" onclick="addCustomSession()">+ Add</button>
       </div>
+      <div class="min-streak-setting">
+        <label>🎯 Min sessions for streak:</label>
+        <select class="min-streak-select" id="minStreakSelect" onchange="changeMinStreak()">
+          <option value="2" selected>2 (Minimum)</option>
+          <option value="3">3</option>
+          <option value="4">4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+        </select>
+      </div>
+      <div class="min-streak-hint">⚠️ Minimum is 2 sessions. You can increase but not decrease below 2!</div>
     </div>
+  </div>
+</div>
 
-    <!-- SYLLABUS -->
     <div class="page-section" id="page-syllabus">
       <div class="syllabus-container">
         <div style="text-align:center;margin-bottom:24px"><h2 style="font-family:'Fredoka One',cursive;font-size:2rem;color:var(--accent-purple)">📋 Syllabus Tracker</h2><p style="color:var(--text-light);font-weight:600">Check off topics as you study them! 🎯</p></div>
@@ -890,7 +613,6 @@
       </div>
     </div>
 
-    <!-- TODO -->
     <div class="page-section" id="page-todo">
       <div style="text-align:center;margin-bottom:20px"><h2 style="font-family:'Fredoka One',cursive;font-size:1.7rem;color:var(--accent-purple)">📝 To-Do Board</h2><p style="color:var(--text-light);font-weight:600">Add tasks, check them off, move between columns!</p></div>
       <div class="todo-board">
@@ -906,28 +628,18 @@
         </div>
       </div>
     </div>
-
   </main>
 </div>
 
-<!-- EDIT MODAL -->
 <div class="edit-session-overlay" id="editOverlay" style="display:none" onclick="if(event.target===this)closeEditModal()">
   <div class="edit-session-modal">
     <div class="edit-modal-title">✏️ Edit Session</div>
     <div class="edit-modal-field"><label>Session Name</label><input type="text" id="editName" onkeydown="if(event.key==='Enter')saveEditSession()"></div>
     <div class="edit-modal-field"><label>Time</label><input type="text" id="editTime" onkeydown="if(event.key==='Enter')saveEditSession()"></div>
-    <div class="edit-modal-buttons">
-      <button class="edit-modal-btn cancel-btn" onclick="closeEditModal()">Cancel</button>
-      <button class="edit-modal-btn save-btn" onclick="saveEditSession()">💾 Save</button>
-    </div>
+    <div class="edit-modal-buttons"><button class="edit-modal-btn cancel-btn" onclick="closeEditModal()">Cancel</button><button class="edit-modal-btn save-btn" onclick="saveEditSession()">💾 Save</button></div>
   </div>
 </div>
 
-<!-- MASCOT HELPER -->
-<div class="mascot-helper" id="mascotHelper" onclick="mascotSpeak()">🐼</div>
-<div class="mascot-speech" id="mascotSpeech" style="display:none"></div>
-
-<!-- DAILY POPUP (will be shown by JS) -->
 <div class="daily-popup-overlay" id="dailyPopupOverlay" style="display:none">
   <div class="daily-popup" id="dailyPopup">
     <span class="daily-popup-emoji" id="dailyPopupEmoji">🌞</span>
@@ -937,9 +649,51 @@
   </div>
 </div>
 
+<div class="chat-widget" id="chatWidget">
+  <div class="chat-toggle" id="chatToggle" onclick="toggleChat()">
+    <div class="panda-emotion-container panda-happy" id="pandaContainer">
+      <span class="panda-extras sparkle1">✨</span>
+      <span class="panda-extras sparkle2">✨</span>
+      <span class="panda-extras sparkle3">⭐</span>
+      <span class="panda-emoji">🐼</span>
+    </div>
+    <div class="chat-notification" id="chatNotification">1</div>
+  </div>
+
+  <div class="chat-window" id="chatWindow" style="display:none;">
+    <div class="chat-header">
+      <div class="chat-header-left">
+        <div class="chat-panda-avatar">🐼</div>
+        <div class="chat-header-info">
+          <div class="chat-header-name">Pandy</div>
+          <div class="chat-header-status" id="chatStatus">Online</div>
+        </div>
+      </div>
+      <div class="chat-header-actions">
+        <button class="chat-header-btn" onclick="minimizeChat()" title="Minimize">─</button>
+        <button class="chat-header-btn" onclick="toggleChat()" title="Close">✕</button>
+      </div>
+    </div>
+    <div class="chat-messages" id="chatMessages"></div>
+    <div class="chat-quick-replies" id="chatQuickReplies">
+      <button class="quick-reply-btn" onclick="sendQuickReply('My stats')">📊 Stats</button>
+      <button class="quick-reply-btn" onclick="sendQuickReply('Next exam')">📅 Exam</button>
+      <button class="quick-reply-btn" onclick="sendQuickReply('Study tip')">💡 Tips</button>
+      <button class="quick-reply-btn" onclick="sendQuickReply('Motivate me')">🔥 Motivate</button>
+      <button class="quick-reply-btn" onclick="sendQuickReply('Tell joke')">😂 Joke</button>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" class="chat-input" id="chatInput" placeholder="Type a message..." onkeydown="if(event.key==='Enter')sendMessage()">
+      <button class="chat-send-btn" onclick="sendMessage()"><span class="send-icon">➤</span></button>
+    </div>
+  </div>
+</div>
+
 <script>
-// ============================================================
-const DATESHEET=[
+// ============================================
+// DATESHEET FROM FIRST CODE
+// ============================================
+const DATESHEET = [
   {date:'2026-03-05',day:'Thursday',subject:'SST',type:'exam',emoji:'🌍',badge:'badge-sst',colorClass:'pcd-exam-sst'},
   {date:'2026-03-06',day:'Friday',subject:'PREP LEAVE',type:'leave',emoji:'📖',badge:'badge-leave',colorClass:'pcd-leave'},
   {date:'2026-03-07',day:'Saturday',subject:'Hindi',type:'exam',emoji:'🇮🇳',badge:'badge-hindi',colorClass:'pcd-exam-hindi'},
@@ -955,10 +709,14 @@ const DATESHEET=[
   {date:'2026-03-17',day:'Tuesday',subject:'G.K., Drawing',type:'exam',emoji:'🎨',badge:'badge-gk',colorClass:'pcd-exam-gk'},
 ];
 
-// Extended calendar: from Feb 22 to last exam (March 17)
-const FIRST_EXAM='2026-03-05',CAL_START='2026-02-22',CAL_END='2026-03-17';
+const FIRST_EXAM = '2026-03-05';
+const CAL_START = '2026-02-22';
+const CAL_END = '2026-03-17';
 
-const SYLLABUS_DATA=[
+// ============================================
+// SYLLABUS FROM FIRST CODE
+// ============================================
+const SYLLABUS_DATA = [
   {id:'sst',name:'SST (Social Studies)',emoji:'🌍',borderClass:'border-sst',examDate:'2026-03-05',sections:[{title:'📖 Lessons',items:['Lesson 12','Lesson 13','Lesson 14','Lesson 15','Lesson 16','Lesson 17','Lesson 18','Lesson 19']}]},
   {id:'hindi1',name:'Hindi (Literature)',emoji:'🇮🇳',borderClass:'border-hindi',examDate:'2026-03-07',sections:[{title:'📖 पाठ (Lessons)',items:['पाठ 11','पाठ 12','पाठ 13','पाठ 14','पाठ 15','पाठ 16']}]},
   {id:'hindi_grammar',name:'Hindi (Grammar)',emoji:'📝',borderClass:'border-hindi',examDate:'2026-03-07',sections:[{title:'📖 Grammar Lessons',items:['पाठ 10','पाठ 11','पाठ 12','पाठ 13','पाठ 14','पाठ 15','पाठ 16 — अपठित गद्यांश']},{title:'✍️ Writing Skills',items:['संवाद लेखन — पाठ 17','पत्र लेखन','कहानी लेखन','चित्र वर्णन']}]},
@@ -971,622 +729,417 @@ const SYLLABUS_DATA=[
   {id:'drawing',name:'Drawing',emoji:'🎨',borderClass:'border-drawing',examDate:'2026-03-17',sections:[{title:'🖌️ Draw Any One',items:['Save Earth','My Dream House','Any one Animal','Any one Bird']}]}
 ];
 
-const DEFAULT_SESSIONS=[
-  {id:'s_1',label:'Morning Study',detail:'6:40 – 7:40',sticker:'🌅'},
-  {id:'s_2',label:'Study Session 1',detail:'4:15 – 5:45',sticker:'📖'},
-  {id:'s_3',label:'Study Session 2',detail:'6:15 – 6:55',sticker:'✏️'},
-  {id:'s_4',label:'Study Session 3',detail:'7:45 – 9:15',sticker:'🧠'},
+// ============================================
+// DEFAULT TIMETABLE
+// ============================================
+const DEFAULT_TIMETABLE = [
+  {name:'Morning Revision',time:'6:00 – 7:00',sticker:'☀️',checked:false},
+  {name:'School Study',time:'7:30 – 2:00',sticker:'🏫',checked:false},
+  {name:'Evening Focus',time:'4:00 – 6:00',sticker:'📚',checked:false},
+  {name:'Night Revision',time:'8:00 – 9:30',sticker:'🌙',checked:false}
 ];
 
-const stickerPool=['🌅','📖','✏️','🧠','🎯','⚡','🌟','💡','🔥','📚','🏆','🎓','💪','🌈','⭐','🦋','🎵','🎨','🚀','💎','🌙','☕'];
-const mottos=["Every expert was once a beginner! 🌟","You're braver than you believe! 💪","Small steps lead to big results! 🏆","Believe in yourself! ⭐","Today's effort = tomorrow's success! 🎯","Mistakes help you learn! 🌈","You're doing amazing! 🔥","One page at a time! 📚","Champions never quit! 🏅","Your future self will thank you! 🙌","Dream big, study hard! 🚀","Hard work beats talent! 💎"];
-const rewardStickers=['⭐','🌟','💫','✨','🎉','🎊','🏆','👏','💪','🥇','🌈','🦋'];
+// ============================================
+// CHATBOT DATA
+// ============================================
+const MOTIVATIONAL_QUOTES = [
+  "You're capable of amazing things! 🌟",
+  "Every small step counts! Keep going! 🚀",
+  "Believe in yourself - you've got this! 💪",
+  "Success is built one day at a time! 🎯",
+  "Your future self will thank you! ✨",
+  "Hard work always pays off! 🏆",
+  "You're stronger than you think! 🦸",
+  "Make today count! 🌈",
+  "Progress over perfection! 🎨",
+  "You're on the path to greatness! 🌠"
+];
 
-const DAY_MS=86400000;
-const LS_TT='ep_tt_v7',LS_TODO='ep_todo_v7',LS_SYL='ep_syl_v7',LS_SESSIONS='ep_sessions_v7',LS_MINSTREAK='ep_minstreak_v7';
-const LS_DAILY_POPUP='ep_daily_popup_v1',LS_LAST_XP='ep_last_xp_v1';
+const STUDY_TIPS = [
+  "Take a 5-minute break every 25 minutes! 🧘",
+  "Drink water while studying to stay focused! 💧",
+  "Make flashcards for quick revision! 📇",
+  "Teach someone else - it helps you learn better! 👥",
+  "Study the hardest subject when you're most alert! 🧠",
+  "Use colors and diagrams for better memory! 🎨",
+  "Practice past papers regularly! 📝",
+  "Create a distraction-free study zone! 🎯",
+  "Sleep well - your brain needs rest! 😴",
+  "Review notes within 24 hours of learning! 🔄"
+];
 
-function startOfDay(d){const x=new Date(d);x.setHours(0,0,0,0);return x}
-function fmtShort(d){return['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getMonth()]+' '+d.getDate()}
-function fmtFull(d){return d.getDate()+' '+['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getMonth()]+' '+d.getFullYear()}
-function todayStr(){const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
-function escHtml(t){const d=document.createElement('div');d.textContent=t;return d.innerHTML}
-function daysUntil(ds){return Math.ceil((startOfDay(new Date(ds))-startOfDay(new Date()))/DAY_MS)}
-function dateToStr(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
-const dayNamesShort=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-const monthNamesShort=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const JOKES = [
+  "Why did the student eat their homework? Because the teacher said it was a piece of cake! 🍰😄",
+  "What's a math teacher's favorite place? Times Square! ⏰😂",
+  "Why don't scientists trust atoms? Because they make up everything! ⚛️🤣",
+  "What do you call a bear with no teeth? A gummy bear! 🐻😆",
+  "Why did the scarecrow win an award? He was outstanding in his field! 🌾🏆",
+  "What do you call fake spaghetti? An impasta! 🍝😄",
+  "Why can't you give Elsa a balloon? She'll let it go! 🎈❄️",
+  "What did one pencil say to the other? You're looking sharp! ✏️😊"
+];
 
-// ============================================================
-//  TOAST NOTIFICATION
-// ============================================================
+const PANDY_HOW_ARE_YOU = {
+  morning: [
+    "I'm feeling fresh and ready to help you learn! 🌅 Had my bamboo breakfast! 🎋",
+    "Super energetic this morning! Let's crush some chapters together! 💪☀️",
+    "I woke up thinking about your exams! Ready to be your study buddy! 🐼✨"
+  ],
+  afternoon: [
+    "Doing well! A bit sleepy after lunch, but ready to help you! 😊🍃",
+    "I'm good! Afternoon study mode activated! ⚡📖",
+    "Feeling focused! This is prime study time, let's make it count! 🎯"
+  ],
+  evening: [
+    "Feeling cozy! Evening revision time is the best! 🌆✨",
+    "I'm great! Love these calm evening study sessions! 🌙📚",
+    "Doing wonderful! Ready to help you wrap up today's learning! 💫"
+  ],
+  night: [
+    "A bit sleepy, but I'll stay up to help you! 😴💪 Don't study too late though!",
+    "I'm okay! But remember, sleep is important for memory! 🌙🧠",
+    "Feeling tired but dedicated! Let's do a quick session, then rest! 🐼💤"
+  ]
+};
+
+const BREAK_SUGGESTIONS = [
+  {activity: "Take a 5-minute walk around your room! 🚶‍♂️", duration: 5},
+  {activity: "Drink a glass of water and stretch your arms! 💧🙆", duration: 3},
+  {activity: "Close your eyes and take 10 deep breaths! 🧘‍♀️", duration: 2},
+  {activity: "Look at something green or out the window for 2 minutes! 🌿👀", duration: 2},
+  {activity: "Do 10 jumping jacks to boost your energy! 🏃‍♂️⚡", duration: 2},
+  {activity: "Listen to ONE favorite song and dance! 🎵💃", duration: 4},
+  {activity: "Eat a healthy snack - fruit or nuts! 🍎🥜", duration: 5}
+];
+
+const PANDY_DIARY = [
+  {title: "📖 My First Day as a Study Buddy", story: "When I first became a study buddy, I was nervous! Would students like me? Would I be helpful? But then I helped my first student pass their Math exam, and seeing their happy face made everything worth it! 🐼💖 Remember: Everyone starts somewhere. Your first step in studying is already a WIN!"},
+  {title: "🎋 The Bamboo Lesson", story: "Did you know bamboo can grow 91cm in ONE day? But for years before that, it grows roots underground where no one can see. Your studying is like those roots! Even when you feel like nothing is happening, you're building a strong foundation. 🌱 Trust the process!"},
+  {title: "🏔️ When I Climbed the Mountain", story: "Once I tried to climb a big mountain. I looked at the top and felt scared - so far away! But an old panda told me: 'Don't look at the peak. Look at your next step.' I took one step, then another... and before I knew it, I was at the top! 🐼⛰️ Your syllabus is the same - one topic at a time!"}
+];
+
+// ============================================
+// STATE
+// ============================================
+let state = {
+  xp: 0,
+  level: 1,
+  streak: 0,
+  lastCheckDate: null,
+  timetable: [],
+  todos: {today: [], week: []},
+  syllabus: {},
+  badges: {},
+  minStreakChecks: 2,
+  editingSessionIndex: null,
+  chatOpen: false,
+  lastVisitDate: null,
+  conversationMemory: [],
+  studyTimer: {
+    isRunning: false,
+    isPaused: false,
+    subject: null,
+    startTime: null,
+    pausedTime: null,
+    accumulatedTime: 0
+  },
+  studyLog: [],
+  weeklyStudyLog: {},
+  reminders: [],
+  chatMessageCount: 0,
+  pandyDiaryIndex: 0
+};
+
+let timerInterval = null;
+
+// ============================================
+// UTILITY FUNCTIONS
+// ============================================
+function saveState() {
+  localStorage.setItem('examPlannerState2026v2', JSON.stringify(state));
+}
+
+function loadState() {
+  const saved = localStorage.getItem('examPlannerState2026v2');
+  if (saved) {
+    const parsed = JSON.parse(saved);
+    state = {...state, ...parsed};
+  }
+  if (!state.timetable || state.timetable.length === 0) {
+    state.timetable = JSON.parse(JSON.stringify(DEFAULT_TIMETABLE));
+  }
+  if (!state.syllabus || Object.keys(state.syllabus).length === 0) {
+    initializeSyllabus();
+  }
+  if (!state.studyTimer) {
+    state.studyTimer = {isRunning: false, isPaused: false, subject: null, startTime: null, pausedTime: null, accumulatedTime: 0};
+  }
+  checkStreak();
+}
+
+function initializeSyllabus() {
+  state.syllabus = {};
+  SYLLABUS_DATA.forEach(subject => {
+    state.syllabus[subject.id] = {};
+    subject.sections.forEach(section => {
+      section.items.forEach(item => {
+        state.syllabus[subject.id][item] = false;
+      });
+    });
+  });
+}
+
+function getToday() {
+  const now = new Date();
+  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+}
+
+function formatDate(dateStr) {
+  const date = new Date(dateStr + 'T00:00:00');
+  const days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  return {
+    dayName: days[date.getDay()],
+    date: date.getDate(),
+    month: months[date.getMonth()],
+    full: `${date.getDate()} ${months[date.getMonth()]} ${date.getFullYear()}`
+  };
+}
+
+function getDaysBetween(date1, date2) {
+  const d1 = new Date(date1 + 'T00:00:00');
+  const d2 = new Date(date2 + 'T00:00:00');
+  return Math.ceil((d2 - d1) / (1000 * 60 * 60 * 24));
+}
+
 function showToast(message, isError = false) {
   const existing = document.querySelector('.toast');
   if (existing) existing.remove();
-  
   const toast = document.createElement('div');
   toast.className = 'toast' + (isError ? ' error' : '');
   toast.textContent = message;
   document.body.appendChild(toast);
-  
-  setTimeout(() => toast.remove(), 2500);
+  setTimeout(() => toast.remove(), 3000);
 }
 
-// ============================================================
-//  FLOATING HEARTS (Feature 7)
-// ============================================================
-const heartEmojis = ['💖', '💕', '💗', '✨', '⭐', '🌟', '💫', '🎉'];
-
-function floatHearts(element) {
-  const rect = element.getBoundingClientRect();
-  const centerX = rect.left + rect.width / 2;
-  const centerY = rect.top + rect.height / 2;
-  
-  for (let i = 0; i < 6; i++) {
-    setTimeout(() => {
-      const heart = document.createElement('div');
-      heart.className = 'floating-heart';
-      heart.textContent = heartEmojis[Math.floor(Math.random() * heartEmojis.length)];
-      heart.style.left = (centerX + (Math.random() - 0.5) * 50) + 'px';
-      heart.style.top = centerY + 'px';
-      document.body.appendChild(heart);
-      setTimeout(() => heart.remove(), 1000);
-    }, i * 80);
+function addXP(amount) {
+  state.xp += amount;
+  const xpNeeded = state.level * 100;
+  if (state.xp >= xpNeeded) {
+    state.xp -= xpNeeded;
+    state.level++;
+    showLevelUpPopup();
+    launchConfetti();
   }
+  updateXPDisplay();
+  checkBadges();
+  saveState();
 }
 
-// ============================================================
-//  MASCOT HELPER (Feature 1)
-// ============================================================
-const mascotMessages = [
-  "You're doing great! 🌟",
-  "Keep studying, champ! 📚",
-  "Almost there! 💪",
-  "Take a short break! ☕",
-  "You're a superstar! ⭐",
-  "Believe in yourself! 🦋",
-  "One step at a time! 🚶",
-  "You've got this! 🎯",
-  "Stay focused! 🧠",
-  "Great progress today! 🏆",
-  "Keep up the momentum! 🚀",
-  "You're unstoppable! 💎",
-  "Almost exam time! 📝",
-  "You'll ace it! 🎓",
-  "So proud of you! 🥇"
-];
-
-function mascotSpeak() {
-  const speech = document.getElementById('mascotSpeech');
-  const message = mascotMessages[Math.floor(Math.random() * mascotMessages.length)];
-  speech.textContent = message;
-  speech.style.display = 'block';
-  
-  // Hide after 3 seconds
-  setTimeout(() => {
-    speech.style.display = 'none';
-  }, 3000);
+function updateXPDisplay() {
+  const xpNeeded = state.level * 100;
+  const percentage = (state.xp / xpNeeded) * 100;
+  document.getElementById('xpLevel').textContent = state.level;
+  document.getElementById('xpCurrent').textContent = state.xp;
+  document.getElementById('xpNeeded').textContent = xpNeeded;
+  document.getElementById('xpFill').style.width = percentage + '%';
+  const titles = ['Beginner', 'Learner', 'Scholar', 'Expert', 'Master', 'Genius', 'Legend'];
+  const titleIndex = Math.min(Math.floor(state.level / 5), titles.length - 1);
+  document.getElementById('xpTitle').textContent = `⚡ Level ${state.level} - ${titles[titleIndex]}`;
 }
 
-// Auto speak every 2 minutes
-setInterval(() => {
-  if (Math.random() > 0.5) { // 50% chance
-    mascotSpeak();
+// ============================================
+// STREAK MANAGEMENT
+// ============================================
+function checkStreak() {
+  const today = getToday();
+  if (state.lastCheckDate === today) return;
+  if (state.lastCheckDate) {
+    const daysSince = getDaysBetween(state.lastCheckDate, today);
+    if (daysSince === 1) {
+      const checkedCount = state.timetable.filter(s => s.checked).length;
+      if (checkedCount >= state.minStreakChecks) {
+        state.streak++;
+        showToast(`🔥 ${state.streak} day streak! Keep it up!`);
+        addXP(20);
+      } else {
+        if (state.streak > 0) showToast(`😢 Streak lost! Only ${checkedCount}/${state.minStreakChecks} sessions.`, true);
+        state.streak = 0;
+      }
+    } else if (daysSince > 1) {
+      if (state.streak > 0) showToast('😢 Streak reset! Start fresh today!', true);
+      state.streak = 0;
+    }
   }
-}, 120000); // 2 minutes
+  state.timetable.forEach(s => s.checked = false);
+  state.lastCheckDate = today;
+  saveState();
+}
 
-// ============================================================
-//  BADGES (Feature 2)
-// ============================================================
+function changeMinStreak() {
+  let value = parseInt(document.getElementById('minStreakSelect').value);
+  
+  // Enforce minimum of 2
+  if (value < 2) {
+    value = 2;
+    document.getElementById('minStreakSelect').value = 2;
+    showToast('⚠️ Minimum is 2 sessions!', true);
+  }
+  
+  state.minStreakChecks = value;
+  document.getElementById('minCheckDisplay').textContent = state.minStreakChecks;
+  showToast(`✅ Streak requirement set to ${value} sessions!`);
+  saveState();
+}
+// ============================================
+// BADGES SYSTEM
+// ============================================
 const BADGES = [
-  { id: 'first_task', emoji: '🌟', name: 'First Step', desc: 'Complete 1 session' },
-  { id: 'streak_3', emoji: '🔥', name: 'On Fire', desc: '3 day streak' },
-  { id: 'streak_7', emoji: '💎', name: 'Diamond', desc: '7 day streak' },
-  { id: 'syllabus_25', emoji: '📖', name: 'Reader', desc: '25% syllabus done' },
-  { id: 'syllabus_50', emoji: '📚', name: 'Scholar', desc: '50% syllabus done' },
-  { id: 'syllabus_100', emoji: '🎓', name: 'Master', desc: '100% syllabus done' },
-  { id: 'todo_5', emoji: '✅', name: 'Tasker', desc: 'Complete 5 todos' },
-  { id: 'sessions_10', emoji: '🏆', name: 'Champion', desc: 'Complete 10 sessions total' },
+  {id: 'first_check', emoji: '✅', name: 'First Step', condition: () => state.timetable.some(s => s.checked)},
+  {id: 'streak_3', emoji: '🔥', name: '3-Day Streak', condition: () => state.streak >= 3},
+  {id: 'streak_7', emoji: '⚡', name: 'Week Warrior', condition: () => state.streak >= 7},
+  {id: 'level_5', emoji: '⭐', name: 'Level 5', condition: () => state.level >= 5},
+  {id: 'syllabus_50', emoji: '📚', name: 'Half Done', condition: () => getSyllabusPercentage() >= 50},
+  {id: 'syllabus_100', emoji: '🏆', name: 'Completed!', condition: () => getSyllabusPercentage() >= 100},
+  {id: 'todo_master', emoji: '📝', name: 'Task Master', condition: () => (state.todos.today.length + state.todos.week.length) >= 10},
+  {id: 'consistent', emoji: '💪', name: 'Consistent', condition: () => state.streak >= 14}
 ];
 
-function getEarnedBadges() {
-  const earned = [];
-  const sylPct = getSylStats().pct;
-  const checkedCount = getCheckedCount();
-  const totalTodoDone = todos.today.filter(t => t.done).length + todos.week.filter(t => t.done).length;
-  
-  // Check each badge condition
-  if (checkedCount >= 1) earned.push('first_task');
-  if (ttState.streak >= 3) earned.push('streak_3');
-  if (ttState.streak >= 7) earned.push('streak_7');
-  if (sylPct >= 25) earned.push('syllabus_25');
-  if (sylPct >= 50) earned.push('syllabus_50');
-  if (sylPct >= 100) earned.push('syllabus_100');
-  if (totalTodoDone >= 5) earned.push('todo_5');
-  if (checkedCount >= 10 || ttState.streak >= 3) earned.push('sessions_10');
-  
-  return earned;
+function checkBadges() {
+  BADGES.forEach(badge => {
+    if (!state.badges[badge.id] && badge.condition()) {
+      state.badges[badge.id] = true;
+      showToast(`🏅 Badge Earned: ${badge.name}!`);
+      addFloatingHeart();
+    }
+  });
+  renderBadges();
+  saveState();
 }
 
 function renderBadges() {
   const container = document.getElementById('badgesContainer');
-  const countEl = document.getElementById('badgeEarnedCount');
-  if (!container) return;
-  
-  const earned = getEarnedBadges();
-  container.innerHTML = '';
-  
-  BADGES.forEach(badge => {
-    const isEarned = earned.includes(badge.id);
-    const div = document.createElement('div');
-    div.className = 'badge-item' + (isEarned ? ' earned' : '');
-    div.innerHTML = `
-      ${badge.emoji}
-      <span class="badge-tooltip">${badge.name}${isEarned ? '' : ' - ' + badge.desc}</span>
-    `;
-    container.appendChild(div);
+  container.innerHTML = BADGES.map(badge => {
+    const earned = state.badges[badge.id];
+    return `<div class="badge-item ${earned ? 'earned' : ''}">${badge.emoji}<div class="badge-tooltip">${badge.name}</div></div>`;
+  }).join('');
+  const earnedCount = Object.values(state.badges).filter(Boolean).length;
+  document.getElementById('badgeEarnedCount').textContent = `${earnedCount} of ${BADGES.length} badges earned`;
+}
+
+// ============================================
+// NAVIGATION
+// ============================================
+function navigateTo(pageName) {
+  document.querySelectorAll('.page-section').forEach(p => p.classList.remove('active'));
+  document.getElementById(`page-${pageName}`).classList.add('active');
+  document.querySelectorAll('.nav-btn').forEach((b, i) => {
+    b.classList.remove('active');
+    const pages = ['home', 'countdown', 'datesheet', 'timetable', 'syllabus', 'todo'];
+    if (pages[i] === pageName) b.classList.add('active');
   });
-  
-  if (countEl) {
-    countEl.innerHTML = `<span>${earned.length}</span> of ${BADGES.length} badges earned`;
+  if (window.innerWidth <= 900) {
+    document.getElementById('sidebar').classList.remove('open');
   }
+  window.scrollTo(0, 0);
 }
 
-// ============================================================
-//  XP & LEVEL SYSTEM (Feature 3)
-// ============================================================
-const LEVEL_TITLES = ['Beginner', 'Learner', 'Student', 'Scholar', 'Expert', 'Master', 'Champion', 'Legend'];
-const LEVEL_THRESHOLDS = [0, 100, 250, 500, 850, 1300, 1900, 2700, 4000];
-
-function calculateXP() {
-  let xp = 0;
-  
-  // XP from sessions completed today
-  xp += getCheckedCount() * 25; // 25 XP per session
-  
-  // XP from streak
-  xp += ttState.streak * 50; // 50 XP per streak day
-  
-  // XP from syllabus
-  xp += getSylStats().done * 10; // 10 XP per topic
-  
-  // XP from todos
-  xp += todos.today.filter(t => t.done).length * 15; // 15 XP per today todo
-  xp += todos.week.filter(t => t.done).length * 10; // 10 XP per week todo
-  
-  return xp;
+function toggleSidebar() {
+  document.getElementById('sidebar').classList.toggle('open');
 }
 
-function getLevelInfo(xp) {
-  let level = 1;
-  for (let i = LEVEL_THRESHOLDS.length - 1; i >= 0; i--) {
-    if (xp >= LEVEL_THRESHOLDS[i]) {
-      level = i + 1;
-      break;
-    }
-  }
-  
-  const currentThreshold = LEVEL_THRESHOLDS[level - 1] || 0;
-  const nextThreshold = LEVEL_THRESHOLDS[level] || LEVEL_THRESHOLDS[level - 1] + 1000;
-  const currentXP = xp - currentThreshold;
-  const neededXP = nextThreshold - currentThreshold;
-  const percentage = Math.min((currentXP / neededXP) * 100, 100);
-  
-  return {
-    level: Math.min(level, 8),
-    title: LEVEL_TITLES[Math.min(level - 1, 7)],
-    currentXP,
-    neededXP,
-    percentage,
-    totalXP: xp
-  };
-}
-
-let lastLevel = 1;
-
-function renderXP() {
-  const xp = calculateXP();
-  const info = getLevelInfo(xp);
-  
-  document.getElementById('xpLevel').textContent = info.level;
-  document.getElementById('xpTitle').innerHTML = `⚡ Level ${info.level} - ${info.title}`;
-  document.getElementById('xpCurrent').textContent = info.currentXP;
-  document.getElementById('xpNeeded').textContent = info.neededXP;
-  document.getElementById('xpFill').style.width = info.percentage + '%';
-  
-  // Check for level up
-  const savedLastLevel = parseInt(localStorage.getItem(LS_LAST_XP)) || 1;
-  if (info.level > savedLastLevel) {
-    showLevelUpPopup(info.level, info.title);
-    localStorage.setItem(LS_LAST_XP, info.level.toString());
-  }
-  lastLevel = info.level;
-}
-
-function showLevelUpPopup(level, title) {
-  const overlay = document.getElementById('dailyPopupOverlay');
-  const popup = document.getElementById('dailyPopup');
-  const emoji = document.getElementById('dailyPopupEmoji');
-  const titleEl = document.getElementById('dailyPopupTitle');
-  const text = document.getElementById('dailyPopupText');
-  
-  popup.classList.add('level-up-popup');
-  emoji.textContent = '🎉';
-  titleEl.textContent = `Level Up! Level ${level}!`;
-  text.textContent = `Congratulations! You're now a ${title}! Keep going! 🚀`;
-  
-  overlay.style.display = 'flex';
-  launchConfetti();
-}
-
-// ============================================================
-//  DAILY POPUP (Feature 8)
-// ============================================================
-const dailyGreetings = [
-  { emoji: '🌞', title: 'Good Morning, Superstar!', text: "Today is YOUR day! Let's make it amazing! 🚀" },
-  { emoji: '🌈', title: 'Rise and Shine!', text: "A new day means new opportunities to learn! 📚" },
-  { emoji: '⭐', title: 'Hello, Champion!', text: "You're one step closer to your goals! 💪" },
-  { emoji: '🦋', title: 'Welcome Back!', text: "Every study session counts! Keep going! 🎯" },
-  { emoji: '🚀', title: 'Ready to Launch!', text: "Let's conquer today's study goals! 🌟" },
-  { emoji: '🎨', title: 'Hey Creative Mind!', text: "Time to paint your success story! 🏆" },
-  { emoji: '🌻', title: 'Bloom Today!', text: "Every expert was once a beginner! 🌱" },
-  { emoji: '💫', title: 'Shine Bright!', text: "You have the power to succeed! ✨" },
-];
-
-function checkDailyPopup() {
-  const today = todayStr();
-  const lastShown = localStorage.getItem(LS_DAILY_POPUP);
-  
-  if (lastShown !== today) {
-    showDailyPopup();
-    localStorage.setItem(LS_DAILY_POPUP, today);
-  }
-}
-
-function showDailyPopup() {
-  const overlay = document.getElementById('dailyPopupOverlay');
-  const popup = document.getElementById('dailyPopup');
-  const emoji = document.getElementById('dailyPopupEmoji');
-  const title = document.getElementById('dailyPopupTitle');
-  const text = document.getElementById('dailyPopupText');
-  
-  // Reset popup style (in case it was level up popup)
-  popup.classList.remove('level-up-popup');
-  
-  // Pick random greeting based on time of day
-  const hour = new Date().getHours();
-  let greeting;
-  
-  if (hour < 12) {
-    greeting = dailyGreetings[Math.floor(Math.random() * 3)]; // Morning greetings
-  } else if (hour < 17) {
-    greeting = dailyGreetings[3 + Math.floor(Math.random() * 2)]; // Afternoon
-  } else {
-    greeting = dailyGreetings[5 + Math.floor(Math.random() * 3)]; // Evening
-  }
-  
-  emoji.textContent = greeting.emoji;
-  title.textContent = greeting.title;
-  text.textContent = greeting.text;
-  
-  overlay.style.display = 'flex';
-}
-
-function closeDailyPopup() {
-  const overlay = document.getElementById('dailyPopupOverlay');
-  const popup = document.getElementById('dailyPopup');
-  
-  overlay.style.display = 'none';
-  popup.classList.remove('level-up-popup');
-}
-
-// ============================================================
-//  SESSIONS (customizable) - FIXED
-// ============================================================
-function loadSessions(){
-  const r=localStorage.getItem(LS_SESSIONS);
-  if(r){
-    try{
-      const p=JSON.parse(r);
-      if(Array.isArray(p)&&p.length>0)return p;
-    }catch(e){console.error('Error loading sessions:',e)}
-  }
-  return JSON.parse(JSON.stringify(DEFAULT_SESSIONS));
-}
-
-function saveSessions(arr){
-  try{
-    localStorage.setItem(LS_SESSIONS,JSON.stringify(arr));
-  }catch(e){console.error('Error saving sessions:',e)}
-}
-
-// Initialize sessions
-let sessions = loadSessions();
-
-function loadMinStreak(){
-  const r=localStorage.getItem(LS_MINSTREAK);
-  if(r){const n=parseInt(r);if(!isNaN(n)&&n>=2)return n}
-  return 2;
-}
-
-function saveMinStreak(n){localStorage.setItem(LS_MINSTREAK,String(n))}
-let minStreakCount=loadMinStreak();
-
-function getRandomSticker(){return stickerPool[Math.floor(Math.random()*stickerPool.length)]}
-
-// Add session with immediate UI update
-function addCustomSession(){
-  const nameInput=document.getElementById('newSessionName');
-  const timeInput=document.getElementById('newSessionTime');
-  const name=nameInput.value.trim();
-  const time=timeInput.value.trim();
-  
-  if(!name){
-    nameInput.focus();
-    showToast('Please enter a session name! 📝', true);
-    return;
-  }
-
-  const newSession={
-    id:'s_'+Date.now()+'_'+Math.random().toString(36).substr(2,5),
-    label:name,
-    detail:time||'No time set',
-    sticker:getRandomSticker()
-  };
-  
-  // Update the sessions array
-  sessions = [...sessions, newSession];
-  saveSessions(sessions);
-  
-  // Clear inputs
-  nameInput.value='';
-  timeInput.value='';
-  
-  // Update UI immediately
-  renderTimetable();
-  updateHomeStats();
-  
-  showToast('✅ Session added: ' + name);
-}
-
-// Delete session with immediate UI update
-function deleteSession(id){
-  if(sessions.length<=2){
-    showToast('You need at least 2 session! 😊', true);
-    return;
-  }
-  
-  const sessionToDelete = sessions.find(s => s.id === id);
-  const sessionName = sessionToDelete ? sessionToDelete.label : 'Session';
-  
-  // Filter out the deleted session
-  sessions = sessions.filter(s=>s.id!==id);
-  saveSessions(sessions);
-  
-  // Also remove from today's checks if exists
-  if(ttState.tasks && ttState.tasks[id]){
-    delete ttState.tasks[id];
-    saveTT(ttState);
-  }
-  
-  // Update UI immediately
-  renderTimetable();
-  updateHomeStats();
-  
-  showToast('🗑️ Deleted: ' + sessionName);
-}
-
-let editingSessionId=null;
-
-function openEditModal(id){
-  const session=sessions.find(s=>s.id===id);
-  if(!session){
-    showToast('Session not found!', true);
-    return;
-  }
-  editingSessionId=id;
-  document.getElementById('editName').value=session.label;
-  document.getElementById('editTime').value=session.detail;
-  document.getElementById('editOverlay').style.display='flex';
-  document.getElementById('editName').focus();
-}
-
-function closeEditModal(){
-  document.getElementById('editOverlay').style.display='none';
-  editingSessionId=null;
-}
-
-// Save edit with immediate UI update
-function saveEditSession(){
-  if(!editingSessionId){
-    closeEditModal();
-    return;
-  }
-  
-  const sessionIndex = sessions.findIndex(s=>s.id===editingSessionId);
-  if(sessionIndex === -1){
-    showToast('Session not found!', true);
-    closeEditModal();
-    return;
-  }
-  
-  const name=document.getElementById('editName').value.trim();
-  const time=document.getElementById('editTime').value.trim();
-  
-  if(!name){
-    document.getElementById('editName').focus();
-    showToast('Please enter a session name! 📝', true);
-    return;
-  }
-  
-  // Update the session
-  sessions[sessionIndex] = {
-    ...sessions[sessionIndex],
-    label: name,
-    detail: time || 'No time set'
-  };
-  
-  saveSessions(sessions);
-  closeEditModal();
-  
-  // Update UI immediately
-  renderTimetable();
-  updateHomeStats();
-  
-  showToast('✏️ Updated: ' + name);
-}
-
-function changeMinStreak(){
-  const val=parseInt(document.getElementById('minStreakSelect').value);
-  if(!isNaN(val) && val >= 1){
-    minStreakCount=val;
-    saveMinStreak(val);
-    renderTimetable();
-    updateHomeStats();
-  }
-}
-
-function updateMinStreakOptions(){
-  const sel=document.getElementById('minStreakSelect');
-  sel.innerHTML='';
-  const max=Math.max(sessions.length,2);
-  for(let i=2;i<=max;i++){
-    const opt=document.createElement('option');
-    opt.value=i;
-    opt.textContent=i;
-    if(i===minStreakCount)opt.selected=true;
-    sel.appendChild(opt);
-  }
-  
-  // Adjust minStreakCount if needed
-  if(minStreakCount<2){minStreakCount=2;saveMinStreak(2)}
-  if(minStreakCount>max){minStreakCount=max;saveMinStreak(max)}
-  sel.value=minStreakCount;
-  
-  const minDisplay = document.getElementById('minCheckDisplay');
-  if(minDisplay) minDisplay.textContent = minStreakCount;
-}
-
-// ============================================================
-//  NAVIGATION
-// ============================================================
-const NAV_PAGES=['home','countdown','datesheet','timetable','syllabus','todo'];
-
-function navigateTo(pg){
-  document.querySelectorAll('.page-section').forEach(p=>p.classList.remove('active'));
-  const t=document.getElementById('page-'+pg);
-  if(t)t.classList.add('active');
-  
-  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
-  const i=NAV_PAGES.indexOf(pg);
-  if(i>=0)document.querySelectorAll('.nav-btn')[i].classList.add('active');
-  
-  document.getElementById('sidebar').classList.remove('open');
-  
-  // Render the appropriate page
-  if(pg==='home')renderHome();
-  if(pg==='countdown')renderCountdown();
-  if(pg==='datesheet')renderDatesheet();
-  if(pg==='timetable')renderTimetable();
-  if(pg==='syllabus')renderSyllabus();
-  if(pg==='todo')renderTodos();
-}
-
-function toggleSidebar(){document.getElementById('sidebar').classList.toggle('open')}
-
-document.addEventListener('click',function(e){
-  const sb=document.getElementById('sidebar'),btn=document.getElementById('mobileMenuBtn');
-  if(window.innerWidth<=900&&sb.classList.contains('open')&&!sb.contains(e.target)&&e.target!==btn)
-    sb.classList.remove('open');
-});
-
-// ============================================================
-//  COUNTDOWN - EXTENDED TO LAST EXAM
-// ============================================================
-function getExamInfoForDate(ds){
-  return DATESHEET.find(d=>d.date===ds)||null;
-}
-
-function getNextExam(){
-  const today=startOfDay(new Date());
-  for(const e of DATESHEET){
-    if(e.type==='exam'&&startOfDay(new Date(e.date))>=today)return e;
+// ============================================
+// COUNTDOWN PAGE - UPDATED FROM FIRST CODE
+// ============================================
+function getNextExam() {
+  const today = getToday();
+  for (const e of DATESHEET) {
+    if (e.type === 'exam' && e.date >= today) return e;
   }
   return null;
 }
 
-function renderCountdown(){
-  const today=startOfDay(new Date());
-  const firstExam=startOfDay(new Date(FIRST_EXAM));
-  const dLeft=Math.ceil((firstExam-today)/DAY_MS);
-  const msgEl=document.getElementById('countdownMsg');
+function getExamInfoForDate(ds) {
+  return DATESHEET.find(d => d.date === ds) || null;
+}
+
+function renderCountdown() {
+  const today = getToday();
+  const dLeft = getDaysBetween(today, FIRST_EXAM);
+  const msgEl = document.getElementById('countdownMsg');
   
-  if(dLeft<=0){
-    msgEl.innerHTML='🎉 Exams have started! Give your BEST! 💪';
+  if (dLeft <= 0) {
+    msgEl.innerHTML = '🎉 Exams have started! Give your BEST! 💪';
   } else {
-    msgEl.innerHTML=`<span class="days-num">${dLeft}</span> day${dLeft!==1?'s':''} until first exam (SST)! 🎯`;
+    msgEl.innerHTML = `<span class="days-num">${dLeft}</span> day${dLeft !== 1 ? 's' : ''} until first exam (SST)! 🎯`;
   }
   
-  const nextExam=getNextExam();
-  const nBox=document.getElementById('nextExamBox');
+  const nextExam = getNextExam();
+  const nBox = document.getElementById('nextExamBox');
   
-  if(nextExam){
-    const nd=daysUntil(nextExam.date);
-    if(nd===0){
-      nBox.innerHTML=`${nextExam.emoji} TODAY: <span class="next-subj">${nextExam.subject}</span> — Good luck! 🍀`;
+  if (nextExam) {
+    const nd = getDaysBetween(today, nextExam.date);
+    if (nd === 0) {
+      nBox.innerHTML = `${nextExam.emoji} TODAY: <span class="next-subj">${nextExam.subject}</span> — Good luck! 🍀`;
     } else {
-      nBox.innerHTML=`${nextExam.emoji} Next: <span class="next-subj">${nextExam.subject}</span> in ${nd} day${nd!==1?'s':''}! 📖`;
+      nBox.innerHTML = `${nextExam.emoji} Next: <span class="next-subj">${nextExam.subject}</span> in ${nd} day${nd !== 1 ? 's' : ''}! 📖`;
     }
   } else {
-    nBox.innerHTML='🎉 All exams DONE! Congratulations! 🥳';
+    nBox.innerHTML = '🎉 All exams DONE! Congratulations! 🥳';
   }
 
-  // Build calendar grid - from CAL_START to CAL_END (last exam)
-  const grid=document.getElementById('plainCalGrid');
-  grid.innerHTML='';
+  renderPlainCalendar();
+}
+
+function renderPlainCalendar() {
+  const grid = document.getElementById('plainCalGrid');
+  grid.innerHTML = '';
   
-  const calStart=startOfDay(new Date(CAL_START));
-  const calEnd=startOfDay(new Date(CAL_END));
+  const today = getToday();
+  const todayDate = new Date(today + 'T00:00:00');
+  const calStart = new Date(CAL_START + 'T00:00:00');
+  const calEnd = new Date(CAL_END + 'T00:00:00');
   
-  let dayCounter=0;
-  let d=new Date(calStart);
+  const dayNamesShort = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  const monthNamesShort = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   
-  while(d<=calEnd){
+  let dayCounter = 0;
+  let d = new Date(calStart);
+  
+  while (d <= calEnd) {
     dayCounter++;
-    const ds=dateToStr(d);
-    const isToday=d.getTime()===today.getTime();
-    const isPast=d<today;
-    const entry=getExamInfoForDate(ds);
+    const ds = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const isToday = ds === today;
+    const isPast = d < todayDate;
+    const entry = getExamInfoForDate(ds);
     
-    const cell=document.createElement('div');
-    let classes=['plain-cal-day'];
+    const cell = document.createElement('div');
+    let classes = ['plain-cal-day'];
     
-    // Determine day type
-    if(isToday){
+    if (isToday) {
       classes.push('pcd-today');
-    } else if(isPast){
+    } else if (isPast) {
       classes.push('pcd-past');
     } else {
       classes.push('pcd-future');
     }
     
-    // Add exam specific classes only (leave and sunday show as normal days)
-    if(entry && entry.type==='exam'){
+    if (entry && entry.type === 'exam') {
       classes.push('pcd-exam');
       classes.push(entry.colorClass);
     }
     
-    cell.className=classes.join(' ');
+    cell.className = classes.join(' ');
     
-    const dayName=dayNamesShort[d.getDay()];
-    const monthName=monthNamesShort[d.getMonth()];
+    const dayName = dayNamesShort[d.getDay()];
+    const monthName = monthNamesShort[d.getMonth()];
     
-    // Build label for exam days only
-    let labelHTML='';
-    if(entry && entry.type==='exam'){
-      labelHTML=`<span class="pcd-label">${entry.emoji} ${entry.subject}</span>`;
+    let labelHTML = '';
+    if (entry && entry.type === 'exam') {
+      labelHTML = `<span class="pcd-label">${entry.emoji} ${entry.subject}</span>`;
     }
     
-    cell.innerHTML=`
+    cell.innerHTML = `
       <span class="day-counter-badge">${dayCounter}</span>
       <span class="pcd-month">${monthName}</span>
       <span class="pcd-num">${d.getDate()}</span>
@@ -1595,40 +1148,43 @@ function renderCountdown(){
     `;
     
     grid.appendChild(cell);
-    d=new Date(d.getTime()+DAY_MS);
+    d = new Date(d.getTime() + 86400000);
   }
 }
 
-// ============================================================
-//  DATESHEET
-// ============================================================
-function renderDatesheet(){
-  const today=startOfDay(new Date());
-  const tbody=document.getElementById('datesheetBody');
-  tbody.innerHTML='';
+// ============================================
+// DATESHEET PAGE - UPDATED FROM FIRST CODE
+// ============================================
+function renderDatesheet() {
+  const today = getToday();
+  const todayDate = new Date(today + 'T00:00:00');
+  const tbody = document.getElementById('datesheetBody');
+  tbody.innerHTML = '';
   
-  DATESHEET.forEach(entry=>{
-    const d=startOfDay(new Date(entry.date));
-    const da=daysUntil(entry.date);
-    const isToday=d.getTime()===today.getTime();
-    const isPast=d<today;
+  DATESHEET.forEach(entry => {
+    const d = new Date(entry.date + 'T00:00:00');
+    const da = getDaysBetween(today, entry.date);
+    const isToday = entry.date === today;
+    const isPast = d < todayDate;
     
-    let rc='datesheet-row';
-    if(isToday) rc+=' today-row';
-    else if(isPast) rc+=' past-row';
-    else if(entry.type==='exam') rc+=' exam-row';
-    else if(entry.type==='leave') rc+=' leave-row';
-    else if(entry.type==='sunday') rc+=' sunday-row';
+    let rc = 'datesheet-row';
+    if (isToday) rc += ' today-row';
+    else if (isPast) rc += ' past-row';
+    else if (entry.type === 'exam') rc += ' exam-row';
+    else if (entry.type === 'leave') rc += ' leave-row';
+    else if (entry.type === 'sunday') rc += ' sunday-row';
     
     let st;
-    if(da===0) st='⭐ TODAY';
-    else if(da<0) st='✅ Done';
-    else st=da+' day'+(da!==1?'s':'')+' left';
+    if (da === 0) st = '⭐ TODAY';
+    else if (da < 0) st = '✅ Done';
+    else st = da + ' day' + (da !== 1 ? 's' : '') + ' left';
     
-    const tr=document.createElement('tr');
-    tr.className=rc;
-    tr.innerHTML=`
-      <td>${fmtFull(d)}</td>
+    const formatted = formatDate(entry.date);
+    
+    const tr = document.createElement('tr');
+    tr.className = rc;
+    tr.innerHTML = `
+      <td>${formatted.full}</td>
       <td>${entry.day}</td>
       <td><span class="subject-badge ${entry.badge}">${entry.emoji} ${entry.subject}</span></td>
       <td>${st}</td>
@@ -1636,513 +1192,1115 @@ function renderDatesheet(){
     tbody.appendChild(tr);
   });
 }
+// ============================================
+// TIMETABLE PAGE
+// ============================================
 
-// ============================================================
-//  TIMETABLE + STREAK - FIXED WITH HEARTS
-// ============================================================
-function loadTT(){
-  const r=localStorage.getItem(LS_TT);
-  if(r){
-    try{return JSON.parse(r)}
-    catch(e){console.error('Error loading TT:',e)}
-  }
-  return{streak:0,lastOpenDate:null,lastPerfectDate:null,tasks:{}};
-}
-
-function saveTT(s){
-  try{localStorage.setItem(LS_TT,JSON.stringify(s))}
-  catch(e){console.error('Error saving TT:',e)}
-}
-
-let ttState=loadTT();
-
-function checkTTRoll(){
-  const t=todayStr();
-  if(ttState.lastOpenDate===t)return;
+  document.getElementById('streakNum').textContent = state.streak;
+  document.getElementById('minCheckDisplay').textContent = state.minStreakChecks;
+  document.getElementById('minStreakSelect').value = state.minStreakChecks;
+  document.getElementById('sessionCountNum').textContent = state.timetable.length;
+  function renderTimetable() {
+  document.getElementById('streakNum').textContent = state.streak;
+  document.getElementById('minCheckDisplay').textContent = state.minStreakChecks;
+  document.getElementById('minStreakSelect').value = state.minStreakChecks;
+  document.getElementById('sessionCountNum').textContent = state.timetable.length;
   
-  if(ttState.lastOpenDate){
-    const gap=Math.round((startOfDay(new Date())-startOfDay(new Date(ttState.lastOpenDate)))/DAY_MS);
-    if(gap>1)ttState.streak=0;
-    if(ttState.lastPerfectDate!==ttState.lastOpenDate)ttState.streak=0;
-  }
+  const canDelete = state.timetable.length > 2; // Check if deletion is allowed
   
-  ttState.tasks={};
-  ttState.lastOpenDate=t;
-  saveTT(ttState);
+  const list = document.getElementById('timetableList');
+  list.innerHTML = state.timetable.map((session, index) => `
+    <div class="timetable-item ${session.checked ? 'checked' : ''}" data-index="${index}">
+      <div class="tt-checkbox" onclick="toggleSession(${index})">${session.checked ? '✓' : ''}</div>
+      <div class="tt-info" onclick="toggleSession(${index})">
+        <div class="tt-label">${session.name}</div>
+        <div class="tt-detail">${session.time}</div>
+      </div>
+      <div class="tt-sticker">${session.sticker}</div>
+      <button class="tt-edit-btn" onclick="openEditModal(${index})">✏️</button>
+      <button class="tt-delete-btn" onclick="deleteSession(${index})" ${canDelete ? '' : 'disabled style="opacity:0.3;cursor:not-allowed;"'} title="${canDelete ? 'Delete' : 'Minimum 2 sessions required'}">🗑️</button>
+    </div>
+  `).join('');
+  
+  const checkedCount = state.timetable.filter(s => s.checked).length;
+  const allDone = state.timetable.length > 0 && checkedCount === state.timetable.length;
+  document.getElementById('allDoneBanner').classList.toggle('show', allDone);
+  
+  updateStats();
 }
 
-function getCheckedCount(){
-  let c=0;
-  sessions.forEach(s=>{if(ttState.tasks[s.id])c++});
-  return c;
-}
-
-function checkTTDone(){
-  const checked=getCheckedCount();
-  const t=todayStr();
-  const meetsMin=checked>=minStreakCount;
-
-  if(meetsMin&&ttState.lastPerfectDate!==t){
-    ttState.streak++;
-    ttState.lastPerfectDate=t;
-    saveTT(ttState);
-    launchConfetti();
+function toggleSession(index) {
+  state.timetable[index].checked = !state.timetable[index].checked;
+  if (state.timetable[index].checked) {
+    addXP(10);
+    addFloatingHeart();
+    changePandaEmotion('love');
   }
-}
-
-function toggleTT(id, element){
-  const wasChecked = ttState.tasks[id];
-  ttState.tasks[id]=!ttState.tasks[id];
-  saveTT(ttState);
-  
-  // Launch hearts if checking (not unchecking)
-  if (!wasChecked && element) {
-    floatHearts(element);
-  }
-  
-  checkTTDone();
+  checkBadges();
+  saveState();
   renderTimetable();
-  updateHomeStats();
 }
 
-// Render timetable properly
-function renderTimetable(){
-  checkTTRoll();
-  
-  const list=document.getElementById('timetableList');
-  const sn=document.getElementById('streakNum');
-  const banner=document.getElementById('allDoneBanner');
-  const sessionCountNum=document.getElementById('sessionCountNum');
-  
-  if(!list) return;
-  
-  // Update streak display
-  if(sn) sn.textContent=ttState.streak;
-  
-  // Update session count
-  if(sessionCountNum) sessionCountNum.textContent=sessions.length;
-  
-  // Update streak rule info
-  const minDisplay = document.getElementById('minCheckDisplay');
-  if(minDisplay) minDisplay.textContent = minStreakCount;
-  
-  const ruleInfo = document.getElementById('streakRuleInfo');
-  if(ruleInfo){
-    ruleInfo.innerHTML=`✨ Complete at least <span class="rule-highlight">${minStreakCount}</span> session${minStreakCount!==1?'s':''} to keep your streak! ✨`;
-  }
-
-  // Clear and rebuild list
-  list.innerHTML='';
-  let doneCount=0;
-
-  sessions.forEach(task=>{
-    const isChecked = ttState.tasks[task.id] === true;
-    if(isChecked) doneCount++;
-    
-    const item=document.createElement('div');
-    item.className='timetable-item'+(isChecked?' checked':'');
-    
-    item.innerHTML=`
-      <div class="tt-checkbox">${isChecked?'✓':''}</div>
-      <div class="tt-info">
-        <div class="tt-label">${escHtml(task.label)}</div>
-        <div class="tt-detail">${escHtml(task.detail)}</div>
-      </div>
-      <span class="tt-sticker">${task.sticker}</span>
-      <button class="tt-edit-btn" title="Edit">✏️</button>
-      <button class="tt-delete-btn" title="Delete">🗑️</button>
-    `;
-    
-    // Add event listeners properly
-    const checkbox = item.querySelector('.tt-checkbox');
-    const info = item.querySelector('.tt-info');
-    const editBtn = item.querySelector('.tt-edit-btn');
-    const deleteBtn = item.querySelector('.tt-delete-btn');
-    
-    checkbox.addEventListener('click', (e) => {
-      e.stopPropagation();
-      toggleTT(task.id, checkbox);
-    });
-    
-    info.addEventListener('click', () => {
-      toggleTT(task.id, info);
-    });
-    
-    editBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      openEditModal(task.id);
-    });
-    
-    deleteBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      deleteSession(task.id);
-    });
-    
-    list.appendChild(item);
-  });
-
-  // Show/hide all done banner
-  const allDone = doneCount === sessions.length && sessions.length > 0;
-  if(banner) banner.classList.toggle('show', allDone);
-  
-  // Update min streak options
-  updateMinStreakOptions();
-}
-
-// ============================================================
-//  SYLLABUS - WITH HEARTS
-// ============================================================
-function loadSyl(){
-  const r=localStorage.getItem(LS_SYL);
-  if(r){try{return JSON.parse(r)}catch(e){}}
-  return{};
-}
-
-function saveSyl(s){localStorage.setItem(LS_SYL,JSON.stringify(s))}
-
-let sylState=loadSyl();
-
-function sylKey(sid,si,ii){return sid+'_'+si+'_'+ii}
-
-function toggleSyl(sid,si,ii,event){
-  const k=sylKey(sid,si,ii);
-  const wasChecked = sylState[k];
-  sylState[k]=!sylState[k];
-  saveSyl(sylState);
-  
-  // Launch hearts if checking
-  if (!wasChecked && event && event.currentTarget) {
-    floatHearts(event.currentTarget);
-  }
-  
-  renderSyllabus();
-  updateHomeStats();
-}
-
-function toggleSylAcc(sid){
-  const el=document.getElementById('syl-'+sid);
-  if(el)el.classList.toggle('open');
-}
-
-function getSylStats(){
-  let total=0,done=0;
-  SYLLABUS_DATA.forEach(s=>s.sections.forEach((sec,si)=>sec.items.forEach((item,ii)=>{
-    total++;
-    if(sylState[sylKey(s.id,si,ii)])done++;
-  })));
-  return{total,done,pct:total>0?Math.round(done/total*100):0};
-}
-
-function getSubjStats(subj){
-  let total=0,done=0;
-  subj.sections.forEach((sec,si)=>sec.items.forEach((item,ii)=>{
-    total++;
-    if(sylState[sylKey(subj.id,si,ii)])done++;
-  }));
-  return{total,done,pct:total>0?Math.round(done/total*100):0};
-}
-
-function getSortedSyllabus(){
-  const today=startOfDay(new Date());
-  return[...SYLLABUS_DATA].sort((a,b)=>{
-    const aD=startOfDay(new Date(a.examDate));
-    const bD=startOfDay(new Date(b.examDate));
-    const aDone=aD<today,bDone=bD<today;
-    if(aDone&&!bDone)return 1;
-    if(!aDone&&bDone)return-1;
-    return aD-bD;
-  });
-}
-
-function renderSyllabus(){
-  const stats=getSylStats();
-  document.getElementById('syllabusProgressLabel').textContent=`${stats.done} of ${stats.total} topics done (${stats.pct}%)`;
-  document.getElementById('syllabusProgressFill').style.width=stats.pct+'%';
-  document.getElementById('syllabusProgressText').textContent=stats.pct+'%';
-  
-  const container=document.getElementById('syllabusAccordion');
-  const openStates={};
-  container.querySelectorAll('.syllabus-subject').forEach(el=>{
-    openStates[el.id.replace('syl-','')]=el.classList.contains('open');
-  });
-  
-  container.innerHTML='';
-  const today=startOfDay(new Date());
-  const sorted=getSortedSyllabus();
-  const nextExam=getNextExam();
-
-  sorted.forEach(subject=>{
-    const subStats=getSubjStats(subject);
-    const examDate=startOfDay(new Date(subject.examDate));
-    const examDone=examDate<today;
-    const isExamToday=examDate.getTime()===today.getTime();
-    const dl=daysUntil(subject.examDate);
-    const isOpen=openStates[subject.id]||false;
-    const isNextExam=nextExam&&subject.examDate===nextExam.date;
-    
-    const div=document.createElement('div');
-    let cls='syllabus-subject '+subject.borderClass+(isOpen?' open':'');
-    if(examDone)cls+=' exam-done-subject';
-    if(isNextExam&&!examDone)cls+=' next-exam-subject';
-    div.className=cls;
-    div.id='syl-'+subject.id;
-
-    let examInfo='',tagHTML='';
-    if(isExamToday){
-      examInfo='<span style="color:var(--accent-red);font-weight:800">📝 EXAM TODAY!</span>';
-      tagHTML='<span class="next-exam-tag">📝 TODAY</span>';
-    } else if(examDone){
-      examInfo='<span style="color:#9ca3af">✅ Exam done</span>';
-      tagHTML='<span class="exam-done-tag">✅ Done</span>';
-    } else {
-      examInfo=`<span style="color:var(--accent-orange)">📅 ${dl}d left</span>`;
-      if(isNextExam)tagHTML='<span class="next-exam-tag">⭐ NEXT UP</span>';
-    }
-
-    let sectionsHTML='';
-    subject.sections.forEach((sec,si)=>{
-      let itemsHTML='';
-      sec.items.forEach((item,ii)=>{
-        const k=sylKey(subject.id,si,ii);
-        const ch=sylState[k]===true;
-        const sticker=rewardStickers[(si*7+ii)%rewardStickers.length];
-        itemsHTML+=`<div class="syllabus-item ${ch?'checked':''}" onclick="toggleSyl('${subject.id}',${si},${ii},event)">
-          <div class="syl-checkbox">${ch?'✓':''}</div>
-          <span class="syl-text">${escHtml(item)}</span>
-          <span class="syl-sticker">${sticker}</span>
-        </div>`;
-      });
-      sectionsHTML+=`<div class="syllabus-section-title">${sec.title}</div>${itemsHTML}`;
-    });
-
-    div.innerHTML=`
-      <div class="syllabus-subject-header" onclick="toggleSylAcc('${subject.id}')">
-        <div class="syllabus-subject-left">
-          <span class="syllabus-subject-emoji">${subject.emoji}</span>
-          <div>
-            <div class="syllabus-subject-name">${subject.name} ${tagHTML}</div>
-            <div class="syllabus-subject-progress">${subStats.done}/${subStats.total} done · ${examInfo}</div>
-          </div>
-        </div>
-        <div class="syllabus-subject-right">
-          <div class="syllabus-mini-bar">
-            <div class="syllabus-mini-fill" style="width:${subStats.pct}%;background:${subStats.pct===100?'var(--accent-green)':subStats.pct>50?'var(--accent-blue)':'var(--accent-orange)'}"></div>
-          </div>
-          <span style="font-weight:800;font-size:0.8rem;color:${subStats.pct===100?'var(--accent-green)':'var(--text-light)'}">${subStats.pct}%</span>
-          <span class="syllabus-toggle-arrow">▼</span>
-        </div>
-      </div>
-      <div class="syllabus-subject-body">${sectionsHTML}</div>
-    `;
-    container.appendChild(div);
-  });
-}
-
-// ============================================================
-//  TODO - WITH HEARTS
-// ============================================================
-function loadTodos(){
-  const r=localStorage.getItem(LS_TODO);
-  if(r){try{return JSON.parse(r)}catch(e){}}
-  return{today:[],week:[]};
-}
-
-function saveTodos(t){localStorage.setItem(LS_TODO,JSON.stringify(t))}
-
-let todos=loadTodos();
-
-function addTodo(col){
-  const inp=document.getElementById(col==='today'?'todayInput':'weekInput');
-  const txt=inp.value.trim();
-  if(!txt)return;
-  todos[col].push({id:Date.now(),text:txt,done:false});
-  saveTodos(todos);
-  inp.value='';
-  renderTodos();
-  updateHomeStats();
-}
-
-function toggleTodo(col,id,element){
-  const item=todos[col].find(t=>t.id===id);
-  if(item){
-    const wasChecked = item.done;
-    item.done=!item.done;
-    saveTodos(todos);
-    
-    // Launch hearts if checking
-    if (!wasChecked && element) {
-      floatHearts(element);
-    }
-    
-    renderTodos();
-    updateHomeStats();
-  }
-}
-
-function deleteTodo(col,id){
-  todos[col]=todos[col].filter(t=>t.id!==id);
-  saveTodos(todos);
-  renderTodos();
-  updateHomeStats();
-}
-
-function moveTodo(from,id){
-  const to=from==='today'?'week':'today';
-  const idx=todos[from].findIndex(t=>t.id===id);
-  if(idx===-1)return;
-  const[item]=todos[from].splice(idx,1);
-  todos[to].push(item);
-  saveTodos(todos);
-  renderTodos();
-  updateHomeStats();
-}
-
-function clearDoneTodos(col){
-  todos[col]=todos[col].filter(t=>!t.done);
-  saveTodos(todos);
-  renderTodos();
-  updateHomeStats();
-}
-
-function renderTodoCol(col){
-  const listEl=document.getElementById(col==='today'?'todayList':'weekList');
-  const countEl=document.getElementById(col==='today'?'todayCount':'weekCount');
-  const items=todos[col];
-  const mi=col==='today'?'➡️':'⬅️';
-  const mt=col==='today'?'Move to Week':'Move to Today';
-  
-  countEl.textContent=items.length;
-  
-  if(!items.length){
-    listEl.innerHTML=`<div class="todo-empty"><span class="empty-emoji">${col==='today'?'🌤️':'📅'}</span>No tasks yet!<br>Add one above ☝️</div>`;
+function addCustomSession() {
+  const name = document.getElementById('newSessionName').value.trim();
+  const time = document.getElementById('newSessionTime').value.trim();
+  if (!name || !time) {
+    showToast('Please fill in both fields!', true);
     return;
   }
-  
-  listEl.innerHTML='';
-  items.forEach(item=>{
-    const el=document.createElement('div');
-    el.className='todo-item'+(item.done?' done':'');
-    
-    const checkDiv = document.createElement('div');
-    checkDiv.className = 'todo-check';
-    checkDiv.textContent = item.done ? '✓' : '';
-    checkDiv.onclick = function() { toggleTodo(col, item.id, checkDiv); };
-    
-    const textSpan = document.createElement('span');
-    textSpan.className = 'todo-text';
-    textSpan.textContent = item.text;
-    
-    const actionsDiv = document.createElement('div');
-    actionsDiv.className = 'todo-actions';
-    actionsDiv.innerHTML = `
-      <button class="todo-action-btn move-btn" title="${mt}">${mi}</button>
-      <button class="todo-action-btn delete-btn" title="Delete">🗑️</button>
-    `;
-    
-    actionsDiv.querySelector('.move-btn').onclick = function() { moveTodo(col, item.id); };
-    actionsDiv.querySelector('.delete-btn').onclick = function() { deleteTodo(col, item.id); };
-    
-    el.appendChild(checkDiv);
-    el.appendChild(textSpan);
-    el.appendChild(actionsDiv);
-    
-    listEl.appendChild(el);
+  state.timetable.push({name, time, sticker: '📖', checked: false});
+  document.getElementById('newSessionName').value = '';
+  document.getElementById('newSessionTime').value = '';
+  showToast('✅ Session added!');
+  saveState();
+  renderTimetable();
+}
+
+function openEditModal(index) {
+  state.editingSessionIndex = index;
+  const session = state.timetable[index];
+  document.getElementById('editName').value = session.name;
+  document.getElementById('editTime').value = session.time;
+  document.getElementById('editOverlay').style.display = 'flex';
+}
+
+function closeEditModal() {
+  document.getElementById('editOverlay').style.display = 'none';
+  state.editingSessionIndex = null;
+}
+
+function saveEditSession() {
+  if (state.editingSessionIndex === null) return;
+  const name = document.getElementById('editName').value.trim();
+  const time = document.getElementById('editTime').value.trim();
+  if (!name || !time) {
+    showToast('Both fields required!', true);
+    return;
+  }
+  state.timetable[state.editingSessionIndex].name = name;
+  state.timetable[state.editingSessionIndex].time = time;
+  saveState();
+  renderTimetable();
+  closeEditModal();
+  showToast('✅ Session updated!');
+}
+
+function deleteSession(index) {
+  // Prevent deletion if only 2 sessions left
+  if (state.timetable.length <= 2) {
+    showToast('⚠️ Cannot delete! Minimum 2 sessions required for streak!', true);
+    return;
+  }
+  if (!confirm('Delete this session?')) return;
+  state.timetable.splice(index, 1);
+  saveState();
+  renderTimetable();
+  showToast('🗑️ Session deleted');
+}
+// ============================================
+// SYLLABUS PAGE
+// ============================================
+function getSyllabusPercentage() {
+  let total = 0, checked = 0;
+  SYLLABUS_DATA.forEach(subject => {
+    if (state.syllabus[subject.id]) {
+      Object.values(state.syllabus[subject.id]).forEach(value => {
+        total++;
+        if (value) checked++;
+      });
+    }
   });
+  return total > 0 ? Math.round((checked / total) * 100) : 0;
 }
 
-function renderTodos(){
-  renderTodoCol('today');
-  renderTodoCol('week');
+function renderSyllabus() {
+  const today = getToday();
+  let totalItems = 0, checkedItems = 0;
+  
+  SYLLABUS_DATA.forEach(subject => {
+    if (state.syllabus[subject.id]) {
+      Object.values(state.syllabus[subject.id]).forEach(value => {
+        totalItems++;
+        if (value) checkedItems++;
+      });
+    }
+  });
+  
+  const percentage = totalItems > 0 ? Math.round((checkedItems / totalItems) * 100) : 0;
+  
+  document.getElementById('syllabusProgressLabel').textContent = `${checkedItems} of ${totalItems} topics done (${percentage}%)`;
+  document.getElementById('syllabusProgressFill').style.width = percentage + '%';
+  document.getElementById('syllabusProgressText').textContent = percentage + '%';
+  
+  const accordion = document.getElementById('syllabusAccordion');
+  const nextExamSubject = SYLLABUS_DATA.find(s => s.examDate >= today);
+  
+  accordion.innerHTML = SYLLABUS_DATA.map(subject => {
+    const isExamDone = subject.examDate < today;
+    const isNextExam = nextExamSubject && nextExamSubject.id === subject.id;
+    
+    let subjectChecked = 0, subjectTotal = 0;
+    subject.sections.forEach(section => {
+      section.items.forEach(item => {
+        subjectTotal++;
+        if (state.syllabus[subject.id] && state.syllabus[subject.id][item]) {
+          subjectChecked++;
+        }
+      });
+    });
+    
+    const subjectPercent = subjectTotal > 0 ? Math.round((subjectChecked / subjectTotal) * 100) : 0;
+    const examDateFormatted = formatDate(subject.examDate).full;
+    
+    return `
+      <div class="syllabus-subject ${subject.borderClass} ${isExamDone ? 'exam-done-subject' : ''} ${isNextExam ? 'next-exam-subject' : ''}" data-subject="${subject.id}">
+        <div class="syllabus-subject-header" onclick="toggleSyllabusSubject('${subject.id}')">
+          <div class="syllabus-subject-left">
+            <span class="syllabus-subject-emoji">${subject.emoji}</span>
+            <div>
+              <div class="syllabus-subject-name">
+                ${subject.name}
+                ${isNextExam ? '<span class="next-exam-tag">📌 NEXT</span>' : ''}
+                ${isExamDone ? '<span class="exam-done-tag">✓ DONE</span>' : ''}
+              </div>
+              <div class="syllabus-subject-progress">${subjectChecked}/${subjectTotal} topics • Exam: ${examDateFormatted}</div>
+            </div>
+          </div>
+          <div class="syllabus-subject-right">
+            <div class="syllabus-mini-bar">
+              <div class="syllabus-mini-fill" style="width:${subjectPercent}%"></div>
+            </div>
+            <span class="syllabus-toggle-arrow">▼</span>
+          </div>
+        </div>
+        <div class="syllabus-subject-body">
+          ${subject.sections.map(section => `
+            <div class="syllabus-section-title">${section.title}</div>
+            ${section.items.map(item => {
+              const checked = state.syllabus[subject.id] && state.syllabus[subject.id][item];
+              const safeItem = item.replace(/'/g, "\\'");
+              return `
+                <div class="syllabus-item ${checked ? 'checked' : ''}" onclick="toggleSyllabusItem('${subject.id}', '${safeItem}')">
+                  <div class="syl-checkbox">${checked ? '✓' : ''}</div>
+                  <div class="syl-text">${item}</div>
+                  <div class="syl-sticker">⭐</div>
+                </div>
+              `;
+            }).join('')}
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }).join('');
 }
 
-// ============================================================
-//  HOME
-// ============================================================
-function updateHomeStats(){
-  const dl=daysUntil(FIRST_EXAM);
-  document.getElementById('statDaysLeft').textContent=Math.max(0,dl);
-  document.getElementById('statStreak').textContent=ttState.streak;
+function toggleSyllabusSubject(subject) {
+  const elem = document.querySelector(`[data-subject="${subject}"]`);
+  elem.classList.toggle('open');
+}
+
+function toggleSyllabusItem(subjectId, item) {
+  if (!state.syllabus[subjectId]) state.syllabus[subjectId] = {};
+  state.syllabus[subjectId][item] = !state.syllabus[subjectId][item];
+  if (state.syllabus[subjectId][item]) {
+    addXP(5);
+    addFloatingHeart();
+    changePandaEmotion('love');
+  }
+  checkBadges();
+  saveState();
+  renderSyllabus();
+  updateStats();
+}
+
+// ============================================
+// TODO PAGE
+// ============================================
+function renderTodos() {
+  ['today', 'week'].forEach(column => {
+    const list = document.getElementById(`${column}List`);
+    const todos = state.todos[column];
+    document.getElementById(`${column}Count`).textContent = todos.length;
+    if (todos.length === 0) {
+      list.innerHTML = '<div class="todo-empty"><span class="empty-emoji">✨</span>No tasks yet! Add one above.</div>';
+    } else {
+      list.innerHTML = todos.map((todo, index) => `
+        <div class="todo-item ${todo.done ? 'done' : ''}" data-column="${column}" data-index="${index}">
+          <div class="todo-check" onclick="toggleTodo('${column}', ${index})">${todo.done ? '✓' : ''}</div>
+          <div class="todo-text">${todo.text}</div>
+          <div class="todo-actions">
+            <button class="todo-action-btn move-btn" onclick="moveTodo('${column}', ${index})" title="Move">↔️</button>
+            <button class="todo-action-btn delete-btn" onclick="deleteTodo('${column}', ${index})" title="Delete">✕</button>
+          </div>
+        </div>
+      `).join('');
+    }
+  });
+  checkBadges();
+  updateStats();
+}
+
+function addTodo(column) {
+  const input = document.getElementById(`${column}Input`);
+  const text = input.value.trim();
+  if (!text) { showToast('Please enter a task!', true); return; }
+  state.todos[column].push({text, done: false});
+  input.value = '';
+  addXP(5);
+  showToast('✅ Task added!');
+  saveState();
+  renderTodos();
+}
+
+function toggleTodo(column, index) {
+  state.todos[column][index].done = !state.todos[column][index].done;
+  if (state.todos[column][index].done) { addXP(3); addFloatingHeart(); }
+  saveState();
+  renderTodos();
+}
+
+function moveTodo(column, index) {
+  const todo = state.todos[column][index];
+  const targetColumn = column === 'today' ? 'week' : 'today';
+  state.todos[targetColumn].push(todo);
+  state.todos[column].splice(index, 1);
+  showToast(`📌 Moved to ${targetColumn === 'today' ? 'Today' : 'This Week'}!`);
+  saveState();
+  renderTodos();
+}
+
+function deleteTodo(column, index) {
+  state.todos[column].splice(index, 1);
+  showToast('🗑️ Task deleted');
+  saveState();
+  renderTodos();
+}
+
+function clearDoneTodos(column) {
+  const before = state.todos[column].length;
+  state.todos[column] = state.todos[column].filter(t => !t.done);
+  const removed = before - state.todos[column].length;
+  if (removed > 0) {
+    showToast(`🧹 Cleared ${removed} task${removed > 1 ? 's' : ''}!`);
+    saveState();
+    renderTodos();
+  }
+}
+
+// ============================================
+// STATS UPDATE
+// ============================================
+function updateStats() {
+  const today = getToday();
+  const daysLeft = Math.max(0, getDaysBetween(today, FIRST_EXAM));
   
-  const dc=getCheckedCount();
-  document.getElementById('statTodayDone').textContent=dc+'/'+sessions.length;
-  document.getElementById('statTodos').textContent=todos.today.length+todos.week.length;
+  document.getElementById('statDaysLeft').textContent = daysLeft;
+  document.getElementById('statStreak').textContent = state.streak;
   
-  const ss=getSylStats();
-  document.getElementById('statSyllabus').textContent=ss.pct+'%';
+  const checkedSessions = state.timetable.filter(s => s.checked).length;
+  document.getElementById('statTodayDone').textContent = `${checkedSessions}/${state.timetable.length}`;
   
-  const ne=getNextExam();
-  if(ne){
-    const nd=daysUntil(ne.date);
-    document.getElementById('miniCountdown').textContent=nd===0?`📝 ${ne.subject} TODAY!`:`${ne.emoji} ${ne.subject} in ${nd}d`;
+  const totalTodos = state.todos.today.length + state.todos.week.length;
+  document.getElementById('statTodos').textContent = totalTodos;
+  
+  document.getElementById('statSyllabus').textContent = getSyllabusPercentage() + '%';
+  
+  document.getElementById('miniCountdown').textContent = `${daysLeft} days to first exam`;
+  document.getElementById('miniTimetable').textContent = `${checkedSessions}/${state.timetable.length} sessions done`;
+  document.getElementById('miniSyllabus').textContent = `${getSyllabusPercentage()}% complete`;
+  document.getElementById('miniTodo').textContent = `${totalTodos} active tasks`;
+  
+  const nextExam = getNextExam();
+  document.getElementById('miniDatesheet').textContent = nextExam ? `Next: ${nextExam.subject}` : 'All done!';
+}
+
+// ============================================
+// VISUAL EFFECTS
+// ============================================
+function addFloatingHeart() {
+  const heart = document.createElement('div');
+  heart.className = 'floating-heart';
+  heart.textContent = ['❤️', '💖', '💕', '💗', '💝'][Math.floor(Math.random() * 5)];
+  heart.style.left = Math.random() * window.innerWidth + 'px';
+  heart.style.top = window.innerHeight / 2 + 'px';
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 1000);
+}
+
+function launchConfetti() {
+  const symbols = ['🎉', '⭐', '✨', '🎊', '💫', '🌟'];
+  for (let i = 0; i < 30; i++) {
+    setTimeout(() => {
+      const piece = document.createElement('div');
+      piece.className = 'confetti-piece';
+      piece.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+      piece.style.left = Math.random() * window.innerWidth + 'px';
+      piece.style.fontSize = (Math.random() * 20 + 15) + 'px';
+      piece.style.animation = `confettiFall ${Math.random() * 2 + 2}s linear`;
+      document.body.appendChild(piece);
+      setTimeout(() => piece.remove(), 4000);
+    }, i * 50);
+  }
+}
+
+// ============================================
+// POPUPS
+// ============================================
+function checkDailyPopup() {
+  const today = getToday();
+  if (state.lastVisitDate !== today) {
+    state.lastVisitDate = today;
+    saveState();
+    showDailyPopup();
+  }
+}
+
+function showDailyPopup() {
+  const hour = new Date().getHours();
+  let emoji, title, text;
+  if (hour < 12) {
+    emoji = '🌞'; title = 'Good Morning, Champion!'; text = "Rise and shine! Today is YOUR day! Let's make it count! 🚀";
+  } else if (hour < 17) {
+    emoji = '☀️'; title = 'Good Afternoon, Superstar!'; text = "Keep pushing forward! You're doing great! 💪";
   } else {
-    document.getElementById('miniCountdown').textContent='🎉 All exams done!';
+    emoji = '🌙'; title = 'Good Evening, Achiever!'; text = "Time to review and recharge! You've got this! ✨";
+  }
+  document.getElementById('dailyPopupEmoji').textContent = emoji;
+  document.getElementById('dailyPopupTitle').textContent = title;
+  document.getElementById('dailyPopupText').textContent = text;
+  document.getElementById('dailyPopup').className = 'daily-popup';
+  document.getElementById('dailyPopupOverlay').style.display = 'flex';
+  changePandaEmotion('waving');
+}
+
+function closeDailyPopup() {
+  document.getElementById('dailyPopupOverlay').style.display = 'none';
+  changePandaEmotion('happy');
+}
+
+function showLevelUpPopup() {
+  document.getElementById('dailyPopupEmoji').textContent = '🎉';
+  document.getElementById('dailyPopupTitle').textContent = 'LEVEL UP!';
+  document.getElementById('dailyPopupText').textContent = `You're now Level ${state.level}! Keep crushing it! 🚀`;
+  document.getElementById('dailyPopup').className = 'daily-popup level-up-popup';
+  document.getElementById('dailyPopupOverlay').style.display = 'flex';
+  changePandaEmotion('celebrating');
+}
+
+// ============================================
+// CONVERSATIONAL MEMORY
+// ============================================
+function addToMemory(userMessage, botResponse) {
+  state.conversationMemory.push({
+    timestamp: new Date().toISOString(),
+    user: userMessage,
+    bot: botResponse,
+    date: getToday()
+  });
+  if (state.conversationMemory.length > 50) {
+    state.conversationMemory = state.conversationMemory.slice(-50);
+  }
+  saveState();
+}
+
+function getLastConversation() {
+  if (state.conversationMemory.length === 0) return null;
+  return state.conversationMemory[state.conversationMemory.length - 1];
+}
+
+// ============================================
+// STUDY TIMER FUNCTIONS
+// ============================================
+function startStudyTimer(subject) {
+  if (state.studyTimer.isRunning && !state.studyTimer.isPaused) {
+    return `I'm already timing your ${state.studyTimer.subject} session! 📚\n\nSay "pause timer" to pause, or "stop timer" to end it.`;
+  }
+  if (state.studyTimer.isPaused) {
+    return resumeStudyTimer();
+  }
+  state.studyTimer = {
+    isRunning: true,
+    isPaused: false,
+    subject: subject || 'Study',
+    startTime: Date.now(),
+    pausedTime: null,
+    accumulatedTime: 0
+  };
+  saveState();
+  startTimerDisplay();
+  return `⏱️ Timer started for ${subject || 'Study'}! 🚀\n\nI'm now tracking your study time. Say:\n• "Pandy pause" - Pause timer\n• "Pandy stop" - Stop & log time\n• "How long?" - Check elapsed time\n\nGood luck! You've got this! 💪🐼`;
+}
+
+function pauseStudyTimer() {
+  if (!state.studyTimer.isRunning) {
+    return "No timer is running! Say 'Pandy start [subject]' to begin! ⏱️";
+  }
+  if (state.studyTimer.isPaused) {
+    return "Timer is already paused! Say 'Pandy resume' to continue! ⏸️";
+  }
+  const elapsed = Date.now() - state.studyTimer.startTime;
+  state.studyTimer.accumulatedTime += elapsed;
+  state.studyTimer.isPaused = true;
+  state.studyTimer.pausedTime = Date.now();
+  saveState();
+  updateTimerDisplay();
+  const timeStr = formatTime(Math.floor(state.studyTimer.accumulatedTime / 1000));
+  return `⏸️ Timer paused!\n\n📚 Subject: ${state.studyTimer.subject}\n⏰ Time so far: ${timeStr}\n\nSay "Pandy resume" to continue or "Pandy stop" to end the session.\n\n${getBreakSuggestion()}`;
+}
+
+function resumeStudyTimer() {
+  if (!state.studyTimer.isRunning) {
+    return "No timer to resume! Say 'Pandy start [subject]' to begin! ⏱️";
+  }
+  if (!state.studyTimer.isPaused) {
+    return "Timer is already running! 🏃‍♂️";
+  }
+  state.studyTimer.isPaused = false;
+  state.studyTimer.startTime = Date.now();
+  saveState();
+  startTimerDisplay();
+  const timeStr = formatTime(Math.floor(state.studyTimer.accumulatedTime / 1000));
+  return `▶️ Timer resumed!\n\n📚 Subject: ${state.studyTimer.subject}\n⏰ Previous time: ${timeStr}\n\nKeep going! You're doing great! 💪🐼`;
+}
+
+function stopStudyTimer() {
+  if (!state.studyTimer.isRunning) {
+    return "No timer is running right now! Say 'Pandy start [subject]' to begin! ⏱️";
+  }
+  let totalTime = state.studyTimer.accumulatedTime;
+  if (!state.studyTimer.isPaused) {
+    totalTime += Date.now() - state.studyTimer.startTime;
+  }
+  const elapsed = Math.floor(totalTime / 1000);
+  const subject = state.studyTimer.subject;
+  
+  const session = {
+    subject: subject,
+    duration: elapsed,
+    date: getToday(),
+    timestamp: new Date().toISOString()
+  };
+  state.studyLog.push(session);
+  
+  const weekKey = getWeekKey();
+  if (!state.weeklyStudyLog[weekKey]) {
+    state.weeklyStudyLog[weekKey] = {};
+  }
+  if (!state.weeklyStudyLog[weekKey][subject]) {
+    state.weeklyStudyLog[weekKey][subject] = 0;
+  }
+  state.weeklyStudyLog[weekKey][subject] += elapsed;
+  
+  state.studyTimer = {
+    isRunning: false,
+    isPaused: false,
+    subject: null,
+    startTime: null,
+    pausedTime: null,
+    accumulatedTime: 0
+  };
+  
+  if (timerInterval) {
+    clearInterval(timerInterval);
+    timerInterval = null;
+  }
+  saveState();
+  removeTimerDisplay();
+  
+  const minutes = Math.floor(elapsed / 60);
+  if (minutes >= 1) {
+    addXP(minutes * 2);
   }
   
-  document.getElementById('miniTimetable').textContent=dc+'/'+sessions.length+' sessions '+(dc>=minStreakCount?'🔥':'📖');
-  document.getElementById('miniSyllabus').textContent=ss.done+'/'+ss.total+' ('+ss.pct+'%) '+(ss.pct===100?'🎉':'📋');
+  const timeStr = formatTime(elapsed);
+  return `⏱️ Timer stopped!\n\n📊 Session Summary:\n📚 Subject: ${subject}\n⏰ Duration: ${timeStr}\n✨ XP Earned: +${minutes * 2} XP\n\n${getBreakSuggestion()}\n\nGreat work! 🐼💪`;
+}
+
+function getElapsedTime() {
+  if (!state.studyTimer.isRunning) {
+    return "No timer running! Start one by saying 'Pandy start [subject]' 📚";
+  }
+  let totalTime = state.studyTimer.accumulatedTime;
+  if (!state.studyTimer.isPaused) {
+    totalTime += Date.now() - state.studyTimer.startTime;
+  }
+  const elapsed = Math.floor(totalTime / 1000);
+  const timeStr = formatTime(elapsed);
+  let status = state.studyTimer.isPaused ? "⏸️ PAUSED" : "▶️ RUNNING";
+  let encouragement = "";
+  if (elapsed < 600) {
+    encouragement = "Just getting started! Keep going! 🚀";
+  } else if (elapsed < 1800) {
+    encouragement = "Great focus! You're in the zone! 🔥";
+  } else if (elapsed < 3600) {
+    encouragement = "Amazing dedication! Consider a short break soon! 💪";
+  } else {
+    encouragement = "Incredible! But please take a break - your brain needs it! 🧠💤";
+  }
+  return `⏱️ ${state.studyTimer.subject} Session\n\nStatus: ${status}\n⏰ Elapsed: ${timeStr}\n\n${encouragement}`;
+}
+
+function formatTime(seconds) {
+  const hrs = Math.floor(seconds / 3600);
+  const mins = Math.floor((seconds % 3600) / 60);
+  const secs = seconds % 60;
+  if (hrs > 0) {
+    return `${hrs}h ${mins}m ${secs}s`;
+  } else if (mins > 0) {
+    return `${mins}m ${secs}s`;
+  } else {
+    return `${secs}s`;
+  }
+}
+
+function getWeekKey() {
+  const now = new Date();
+  const year = now.getFullYear();
+  const startOfYear = new Date(year, 0, 1);
+  const days = Math.floor((now - startOfYear) / (24 * 60 * 60 * 1000));
+  const weekNum = Math.ceil((days + 1) / 7);
+  return `${year}-W${weekNum}`;
+}
+
+function startTimerDisplay() {
+  if (timerInterval) {
+    clearInterval(timerInterval);
+  }
+  updateTimerDisplay();
+  timerInterval = setInterval(() => {
+    if (state.studyTimer.isRunning && !state.studyTimer.isPaused) {
+      updateTimerDisplay();
+    }
+  }, 1000);
+}
+
+function updateTimerDisplay() {
+  let timerBadge = document.getElementById('timerBadge');
+  if (state.studyTimer.isRunning) {
+    if (!timerBadge) {
+      timerBadge = document.createElement('div');
+      timerBadge.id = 'timerBadge';
+      const headerInfo = document.querySelector('.chat-header-info');
+      if (headerInfo) {
+        headerInfo.appendChild(timerBadge);
+      }
+    }
+    let totalTime = state.studyTimer.accumulatedTime;
+    if (!state.studyTimer.isPaused) {
+      totalTime += Date.now() - state.studyTimer.startTime;
+    }
+    const elapsed = Math.floor(totalTime / 1000);
+    const mins = Math.floor(elapsed / 60);
+    const secs = elapsed % 60;
+    if (state.studyTimer.isPaused) {
+      timerBadge.className = 'paused';
+      timerBadge.innerHTML = `⏸️ ${state.studyTimer.subject}: ${mins}:${secs.toString().padStart(2, '0')} (Paused)`;
+    } else {
+      timerBadge.className = '';
+      timerBadge.innerHTML = `⏱️ ${state.studyTimer.subject}: ${mins}:${secs.toString().padStart(2, '0')}`;
+    }
+  } else {
+    removeTimerDisplay();
+  }
+}
+
+function removeTimerDisplay() {
+  const timerBadge = document.getElementById('timerBadge');
+  if (timerBadge) {
+    timerBadge.remove();
+  }
+  if (timerInterval) {
+    clearInterval(timerInterval);
+    timerInterval = null;
+  }
+}
+
+// ============================================
+// STUDY STATISTICS
+// ============================================
+function getDailyStudyStats() {
+  const today = getToday();
+  const todaySessions = state.studyLog.filter(s => s.date === today);
+  let totalSeconds = 0;
+  const bySubject = {};
+  todaySessions.forEach(session => {
+    totalSeconds += session.duration;
+    if (!bySubject[session.subject]) {
+      bySubject[session.subject] = 0;
+    }
+    bySubject[session.subject] += session.duration;
+  });
+  return {
+    totalTime: formatTime(totalSeconds),
+    totalSeconds: totalSeconds,
+    sessions: todaySessions.length,
+    bySubject: bySubject
+  };
+}
+
+function getWeeklyStudyStats() {
+  const weekKey = getWeekKey();
+  const weekData = state.weeklyStudyLog[weekKey] || {};
+  let totalSeconds = 0;
+  Object.values(weekData).forEach(secs => {
+    totalSeconds += secs;
+  });
+  return {
+    totalTime: formatTime(totalSeconds),
+    totalSeconds: totalSeconds,
+    bySubject: weekData
+  };
+}
+
+function getStudyStatsResponse() {
+  const daily = getDailyStudyStats();
+  const weekly = getWeeklyStudyStats();
+  let response = `📊 Your Study Statistics\n\n`;
+  response += `📅 TODAY:\n`;
+  response += `⏰ Total: ${daily.totalTime}\n`;
+  response += `📚 Sessions: ${daily.sessions}\n`;
+  if (Object.keys(daily.bySubject).length > 0) {
+    response += `\nBy Subject:\n`;
+    Object.entries(daily.bySubject).forEach(([subj, secs]) => {
+      response += `• ${subj}: ${formatTime(secs)}\n`;
+    });
+  }
+  response += `\n📆 THIS WEEK:\n`;
+  response += `⏰ Total: ${weekly.totalTime}\n`;
+  if (Object.keys(weekly.bySubject).length > 0) {
+    response += `\nBy Subject:\n`;
+    Object.entries(weekly.bySubject).forEach(([subj, secs]) => {
+      response += `• ${subj}: ${formatTime(secs)}\n`;
+    });
+  }
+  response += `\nKeep it up! You're doing amazing! 🐼✨`;
+  return response;
+}
+
+// ============================================
+// BREAK SUGGESTIONS
+// ============================================
+function getBreakSuggestion() {
+  const suggestion = BREAK_SUGGESTIONS[Math.floor(Math.random() * BREAK_SUGGESTIONS.length)];
+  return `🧘 Break Suggestion (${suggestion.duration} min):\n${suggestion.activity}`;
+}
+
+function getMultipleBreakSuggestions() {
+  const shuffled = [...BREAK_SUGGESTIONS].sort(() => 0.5 - Math.random());
+  const selected = shuffled.slice(0, 3);
+  let response = "🧘 Here are some break ideas for you:\n\n";
+  selected.forEach((s, i) => {
+    response += `${i + 1}. ${s.activity} (${s.duration} min)\n`;
+  });
+  response += "\nPick one and refresh your mind! 🐼✨";
+  return response;
+}
+
+// ============================================
+// CONTEXT-AWARE MESSAGES
+// ============================================
+function getContextAwareGreeting() {
+  const hour = new Date().getHours();
+  const today = getToday();
+  let greeting = "";
+  if (hour < 12) {
+    greeting = "Good morning! ☀️ ";
+  } else if (hour < 17) {
+    greeting = "Good afternoon! 🌤️ ";
+  } else if (hour < 21) {
+    greeting = "Good evening! 🌆 ";
+  } else {
+    greeting = "Hey night owl! 🌙 ";
+  }
+  const upcomingExam = DATESHEET.find(e => {
+    const days = getDaysBetween(today, e.date);
+    return days > 0 && days <= 5 && e.type === 'exam';
+  });
+  if (upcomingExam) {
+    const days = getDaysBetween(today, upcomingExam.date);
+    greeting += `${upcomingExam.subject} exam in ${days} day${days > 1 ? 's' : ''}! `;
+  }
+  const checkedToday = state.timetable.filter(s => s.checked).length;
+  const needed = state.minStreakChecks - checkedToday;
+  if (needed > 0 && hour >= 18) {
+    greeting += `\n\n⚠️ Complete ${needed} more session(s) to keep your ${state.streak}-day streak!`;
+  }
+  return greeting;
+}
+
+function getPandyMoodResponse() {
+  const hour = new Date().getHours();
+  let timeOfDay;
+  if (hour < 12) {
+    timeOfDay = 'morning';
+  } else if (hour < 17) {
+    timeOfDay = 'afternoon';
+  } else if (hour < 21) {
+    timeOfDay = 'evening';
+  } else {
+    timeOfDay = 'night';
+  }
+  const responses = PANDY_HOW_ARE_YOU[timeOfDay];
+  const response = responses[Math.floor(Math.random() * responses.length)];
+  let followUp = "\n\nHow about you? How's studying going? 📚";
+  const lastConvo = getLastConversation();
+  if (lastConvo && lastConvo.user.toLowerCase().includes('tired')) {
+    followUp = "\n\nLast time you seemed tired. Feeling better today? 💪";
+  } else if (lastConvo && lastConvo.user.toLowerCase().includes('stress')) {
+    followUp = "\n\nI remember you were stressed. Everything okay now? 🤗";
+  }
+  return response + followUp;
+}
+
+function getPandyDiaryEntry() {
+  const entry = PANDY_DIARY[state.pandyDiaryIndex];
+  state.pandyDiaryIndex = (state.pandyDiaryIndex + 1) % PANDY_DIARY.length;
+  saveState();
+  return `📔 PANDY'S DIARY\n\n${entry.title}\n\n${entry.story}`;
+}
+
+function detectSubject(text) {
+  const subjectPatterns = {
+    'SST': /\b(sst|social|history|geography|civics)\b/i,
+    'Hindi': /\b(hindi|हिंदी)\b/i,
+    'English': /\b(english|eng)\b/i,
+    'Science': /\b(science|physics|chemistry|biology)\b/i,
+    'Maths': /\b(math|maths|mathematics)\b/i,
+    'Computer': /\b(computer|comp|coding)\b/i,
+    'GK': /\b(gk|general knowledge)\b/i,
+    'Drawing': /\b(drawing|art|sketch)\b/i
+  };
+  for (const [subject, pattern] of Object.entries(subjectPatterns)) {
+    if (pattern.test(text)) {
+      return subject;
+    }
+  }
+  return null;
+}
+
+// ============================================
+// PANDA EMOTIONS
+// ============================================
+const PANDA_EMOTIONS = {
+  happy: {
+    emoji: '🐼',
+    extras: '<span class="panda-extras sparkle1">✨</span><span class="panda-extras sparkle2">✨</span><span class="panda-extras sparkle3">⭐</span>'
+  },
+  waving: {
+    emoji: '🐼',
+    extras: '<span class="panda-extras hand">👋</span>'
+  },
+  love: {
+    emoji: '🐼',
+    extras: '<span class="panda-extras heart1">💖</span><span class="panda-extras heart2">💗</span><span class="panda-extras heart3">💕</span><span class="panda-extras heart4">💝</span>'
+  },
+  excited: {
+    emoji: '🐼',
+    extras: '<span class="panda-extras star1">⭐</span><span class="panda-extras star2">🌟</span><span class="panda-extras star3">✨</span><span class="panda-extras star4">💫</span>'
+  },
+  thinking: {
+    emoji: '🐼',
+    extras: '<span class="panda-extras thought">💭</span><span class="panda-extras dots">...</span>'
+  },
+  sleepy: {
+    emoji: '🐼',
+    extras: '<span class="panda-extras zzz1">💤</span><span class="panda-extras zzz2">💤</span><span class="panda-extras zzz3">💤</span>'
+  },
+  celebrating: {
+    emoji: '🐼',
+    extras: '<span class="panda-extras confetti1">🎉</span><span class="panda-extras confetti2">🎊</span><span class="panda-extras confetti3">✨</span><span class="panda-extras confetti4">⭐</span><span class="panda-extras party">🎉</span>'
+  }
+};
+
+let emotionTimeout = null;
+
+function changePandaEmotion(emotion) {
+  const container = document.getElementById('pandaContainer');
+  const data = PANDA_EMOTIONS[emotion] || PANDA_EMOTIONS.happy;
+  container.className = `panda-emotion-container panda-${emotion}`;
+  container.innerHTML = data.extras + `<span class="panda-emoji">${data.emoji}</span>`;
+  if (emotionTimeout) {
+    clearTimeout(emotionTimeout);
+  }
+  if (emotion !== 'happy') {
+    emotionTimeout = setTimeout(() => {
+      changePandaEmotion('happy');
+    }, 4000);
+  }
+}
+
+// ============================================
+// CHAT FUNCTIONS
+// ============================================
+function toggleChat() {
+  state.chatOpen = !state.chatOpen;
+  const chatWindow = document.getElementById('chatWindow');
+  chatWindow.style.display = state.chatOpen ? 'flex' : 'none';
+  document.getElementById('chatNotification').style.display = 'none';
+  if (state.chatOpen) {
+    initializeChat();
+    changePandaEmotion('excited');
+    document.getElementById('chatInput').focus();
+  } else {
+    changePandaEmotion('happy');
+  }
+}
+
+function minimizeChat() {
+  state.chatOpen = false;
+  document.getElementById('chatWindow').style.display = 'none';
+  changePandaEmotion('happy');
+}
+
+function initializeChat() {
+  const messages = document.getElementById('chatMessages');
+  if (messages.children.length === 0) {
+    const greeting = getContextAwareGreeting();
+    addChatMessage('bot', `Hey there! 👋 ${greeting}\n\nI'm Pandy, your study buddy! I can:\n• Track your study time ⏱️\n• Give tips & motivation 💪\n• Set reminders ⏰\n• Share stories 📖\n\nTry saying "Pandy start Science" to begin! 🐼`);
+  }
+  if (state.studyTimer.isRunning) {
+    startTimerDisplay();
+  }
+}
+
+function addChatMessage(sender, text) {
+  const messages = document.getElementById('chatMessages');
+  const time = new Date().toLocaleTimeString('en-US', {hour: '2-digit', minute: '2-digit'});
+  const message = document.createElement('div');
+  message.className = `chat-message ${sender}`;
+  message.innerHTML = `
+    <div class="chat-message-avatar">${sender === 'bot' ? '🐼' : '👤'}</div>
+    <div class="chat-message-bubble">
+      <div class="chat-message-text">${text}</div>
+      <div class="chat-message-time">${time}</div>
+    </div>
+  `;
+  messages.appendChild(message);
+  messages.scrollTop = messages.scrollHeight;
+}
+
+function showTypingIndicator() {
+  const messages = document.getElementById('chatMessages');
+  const existing = document.getElementById('typingIndicator');
+  if (existing) return;
+  const indicator = document.createElement('div');
+  indicator.className = 'chat-typing';
+  indicator.id = 'typingIndicator';
+  indicator.innerHTML = `
+    <div class="chat-typing-avatar">🐼</div>
+    <div class="chat-typing-dots">
+      <div class="typing-dot"></div>
+      <div class="typing-dot"></div>
+      <div class="typing-dot"></div>
+    </div>
+  `;
+  messages.appendChild(indicator);
+  messages.scrollTop = messages.scrollHeight;
+}
+
+function removeTypingIndicator() {
+  const indicator = document.getElementById('typingIndicator');
+  if (indicator) indicator.remove();
+}
+
+function sendMessage() {
+  const input = document.getElementById('chatInput');
+  const text = input.value.trim();
+  if (!text) return;
+  addChatMessage('user', text);
+  input.value = '';
+  setTimeout(() => handleBotResponse(text.toLowerCase()), 500);
+}
+
+function sendQuickReply(text) {
+  addChatMessage('user', text);
+  setTimeout(() => handleBotResponse(text.toLowerCase()), 500);
+}
+
+// ============================================
+// MAIN BOT RESPONSE HANDLER
+// ============================================
+function handleBotResponse(userText) {
+  showTypingIndicator();
+  changePandaEmotion('thinking');
   
-  const td=todos.today.filter(t=>t.done).length;
-  const wd=todos.week.filter(t=>t.done).length;
-  document.getElementById('miniTodo').textContent='Today: '+td+'/'+todos.today.length+' · Week: '+wd+'/'+todos.week.length;
-  
-  const examsLeft=DATESHEET.filter(d=>d.type==='exam'&&daysUntil(d.date)>=0).length;
-  const totalExams=DATESHEET.filter(d=>d.type==='exam').length;
-  document.getElementById('miniDatesheet').textContent=(totalExams-examsLeft)+'/'+totalExams+' exams done '+(examsLeft===0?'🎉':'📝');
-  
-  // Update XP and Badges
-  renderXP();
+  setTimeout(() => {
+    removeTypingIndicator();
+    let response = '';
+    let emotion = 'happy';
+    
+    if (userText.match(/how are you|how('re| are) you|how do you feel/i)) {
+      response = getPandyMoodResponse();
+      emotion = 'happy';
+    }
+    else if (userText.match(/pandy\s*(start|begin|timer)/i) || userText.match(/start\s*(studying|timer|session)/i)) {
+      const subject = detectSubject(userText) || 'Study';
+      response = startStudyTimer(subject);
+      emotion = 'excited';
+    }
+    else if (userText.match(/pandy\s*pause/i) || userText.match(/pause\s*(timer|it)?/i) || userText.match(/take\s*a?\s*break/i)) {
+      response = pauseStudyTimer();
+      emotion = 'sleepy';
+    }
+    else if (userText.match(/pandy\s*resume/i) || userText.match(/resume\s*(timer|it)?/i) || userText.match(/continue\s*(studying|timer)?/i)) {
+      response = resumeStudyTimer();
+      emotion = 'excited';
+    }
+    else if (userText.match(/pandy\s*stop/i) || userText.match(/stop\s*(timer|studying|it)?/i) || userText.match(/done\s*studying/i) || userText.match(/end\s*(session|timer)/i)) {
+      response = stopStudyTimer();
+      emotion = 'love';
+    }
+    else if (userText.match(/how long|elapsed|timer status|time spent/i)) {
+      response = getElapsedTime();
+      emotion = 'happy';
+    }
+    else if (userText.match(/study.*(stats|statistics|hours|time)|how much.*(studied|study)/i)) {
+      response = getStudyStatsResponse();
+      emotion = 'excited';
+    }
+    else if (userText.match(/suggest.*break|break.*idea|need.*rest/i)) {
+      response = getMultipleBreakSuggestions();
+      emotion = 'sleepy';
+    }
+    else if (userText.match(/diary|story|tell.*story|inspirat/i)) {
+      response = getPandyDiaryEntry();
+      emotion = 'love';
+    }
+    else if (userText.match(/my stats|stats|progress/i)) {
+      const syllabusPercent = getSyllabusPercentage();
+      const checkedSessions = state.timetable.filter(s => s.checked).length;
+      const daily = getDailyStudyStats();
+      response = `📊 Your Progress:\n\n🔥 Streak: ${state.streak} days\n⚡ Level: ${state.level}\n📋 Syllabus: ${syllabusPercent}%\n✅ Today's Sessions: ${checkedSessions}/${state.timetable.length}\n⏱️ Study Time Today: ${daily.totalTime}\n\nYou're doing amazing! Keep it up! 💪`;
+      emotion = 'excited';
+    }
+    else if (userText.match(/exam|next exam/i)) {
+      const today = getToday();
+      const nextExam = getNextExam();
+      if (nextExam) {
+        const daysLeft = getDaysBetween(today, nextExam.date);
+        response = `📅 Next Exam:\n${nextExam.emoji} ${nextExam.subject}\nDate: ${formatDate(nextExam.date).full}\n⏰ ${daysLeft} days left!\n\nTime to gear up! 🚀`;
+        emotion = 'excited';
+      } else {
+        response = 'All exams done! Time to celebrate! 🎉';
+        emotion = 'celebrating';
+      }
+    }
+    else if (userText.match(/tip|study tip|advice/i)) {
+      response = STUDY_TIPS[Math.floor(Math.random() * STUDY_TIPS.length)];
+      emotion = 'excited';
+    }
+    else if (userText.match(/motivate|inspire|encourage/i)) {
+      response = MOTIVATIONAL_QUOTES[Math.floor(Math.random() * MOTIVATIONAL_QUOTES.length)];
+      emotion = 'love';
+    }
+    else if (userText.match(/joke|funny|laugh/i)) {
+      response = JOKES[Math.floor(Math.random() * JOKES.length)];
+      emotion = 'excited';
+    }
+    else if (userText.match(/^(hello|hi|hey|hola)/i)) {
+      response = getContextAwareGreeting() + "\n\nHow can I help you today? 🐼";
+      emotion = 'waving';
+    }
+    else if (userText.match(/thank/i)) {
+      response = "You're welcome! I'm always here to help you succeed! 💖🐼";
+      emotion = 'love';
+    }
+    else if (userText.match(/tired|exhausted|stressed|overwhelmed/i)) {
+      response = "I hear you, and it's okay to feel this way! 💙\n\n" + getBreakSuggestion() + "\n\nRemember: Progress, not perfection. You're doing better than you think! 🐼✨";
+      emotion = 'sleepy';
+    }
+    else if (userText.match(/good (morning|afternoon|evening|night)/i)) {
+      response = getContextAwareGreeting() + "\n\nReady to make progress today? 📚✨";
+      emotion = 'waving';
+    }
+    else if (userText.match(/what can you do|help|features|commands/i)) {
+      response = `🐼 Here's what I can do:\n
+📊 "My stats" - See your progress
+📅 "Next exam" - Check upcoming exams
+⏱️ "Pandy start [subject]" - Start timer
+⏸️ "Pandy pause" - Pause timer
+▶️ "Pandy resume" - Resume timer
+⏹️ "Pandy stop" - Stop & save time
+📈 "Study stats" - See study hours
+💡 "Study tip" - Get study advice
+🔥 "Motivate me" - Get encouragement
+😂 "Tell a joke" - Have a laugh
+🧘 "Suggest a break" - Break ideas
+📖 "Tell me a story" - Pandy's diary
+
+Just chat naturally! I understand you! 💪`;
+      emotion = 'excited';
+    }
+    else {
+      const responses = [
+        "I'm not sure about that, but you're doing great! Keep going! 💪",
+        "Hmm, try asking about: Stats, Next Exam, Study Tips, or say 'Pandy start' to begin a timer! 🎯",
+        "That's interesting! Want to know your progress or get a study tip? 📚",
+        "I believe in you! Want some motivation or a joke to lighten up? 😊",
+        "Not sure I understood, but I'm here for you! Say 'help' to see what I can do! 🐼"
+      ];
+      response = responses[Math.floor(Math.random() * responses.length)];
+    }
+    
+    addToMemory(userText, response);
+    changePandaEmotion(emotion);
+    addChatMessage('bot', response);
+    state.chatMessageCount++;
+    saveState();
+    
+  }, 1000 + Math.random() * 500);
+}
+
+// ============================================
+// INITIALIZATION
+// ============================================
+function init() {
+  loadState();
+  updateXPDisplay();
   renderBadges();
-}
-
-function renderHome(){
-  document.getElementById('mottoText').textContent=mottos[Math.floor(Math.random()*mottos.length)];
-  const h=new Date().getHours();
-  document.getElementById('homeSubtitle').textContent=h<12?'Good morning, superstar! ☀️':h<17?'Good afternoon, champ! 🌤️':'Good evening, hero! 🌙';
-  updateHomeStats();
-}
-
-// ============================================================
-//  CONFETTI
-// ============================================================
-function launchConfetti(){
-  const colors=['#ff6b9d','#4ecdc4','#a855f7','#fbbf24','#34d399','#f43f5e','#ff8c42'];
-  for(let i=0;i<60;i++){
-    const p=document.createElement('div');
-    p.className='confetti-piece';
-    p.style.left=Math.random()*100+'vw';
-    p.style.backgroundColor=colors[Math.floor(Math.random()*colors.length)];
-    p.style.width=(Math.random()*8+6)+'px';
-    p.style.height=(Math.random()*8+6)+'px';
-    p.style.borderRadius=Math.random()>0.5?'50%':'2px';
-    p.style.animation=`confettiFall ${Math.random()*2+2}s linear forwards`;
-    p.style.animationDelay=Math.random()*0.5+'s';
-    document.body.appendChild(p);
-    setTimeout(()=>p.remove(),4000);
+  renderCountdown();
+  renderDatesheet();
+  renderTimetable();
+  renderSyllabus();
+  renderTodos();
+  updateStats();
+  
+  const quote = MOTIVATIONAL_QUOTES[Math.floor(Math.random() * MOTIVATIONAL_QUOTES.length)];
+  document.getElementById('mottoText').textContent = quote;
+  
+  const today = getToday();
+  const hour = new Date().getHours();
+  let greeting = 'Welcome back';
+  if (hour < 12) greeting = 'Good morning';
+  else if (hour < 17) greeting = 'Good afternoon';
+  else greeting = 'Good evening';
+  
+  const nextExam = getNextExam();
+  const daysLeft = nextExam ? Math.max(0, getDaysBetween(today, nextExam.date)) : 0;
+  
+  document.getElementById('homeSubtitle').textContent = 
+    `${greeting}! ${daysLeft} days until ${nextExam?.subject || 'exams'}! 💪`;
+  
+  checkDailyPopup();
+  
+  setTimeout(() => {
+    const notif = document.getElementById('chatNotification');
+    notif.style.display = 'flex';
+    setTimeout(() => {
+      if (!state.chatOpen) {
+        notif.style.display = 'none';
+      }
+    }, 5000);
+  }, 2000);
+  
+  if (state.studyTimer && state.studyTimer.isRunning) {
+    if (!state.studyTimer.isPaused) {
+      startTimerDisplay();
+    }
   }
 }
 
-// ============================================================
-//  INIT
-// ============================================================
-// Initialize last level for XP tracking
-if (!localStorage.getItem(LS_LAST_XP)) {
-  localStorage.setItem(LS_LAST_XP, '1');
-}
-
-checkTTRoll();
-renderHome();
-renderCountdown();
-renderDatesheet();
-renderTimetable();
-renderSyllabus();
-renderTodos();
-
-// Check and show daily popup
-setTimeout(() => {
-  checkDailyPopup();
-}, 500);
-
-console.log('🚀 Exam Planner loaded with fun features! Sessions:', sessions.length);
+document.addEventListener('DOMContentLoaded', init);
 </script>
 </body>
 </html>

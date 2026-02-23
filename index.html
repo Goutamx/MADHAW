@@ -1,4 +1,1287 @@
-back tomorrow stronger! 💪"
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exam Planner 2026 🚀</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap');
+
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+
+  :root{
+    --bg-main:#fef9ef;--bg-card:#ffffff;
+    --accent-pink:#ff6b9d;--accent-blue:#4ecdc4;--accent-purple:#a855f7;
+    --accent-orange:#ff8c42;--accent-green:#34d399;--accent-red:#f43f5e;
+    --accent-yellow:#fbbf24;--text-dark:#2d2d2d;--text-light:#6b7280;
+    --shadow-soft:0 4px 20px rgba(0,0,0,0.08);--shadow-hover:0 8px 30px rgba(0,0,0,0.12);
+    --radius:20px;--radius-sm:12px;
+  }
+
+  body{font-family:'Nunito',sans-serif;background:var(--bg-main);color:var(--text-dark);min-height:100vh;overflow-x:hidden;position:relative}
+
+  .floating-stickers{position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:0;overflow:hidden}
+  .sticker{position:absolute;font-size:2rem;opacity:0.13;animation:floatSticker 20s ease-in-out infinite}
+  .sticker:nth-child(1){top:5%;left:3%;animation-delay:0s;font-size:2.5rem}
+  .sticker:nth-child(2){top:15%;right:5%;animation-delay:-3s;font-size:1.8rem}
+  .sticker:nth-child(3){top:35%;left:8%;animation-delay:-6s;font-size:2.2rem}
+  .sticker:nth-child(4){top:55%;right:10%;animation-delay:-9s;font-size:3rem}
+  .sticker:nth-child(5){top:75%;left:5%;animation-delay:-12s;font-size:1.5rem}
+  .sticker:nth-child(6){top:85%;right:3%;animation-delay:-15s;font-size:2rem}
+  .sticker:nth-child(7){top:25%;left:50%;animation-delay:-4s;font-size:2.8rem}
+  .sticker:nth-child(8){top:65%;left:40%;animation-delay:-8s;font-size:1.6rem}
+  .sticker:nth-child(9){top:45%;right:25%;animation-delay:-11s;font-size:2rem}
+  .sticker:nth-child(10){top:90%;left:30%;animation-delay:-14s;font-size:2.3rem}
+  .sticker:nth-child(11){top:10%;left:35%;animation-delay:-2s;font-size:1.9rem}
+  .sticker:nth-child(12){top:50%;left:70%;animation-delay:-7s;font-size:2.1rem}
+  @keyframes floatSticker{0%,100%{transform:translateY(0) rotate(0deg) scale(1)}25%{transform:translateY(-20px) rotate(10deg) scale(1.1)}50%{transform:translateY(10px) rotate(-5deg) scale(0.95)}75%{transform:translateY(-15px) rotate(8deg) scale(1.05)}}
+
+  .app-layout{display:flex;min-height:100vh;position:relative;z-index:1}
+
+  .sidebar{width:250px;background:linear-gradient(180deg,#ffe066 0%,#ffb347 100%);padding:20px 14px;display:flex;flex-direction:column;gap:6px;border-right:4px dashed #ffcf48;position:fixed;top:0;left:0;bottom:0;z-index:100;overflow-y:auto}
+  .sidebar-logo{text-align:center;margin-bottom:12px}
+  .sidebar-logo .logo-emoji{font-size:2.8rem;display:block;animation:bounce 2s ease-in-out infinite}
+  .sidebar-logo h2{font-family:'Fredoka One',cursive;font-size:1.1rem;color:#7c3aed;margin-top:4px;line-height:1.3}
+  @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+  .nav-btn{display:flex;align-items:center;gap:10px;padding:11px 14px;border:3px solid transparent;border-radius:var(--radius-sm);background:rgba(255,255,255,0.4);font-family:'Nunito',sans-serif;font-size:0.88rem;font-weight:700;color:var(--text-dark);cursor:pointer;transition:all 0.3s ease;width:100%;text-align:left}
+  .nav-btn:hover{background:rgba(255,255,255,0.8);transform:translateX(4px);border-color:var(--accent-purple)}
+  .nav-btn.active{background:#fff;border-color:var(--accent-purple);box-shadow:0 4px 15px rgba(168,85,247,0.3);transform:translateX(4px)}
+  .nav-btn .nav-icon{font-size:1.3rem}
+
+  .sidebar-footer{margin-top:auto;text-align:center;padding-top:12px;border-top:2px dashed rgba(0,0,0,0.1)}
+  .sidebar-footer .mascot{font-size:2.5rem;display:block;animation:wiggle 3s ease-in-out infinite}
+  .sidebar-footer p{font-size:0.7rem;font-weight:700;color:rgba(0,0,0,0.4);margin-top:2px}
+  @keyframes wiggle{0%,100%{transform:rotate(0deg)}25%{transform:rotate(-5deg)}75%{transform:rotate(5deg)}}
+
+  .main-content{margin-left:250px;flex:1;padding:28px;min-height:100vh}
+
+  .page-section{display:none;animation:fadeIn 0.4s ease}
+  .page-section.active{display:block}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+
+  .home-header{text-align:center;margin-bottom:28px}
+  .home-header .wave-emoji{font-size:3.2rem;display:inline-block;animation:wave 2.5s ease-in-out infinite}
+  @keyframes wave{0%{transform:rotate(0deg)}10%{transform:rotate(14deg)}20%{transform:rotate(-8deg)}30%{transform:rotate(14deg)}40%{transform:rotate(-4deg)}50%{transform:rotate(10deg)}60%,100%{transform:rotate(0deg)}}
+  .home-header h1{font-family:'Fredoka One',cursive;font-size:2.3rem;background:linear-gradient(135deg,#7c3aed,#ec4899,#f59e0b);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin:8px 0}
+  .home-header p{font-size:1.05rem;color:var(--text-light);font-weight:600}
+
+  .home-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+
+  .card{background:var(--bg-card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow-soft);border:3px solid transparent;transition:all 0.3s ease;position:relative;overflow:hidden}
+  .card::before{content:'';position:absolute;top:0;left:0;right:0;height:5px;border-radius:var(--radius) var(--radius) 0 0}
+  .card:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+  .card-pink::before{background:linear-gradient(90deg,#ff6b9d,#ff8a80)}
+  .card-blue::before{background:linear-gradient(90deg,#4ecdc4,#44b8e0)}
+  .card-purple::before{background:linear-gradient(90deg,#a855f7,#7c3aed)}
+  .card-orange::before{background:linear-gradient(90deg,#ff8c42,#fbbf24)}
+  .card-green::before{background:linear-gradient(90deg,#34d399,#10b981)}
+  .card-red::before{background:linear-gradient(90deg,#f43f5e,#e11d48)}
+  .card-yellow::before{background:linear-gradient(90deg,#fbbf24,#f59e0b)}
+  .card-title{font-family:'Fredoka One',cursive;font-size:1.25rem;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+  .card-title .title-icon{font-size:1.5rem}
+
+  .countdown-top-message{text-align:center;font-family:'Fredoka One',cursive;font-size:1.3rem;margin-bottom:16px;padding:14px 18px;border-radius:var(--radius-sm);background:linear-gradient(135deg,#fef3c7,#fde68a);border:2px dashed #f59e0b;color:#92400e}
+  .countdown-top-message .days-num{font-size:1.8rem;color:var(--accent-red);display:inline-block;animation:pulse 1.5s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+
+  .next-exam-box{background:linear-gradient(135deg,#fef3c7,#fed7aa);border:2px dashed var(--accent-orange);border-radius:var(--radius-sm);padding:12px 16px;margin-bottom:18px;text-align:center;font-family:'Fredoka One',cursive;font-size:1rem;color:#9a3412}
+  .next-exam-box .next-subj{color:var(--accent-red);font-size:1.2rem}
+
+  .plain-cal-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;max-width:750px;margin:0 auto}
+
+  .plain-cal-day{position:relative;text-align:center;padding:10px 5px;border-radius:14px;font-weight:700;border:2.5px solid transparent;transition:all 0.3s ease;min-height:68px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+  .plain-cal-day .pcd-num{font-family:'Fredoka One',cursive;font-size:1.1rem;display:block}
+  .plain-cal-day .pcd-month{font-size:0.5rem;font-weight:800;text-transform:uppercase;letter-spacing:0.5px;opacity:0.6}
+  .plain-cal-day .pcd-weekday{font-size:0.55rem;font-weight:700;opacity:0.7}
+  .plain-cal-day .pcd-label{font-size:0.48rem;font-weight:800;line-height:1.1;margin-top:1px;text-transform:uppercase}
+
+  .plain-cal-day.pcd-past{background:#f0f0f0;color:#b0b0b0;border-color:#e0e0e0}
+  .plain-cal-day.pcd-past .pcd-num{color:#c0c0c0}
+  .plain-cal-day.pcd-past .pcd-label{color:#aaa}
+
+  .plain-cal-day.pcd-today{background:linear-gradient(135deg,#fef9c3,#fde68a,#fcd34d);color:#78350f;border-color:#f59e0b;box-shadow:0 0 20px rgba(245,158,11,0.5);animation:glowToday 2s ease-in-out infinite;z-index:2}
+  @keyframes glowToday{0%,100%{box-shadow:0 0 15px rgba(245,158,11,0.35)}50%{box-shadow:0 0 30px rgba(245,158,11,0.7)}}
+  .plain-cal-day.pcd-today::after{content:'⭐';position:absolute;top:-6px;right:-4px;font-size:0.9rem;filter:drop-shadow(0 1px 3px rgba(0,0,0,0.25));animation:starPulse 2s ease-in-out infinite}
+  @keyframes starPulse{0%,100%{transform:scale(1) rotate(0deg)}50%{transform:scale(1.2) rotate(15deg)}}
+
+  .plain-cal-day.pcd-future{background:#ffffff;color:var(--text-dark);border-color:#e5e7eb}
+
+  .plain-cal-day.pcd-exam{border-width:3px}
+  .plain-cal-day.pcd-exam-sst{background:linear-gradient(135deg,#dbeafe,#bfdbfe);border-color:#3b82f6}
+  .plain-cal-day.pcd-exam-sst .pcd-label{color:#1e40af}
+  .plain-cal-day.pcd-exam-hindi{background:linear-gradient(135deg,#fce7f3,#fbcfe8);border-color:#ec4899}
+  .plain-cal-day.pcd-exam-hindi .pcd-label{color:#9d174d}
+  .plain-cal-day.pcd-exam-english{background:linear-gradient(135deg,#d1fae5,#a7f3d0);border-color:#10b981}
+  .plain-cal-day.pcd-exam-english .pcd-label{color:#065f46}
+  .plain-cal-day.pcd-exam-science{background:linear-gradient(135deg,#fef3c7,#fde68a);border-color:#f59e0b}
+  .plain-cal-day.pcd-exam-science .pcd-label{color:#92400e}
+  .plain-cal-day.pcd-exam-maths{background:linear-gradient(135deg,#ede9fe,#ddd6fe);border-color:#8b5cf6}
+  .plain-cal-day.pcd-exam-maths .pcd-label{color:#5b21b6}
+  .plain-cal-day.pcd-exam-computer{background:linear-gradient(135deg,#ccfbf1,#99f6e4);border-color:#14b8a6}
+  .plain-cal-day.pcd-exam-computer .pcd-label{color:#0f766e}
+  .plain-cal-day.pcd-exam-gk{background:linear-gradient(135deg,#fef9c3,#fef08a);border-color:#eab308}
+  .plain-cal-day.pcd-exam-gk .pcd-label{color:#854d0e}
+
+  .plain-cal-day.pcd-past.pcd-exam{opacity:0.6}
+  .plain-cal-day.pcd-today.pcd-exam{background:linear-gradient(135deg,#fef9c3,#fde68a);border-color:#f59e0b!important}
+
+  .day-counter-badge{position:absolute;top:2px;left:2px;background:var(--accent-purple);color:white;font-family:'Fredoka One',cursive;font-size:0.45rem;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+  .plain-cal-day.pcd-past .day-counter-badge{background:#ccc}
+
+  .datesheet-table{width:100%;border-collapse:separate;border-spacing:0 6px;margin-top:16px}
+  .datesheet-table th{font-family:'Fredoka One',cursive;font-size:0.85rem;color:var(--accent-purple);text-align:left;padding:8px 12px;border-bottom:3px dashed #e5e7eb}
+  .datesheet-table td{padding:10px 12px;font-weight:600;font-size:0.9rem;border-radius:10px}
+  .datesheet-row{transition:all 0.3s ease}
+  .datesheet-row:hover td{background:#f0f9ff}
+  .datesheet-row.exam-row td{background:#fef3c7}
+  .datesheet-row.exam-row:hover td{background:#fde68a}
+  .datesheet-row.today-row td{background:linear-gradient(135deg,#d1fae5,#a7f3d0);font-weight:800}
+  .datesheet-row.past-row td{background:#f3f4f6;color:#9ca3af;text-decoration:line-through}
+  .datesheet-row.leave-row td{background:#f5f3ff;color:#7c3aed;font-style:italic}
+  .datesheet-row.sunday-row td{background:#fce7f3;color:#be185d;font-style:italic}
+
+  .subject-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:20px;font-weight:800;font-size:0.85rem}
+  .badge-sst{background:#dbeafe;color:#1e40af}
+  .badge-hindi{background:#fce7f3;color:#9d174d}
+  .badge-english{background:#d1fae5;color:#065f46}
+  .badge-science{background:#fef3c7;color:#92400e}
+  .badge-maths{background:#ede9fe;color:#5b21b6}
+  .badge-computer{background:#ccfbf1;color:#0f766e}
+  .badge-gk{background:#fef9c3;color:#854d0e}
+  .badge-drawing{background:#ffe4e6;color:#be123c}
+  .badge-leave{background:#f3f4f6;color:#6b7280}
+  .badge-sunday{background:#fce7f3;color:#be185d}
+
+  .streak-display{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border-radius:var(--radius-sm);background:linear-gradient(135deg,#fef3c7,#fed7aa);border:2px dashed var(--accent-orange);margin-bottom:14px;font-family:'Fredoka One',cursive;font-size:1.1rem;color:#9a3412}
+  .streak-fire{font-size:1.5rem;animation:fireWiggle 1s ease-in-out infinite}
+  @keyframes fireWiggle{0%,100%{transform:rotate(0deg) scale(1)}25%{transform:rotate(-5deg) scale(1.1)}75%{transform:rotate(5deg) scale(1.1)}}
+  .streak-num{font-size:1.6rem;color:var(--accent-red)}
+
+  .streak-rule-info{text-align:center;font-size:0.78rem;font-weight:700;color:var(--text-light);margin-bottom:14px;padding:8px 14px;border-radius:var(--radius-sm);background:#f0f9ff;border:2px solid #bae6fd}
+  .streak-rule-info .rule-highlight{color:var(--accent-purple);font-weight:800}
+
+  .timetable-list{display:flex;flex-direction:column;gap:8px}
+
+  .timetable-item{display:flex;align-items:center;gap:12px;padding:13px 16px;border-radius:var(--radius-sm);background:#f9fafb;border:2px solid #e5e7eb;transition:all 0.3s ease;user-select:none}
+  .timetable-item:hover{border-color:var(--accent-blue);background:#f0fdfa}
+  .timetable-item.checked{background:linear-gradient(135deg,#d1fae5,#a7f3d0);border-color:var(--accent-green)}
+  .timetable-item.checked .tt-label{text-decoration:line-through;opacity:0.6}
+
+  .tt-checkbox{width:28px;height:28px;border-radius:8px;border:3px solid #d1d5db;display:flex;align-items:center;justify-content:center;font-size:1rem;transition:all 0.3s ease;flex-shrink:0;background:white;cursor:pointer}
+  .tt-checkbox:hover{border-color:var(--accent-green);transform:scale(1.1)}
+  .timetable-item.checked .tt-checkbox{background:var(--accent-green);border-color:var(--accent-green);color:white}
+
+  .tt-info{flex:1;cursor:pointer}
+  .tt-label{font-weight:700;font-size:0.95rem;transition:all 0.3s ease}
+  .tt-detail{font-size:0.78rem;color:var(--text-light);font-weight:600}
+
+  .tt-sticker{font-size:1.4rem;opacity:0;transition:all 0.3s ease;transform:scale(0)}
+  .timetable-item.checked .tt-sticker{opacity:1;transform:scale(1)}
+
+  .tt-delete-btn{width:28px;height:28px;border-radius:8px;border:none;background:#fee2e2;color:var(--accent-red);font-size:0.85rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s ease;opacity:0;flex-shrink:0}
+  .timetable-item:hover .tt-delete-btn{opacity:1}
+  .tt-delete-btn:hover{background:var(--accent-red);color:white;transform:scale(1.1)}
+
+  .all-done-banner{display:none;text-align:center;padding:14px;margin-top:14px;border-radius:var(--radius-sm);background:linear-gradient(135deg,#fef3c7,#d1fae5);border:3px solid var(--accent-green);font-family:'Fredoka One',cursive;font-size:1.1rem;color:#065f46;animation:celebrateAllDone 0.5s ease}
+  .all-done-banner.show{display:block}
+  @keyframes celebrateAllDone{0%{transform:scale(0.8);opacity:0}50%{transform:scale(1.05)}100%{transform:scale(1);opacity:1}}
+
+  .add-session-area{margin-top:16px;padding:16px;border-radius:var(--radius-sm);background:linear-gradient(135deg,#f0f9ff,#eff6ff);border:2px dashed #93c5fd}
+  .add-session-title{font-family:'Fredoka One',cursive;font-size:0.95rem;color:var(--accent-blue);margin-bottom:10px;display:flex;align-items:center;gap:6px}
+  .add-session-form{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end}
+  .add-session-field{display:flex;flex-direction:column;gap:3px}
+  .add-session-field label{font-size:0.7rem;font-weight:700;color:var(--text-light);text-transform:uppercase;letter-spacing:0.3px}
+  .add-session-field input{padding:8px 12px;border:3px solid #e5e7eb;border-radius:10px;font-family:'Nunito',sans-serif;font-size:0.85rem;font-weight:600;outline:none;transition:border-color 0.3s ease}
+  .add-session-field input:focus{border-color:var(--accent-purple)}
+  .add-session-field input.field-name{width:160px}
+  .add-session-field input.field-time{width:130px}
+  .add-session-btn{padding:8px 18px;border:none;border-radius:10px;background:linear-gradient(135deg,var(--accent-green),#10b981);color:white;font-family:'Fredoka One',cursive;font-size:0.9rem;cursor:pointer;transition:all 0.2s ease;height:38px}
+  .add-session-btn:hover{transform:scale(1.05);box-shadow:0 4px 15px rgba(52,211,153,0.4)}
+
+  .min-streak-setting{margin-top:12px;display:flex;align-items:center;gap:8px;justify-content:center;flex-wrap:wrap}
+  .min-streak-setting label{font-size:0.8rem;font-weight:700;color:var(--text-dark)}
+  .min-streak-select{padding:5px 10px;border:3px solid #e5e7eb;border-radius:8px;font-family:'Nunito',sans-serif;font-size:0.85rem;font-weight:700;outline:none;cursor:pointer;background:white;color:var(--accent-purple);transition:border-color 0.3s ease}
+  .min-streak-select:focus{border-color:var(--accent-purple)}
+  .min-streak-hint{font-size:0.7rem;color:var(--text-light);font-weight:600;text-align:center;margin-top:4px}
+
+  .edit-session-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.4);z-index:500;display:flex;align-items:center;justify-content:center;animation:fadeIn 0.2s ease}
+  .edit-session-modal{background:white;border-radius:var(--radius);padding:28px;box-shadow:0 20px 60px rgba(0,0,0,0.2);max-width:400px;width:90%;animation:popIn 0.3s ease}
+  @keyframes popIn{from{transform:scale(0.85);opacity:0}to{transform:scale(1);opacity:1}}
+  .edit-modal-title{font-family:'Fredoka One',cursive;font-size:1.2rem;color:var(--accent-purple);margin-bottom:16px;text-align:center}
+  .edit-modal-field{margin-bottom:12px}
+  .edit-modal-field label{display:block;font-size:0.75rem;font-weight:700;color:var(--text-light);text-transform:uppercase;margin-bottom:3px}
+  .edit-modal-field input{width:100%;padding:10px 14px;border:3px solid #e5e7eb;border-radius:10px;font-family:'Nunito',sans-serif;font-size:0.9rem;font-weight:600;outline:none;transition:border-color 0.3s ease}
+  .edit-modal-field input:focus{border-color:var(--accent-purple)}
+  .edit-modal-buttons{display:flex;gap:10px;margin-top:18px}
+  .edit-modal-btn{flex:1;padding:10px;border:none;border-radius:10px;font-family:'Fredoka One',cursive;font-size:0.95rem;cursor:pointer;transition:all 0.2s ease}
+  .edit-modal-btn.save-btn{background:linear-gradient(135deg,var(--accent-green),#10b981);color:white}
+  .edit-modal-btn.save-btn:hover{transform:scale(1.03);box-shadow:0 4px 15px rgba(52,211,153,0.4)}
+  .edit-modal-btn.cancel-btn{background:#f3f4f6;color:var(--text-dark)}
+  .edit-modal-btn.cancel-btn:hover{background:#e5e7eb}
+
+  .tt-edit-btn{width:28px;height:28px;border-radius:8px;border:none;background:#ede9fe;color:var(--accent-purple);font-size:0.85rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s ease;opacity:0;flex-shrink:0}
+  .timetable-item:hover .tt-edit-btn{opacity:1}
+  .tt-edit-btn:hover{background:var(--accent-purple);color:white;transform:scale(1.1)}
+
+  .session-count-display{text-align:center;font-size:0.75rem;font-weight:700;color:var(--text-light);margin-bottom:10px;padding:6px 12px;border-radius:8px;background:#f3f4f6}
+  .session-count-display span{color:var(--accent-purple);font-weight:800}
+
+  .syllabus-container{max-width:900px;margin:0 auto}
+  .syllabus-progress-bar{background:#e5e7eb;border-radius:20px;height:24px;overflow:hidden;margin-bottom:20px;position:relative;border:2px solid #d1d5db}
+  .syllabus-progress-fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#34d399,#10b981,#059669);transition:width 0.5s ease;display:flex;align-items:center;justify-content:flex-end;padding-right:8px;min-width:40px}
+  .syllabus-progress-text{font-family:'Fredoka One',cursive;font-size:0.7rem;color:white;text-shadow:0 1px 2px rgba(0,0,0,0.2)}
+  .syllabus-progress-label{text-align:center;font-family:'Fredoka One',cursive;font-size:1rem;color:var(--accent-purple);margin-bottom:8px}
+
+  .syllabus-subject{background:var(--bg-card);border-radius:var(--radius);margin-bottom:14px;box-shadow:var(--shadow-soft);border:3px solid transparent;overflow:hidden;transition:all 0.3s ease}
+  .syllabus-subject:hover{box-shadow:var(--shadow-hover)}
+  .syllabus-subject.exam-done-subject{opacity:0.55}
+  .syllabus-subject.next-exam-subject{box-shadow:0 4px 25px rgba(245,158,11,0.25)}
+  .next-exam-tag{display:inline-block;background:linear-gradient(135deg,#fbbf24,#f59e0b);color:white;font-family:'Fredoka One',cursive;font-size:0.65rem;padding:2px 10px;border-radius:20px;margin-left:8px;animation:pulse 1.5s ease-in-out infinite;vertical-align:middle}
+  .exam-done-tag{display:inline-block;background:#d1d5db;color:#6b7280;font-family:'Fredoka One',cursive;font-size:0.65rem;padding:2px 10px;border-radius:20px;margin-left:8px;vertical-align:middle}
+
+  .syllabus-subject-header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;cursor:pointer;user-select:none;transition:background 0.3s ease}
+  .syllabus-subject-header:hover{background:#f9fafb}
+  .syllabus-subject-left{display:flex;align-items:center;gap:12px}
+  .syllabus-subject-emoji{font-size:1.8rem}
+  .syllabus-subject-name{font-family:'Fredoka One',cursive;font-size:1.1rem}
+  .syllabus-subject-progress{font-size:0.78rem;font-weight:700;color:var(--text-light)}
+  .syllabus-subject-right{display:flex;align-items:center;gap:10px}
+  .syllabus-mini-bar{width:80px;height:8px;background:#e5e7eb;border-radius:10px;overflow:hidden}
+  .syllabus-mini-fill{height:100%;border-radius:10px;background:var(--accent-green);transition:width 0.4s ease}
+  .syllabus-toggle-arrow{font-size:1.2rem;transition:transform 0.3s ease}
+  .syllabus-subject.open .syllabus-toggle-arrow{transform:rotate(180deg)}
+  .syllabus-subject-body{display:none;padding:0 20px 16px;border-top:2px dashed #e5e7eb}
+  .syllabus-subject.open .syllabus-subject-body{display:block}
+  .syllabus-section-title{font-family:'Fredoka One',cursive;font-size:0.88rem;color:var(--accent-purple);margin-top:12px;margin-bottom:6px;display:flex;align-items:center;gap:6px}
+  .syllabus-item{display:flex;align-items:flex-start;gap:10px;padding:8px 12px;border-radius:10px;margin-bottom:4px;transition:all 0.3s ease;cursor:pointer;user-select:none}
+  .syllabus-item:hover{background:#f0f9ff}
+  .syllabus-item.checked{background:#f0fdf4}
+  .syllabus-item.checked .syl-text{text-decoration:line-through;opacity:0.5}
+  .syl-checkbox{width:22px;height:22px;border-radius:6px;border:3px solid #d1d5db;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.7rem;background:white;transition:all 0.3s ease;margin-top:1px}
+  .syllabus-item.checked .syl-checkbox{background:var(--accent-green);border-color:var(--accent-green);color:white}
+  .syl-text{font-weight:600;font-size:0.88rem;line-height:1.4;transition:all 0.3s ease}
+  .syl-sticker{font-size:1.1rem;opacity:0;transition:all 0.3s ease;transform:scale(0);flex-shrink:0}
+  .syllabus-item.checked .syl-sticker{opacity:1;transform:scale(1)}
+  .syllabus-subject.border-sst{border-color:#93c5fd}
+  .syllabus-subject.border-hindi{border-color:#f9a8d4}
+  .syllabus-subject.border-english{border-color:#6ee7b7}
+  .syllabus-subject.border-maths{border-color:#c4b5fd}
+  .syllabus-subject.border-science{border-color:#fcd34d}
+  .syllabus-subject.border-computer{border-color:#5eead4}
+  .syllabus-subject.border-gk{border-color:#fde68a}
+  .syllabus-subject.border-drawing{border-color:#fda4af}
+
+  .todo-board{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .todo-column{background:var(--bg-card);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow-soft);border:3px solid transparent;min-height:350px;display:flex;flex-direction:column}
+  .todo-column.today-col{border-color:#93c5fd;background:linear-gradient(180deg,#eff6ff,#fff)}
+  .todo-column.week-col{border-color:#c4b5fd;background:linear-gradient(180deg,#f5f3ff,#fff)}
+  .todo-col-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;padding-bottom:10px;border-bottom:3px dashed #e5e7eb}
+  .todo-col-title{font-family:'Fredoka One',cursive;font-size:1.15rem;display:flex;align-items:center;gap:8px}
+  .todo-col-count{background:var(--accent-purple);color:white;font-size:0.75rem;font-weight:800;padding:2px 10px;border-radius:20px}
+  .todo-clear-btn{background:none;border:2px solid #fca5a5;color:var(--accent-red);font-size:0.7rem;font-weight:700;padding:4px 10px;border-radius:8px;cursor:pointer;font-family:'Nunito',sans-serif;transition:all 0.2s ease}
+  .todo-clear-btn:hover{background:var(--accent-red);color:white}
+  .todo-add-form{display:flex;gap:8px;margin-bottom:12px}
+  .todo-input{flex:1;padding:9px 12px;border:3px solid #e5e7eb;border-radius:var(--radius-sm);font-family:'Nunito',sans-serif;font-size:0.85rem;font-weight:600;outline:none;transition:border-color 0.3s ease}
+  .todo-input:focus{border-color:var(--accent-purple)}
+  .todo-add-btn{padding:9px 14px;border:none;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--accent-purple),#7c3aed);color:white;font-family:'Nunito',sans-serif;font-size:1.1rem;font-weight:800;cursor:pointer;transition:all 0.2s ease}
+  .todo-add-btn:hover{transform:scale(1.05);box-shadow:0 4px 15px rgba(168,85,247,0.4)}
+  .todo-list{flex:1;display:flex;flex-direction:column;gap:6px;overflow-y:auto}
+  .todo-item{display:flex;align-items:center;gap:8px;padding:10px 12px;border-radius:var(--radius-sm);background:white;border:2px solid #e5e7eb;transition:all 0.3s ease;animation:slideInItem 0.3s ease}
+  @keyframes slideInItem{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:translateX(0)}}
+  .todo-item:hover{border-color:var(--accent-blue)}
+  .todo-item.done{background:#f0fdf4;border-color:var(--accent-green)}
+  .todo-item.done .todo-text{text-decoration:line-through;opacity:0.5}
+  .todo-check{width:24px;height:24px;border-radius:50%;border:3px solid #d1d5db;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all 0.3s ease;flex-shrink:0;font-size:0.75rem;background:white}
+  .todo-item.done .todo-check{background:var(--accent-green);border-color:var(--accent-green);color:white}
+  .todo-text{flex:1;font-weight:600;font-size:0.88rem;transition:all 0.3s ease}
+  .todo-actions{display:flex;gap:4px;opacity:0;transition:opacity 0.2s ease}
+  .todo-item:hover .todo-actions{opacity:1}
+  .todo-action-btn{width:26px;height:26px;border:none;border-radius:8px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:0.8rem;transition:all 0.2s ease;background:#f3f4f6}
+  .todo-action-btn:hover{transform:scale(1.1)}
+  .todo-action-btn.move-btn{background:#ede9fe}
+  .todo-action-btn.move-btn:hover{background:var(--accent-purple);color:white}
+  .todo-action-btn.delete-btn{background:#fee2e2}
+  .todo-action-btn.delete-btn:hover{background:var(--accent-red);color:white}
+  .todo-empty{text-align:center;padding:30px 16px;color:var(--text-light);font-weight:600}
+  .todo-empty .empty-emoji{font-size:2.5rem;display:block;margin-bottom:6px}
+
+  .motivation-banner{background:linear-gradient(135deg,#7c3aed,#ec4899);color:white;padding:18px 22px;border-radius:var(--radius);margin-bottom:20px;display:flex;align-items:center;gap:14px;box-shadow:0 4px 20px rgba(124,58,237,0.3)}
+  .motivation-banner .motto-emoji{font-size:2.2rem;flex-shrink:0;animation:bounce 2s ease-in-out infinite}
+  .motivation-banner .motto-text{font-family:'Fredoka One',cursive;font-size:1rem;line-height:1.4}
+
+  .quick-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin-bottom:20px}
+  .stat-card{background:var(--bg-card);border-radius:var(--radius-sm);padding:14px;text-align:center;box-shadow:var(--shadow-soft);border:2px solid transparent;transition:all 0.3s ease}
+  .stat-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+  .stat-card:nth-child(1){border-bottom:4px solid var(--accent-pink)}
+  .stat-card:nth-child(2){border-bottom:4px solid var(--accent-blue)}
+  .stat-card:nth-child(3){border-bottom:4px solid var(--accent-green)}
+  .stat-card:nth-child(4){border-bottom:4px solid var(--accent-orange)}
+  .stat-card:nth-child(5){border-bottom:4px solid var(--accent-purple)}
+  .stat-emoji{font-size:1.8rem;display:block;margin-bottom:2px}
+  .stat-value{font-family:'Fredoka One',cursive;font-size:1.6rem;color:var(--accent-purple)}
+  .stat-label{font-size:0.7rem;font-weight:700;color:var(--text-light);text-transform:uppercase;letter-spacing:0.5px}
+
+  .badges-card{border-top:5px solid #fbbf24 !important}
+  .badges-container{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+  .badge-item{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.6rem;border:3px solid #e5e7eb;background:#f9fafb;transition:all 0.3s ease;position:relative;cursor:default}
+  .badge-item.earned{background:linear-gradient(135deg,#fef3c7,#fde68a);border-color:#f59e0b;animation:badgeShine 2s ease-in-out infinite;cursor:pointer}
+  .badge-item.earned:hover{transform:scale(1.15) rotate(5deg)}
+  .badge-item:not(.earned){filter:grayscale(1);opacity:0.4}
+  .badge-tooltip{position:absolute;bottom:-32px;left:50%;transform:translateX(-50%);background:#1f2937;color:white;padding:5px 10px;border-radius:8px;font-size:0.65rem;font-family:'Nunito',sans-serif;font-weight:700;white-space:nowrap;opacity:0;transition:opacity 0.2s ease;pointer-events:none;z-index:10}
+  .badge-item:hover .badge-tooltip{opacity:1}
+  @keyframes badgeShine{0%,100%{box-shadow:0 0 8px rgba(251,191,36,0.3)}50%{box-shadow:0 0 20px rgba(251,191,36,0.6)}}
+  .badge-earned-count{text-align:center;font-size:0.8rem;font-weight:700;color:var(--text-light);margin-top:12px}
+  .badge-earned-count span{color:var(--accent-purple);font-weight:800}
+
+  .xp-container{background:linear-gradient(135deg,#7c3aed,#ec4899);border-radius:var(--radius);padding:16px 20px;margin-bottom:20px;color:white;display:flex;align-items:center;gap:15px;box-shadow:0 4px 20px rgba(124,58,237,0.3)}
+  .xp-level{width:55px;height:55px;border-radius:50%;background:white;display:flex;align-items:center;justify-content:center;font-family:'Fredoka One',cursive;font-size:1.4rem;color:#7c3aed;border:4px solid #fbbf24;flex-shrink:0;box-shadow:0 4px 15px rgba(0,0,0,0.2)}
+  .xp-info{flex:1}
+  .xp-title{font-family:'Fredoka One',cursive;font-size:1.05rem;margin-bottom:6px;text-shadow:0 2px 4px rgba(0,0,0,0.2)}
+  .xp-bar{background:rgba(255,255,255,0.3);border-radius:10px;height:14px;overflow:hidden;box-shadow:inset 0 2px 4px rgba(0,0,0,0.1)}
+  .xp-fill{height:100%;background:linear-gradient(90deg,#fbbf24,#f59e0b);border-radius:10px;transition:width 0.5s ease;position:relative}
+  .xp-fill::after{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,0.3),transparent);animation:xpShimmer 2s ease-in-out infinite}
+  @keyframes xpShimmer{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+  .xp-text{font-size:0.8rem;margin-top:5px;opacity:0.95;font-weight:600}
+
+  /* Challenge Card */
+  .challenge-card{background:linear-gradient(135deg,#fef3c7,#fde68a);border:3px solid #f59e0b;border-radius:var(--radius);padding:16px 20px;margin-bottom:20px;text-align:center}
+  .challenge-title{font-family:'Fredoka One',cursive;font-size:1.1rem;color:#92400e;margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:8px}
+  .challenge-stats{display:flex;justify-content:center;gap:30px;margin:12px 0}
+  .challenge-stat{text-align:center}
+  .challenge-stat-value{font-family:'Fredoka One',cursive;font-size:1.5rem;color:var(--accent-purple)}
+  .challenge-stat-label{font-size:0.7rem;font-weight:700;color:#92400e}
+  .challenge-status{font-family:'Fredoka One',cursive;font-size:0.9rem;padding:8px 16px;border-radius:20px;display:inline-block}
+  .challenge-status.winning{background:#d1fae5;color:#065f46}
+  .challenge-status.losing{background:#fee2e2;color:#991b1b}
+  .challenge-status.tied{background:#e0e7ff;color:#3730a3}
+
+  /* Weather Widget */
+  .weather-widget{background:linear-gradient(135deg,#e0f2fe,#bae6fd);border:2px solid #38bdf8;border-radius:var(--radius-sm);padding:12px 16px;margin-bottom:20px;display:flex;align-items:center;gap:12px}
+  .weather-icon{font-size:2.5rem}
+  .weather-info{flex:1}
+  .weather-temp{font-family:'Fredoka One',cursive;font-size:1.2rem;color:#0369a1}
+  .weather-desc{font-size:0.8rem;font-weight:600;color:#0284c7}
+  .weather-tip{font-size:0.75rem;font-weight:700;color:#0369a1;font-style:italic}
+
+  .floating-heart{position:fixed;pointer-events:none;z-index:9999;font-size:1.3rem;animation:heartFloat 1s ease-out forwards}
+  @keyframes heartFloat{0%{opacity:1;transform:translateY(0) scale(1) rotate(0deg)}100%{opacity:0;transform:translateY(-100px) scale(0.5) rotate(20deg)}}
+
+  .confetti-piece{position:fixed;z-index:9999;pointer-events:none}
+  @keyframes confettiFall{0%{transform:translateY(-100vh) rotate(0deg);opacity:1}100%{transform:translateY(100vh) rotate(720deg);opacity:0}}
+
+  .toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--accent-green),#10b981);color:white;padding:12px 24px;border-radius:var(--radius-sm);font-family:'Fredoka One',cursive;font-size:0.95rem;box-shadow:0 4px 20px rgba(0,0,0,0.2);z-index:9999;animation:toastIn 0.3s ease}
+  .toast.error{background:linear-gradient(135deg,var(--accent-red),#dc2626)}
+  @keyframes toastIn{from{opacity:0;transform:translateX(-50%) translateY(20px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+
+  .daily-popup-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.6);z-index:10000;display:flex;align-items:center;justify-content:center;animation:fadeIn 0.3s ease}
+  .daily-popup{background:white;border-radius:28px;padding:35px 45px;text-align:center;box-shadow:0 25px 80px rgba(0,0,0,0.3);animation:popupBounce 0.5s ease;border:4px solid #fbbf24;max-width:380px;width:90%}
+  .daily-popup-emoji{font-size:5rem;display:block;margin-bottom:15px;animation:popupEmojiWiggle 2s ease-in-out infinite}
+  @keyframes popupEmojiWiggle{0%,100%{transform:rotate(0deg) scale(1)}25%{transform:rotate(-5deg) scale(1.05)}75%{transform:rotate(5deg) scale(1.05)}}
+  .daily-popup-title{font-family:'Fredoka One',cursive;font-size:1.5rem;color:var(--accent-purple);margin-bottom:10px}
+  .daily-popup-text{font-size:1rem;color:var(--text-light);font-weight:600;margin-bottom:20px;line-height:1.5}
+  .daily-popup-btn{background:linear-gradient(135deg,#7c3aed,#ec4899);color:white;border:none;padding:14px 35px;border-radius:30px;font-family:'Fredoka One',cursive;font-size:1.1rem;cursor:pointer;transition:all 0.3s ease;box-shadow:0 4px 20px rgba(124,58,237,0.4)}
+  .daily-popup-btn:hover{transform:scale(1.05);box-shadow:0 6px 25px rgba(124,58,237,0.5)}
+  @keyframes popupBounce{0%{transform:scale(0);opacity:0}60%{transform:scale(1.1)}100%{transform:scale(1);opacity:1}}
+  .level-up-popup{background:linear-gradient(135deg,#fef3c7,#fde68a);border-color:#f59e0b}
+  .level-up-popup .daily-popup-title{color:#92400e}
+
+  .mobile-menu-btn{display:none;position:fixed;top:14px;left:14px;z-index:200;width:44px;height:44px;border-radius:50%;border:3px solid var(--accent-purple);background:white;font-size:1.3rem;cursor:pointer;box-shadow:var(--shadow-soft);transition:all 0.3s ease;align-items:center;justify-content:center}
+  .mobile-menu-btn:hover{background:var(--accent-purple);color:white}
+
+  /* CHAT WIDGET STYLES */
+  .chat-widget{position:fixed;bottom:20px;right:20px;z-index:1000}
+  .chat-toggle{cursor:pointer;position:relative;transition:transform 0.3s ease;filter:drop-shadow(0 8px 25px rgba(0,0,0,0.15))}
+  .chat-toggle:hover{transform:scale(1.1)}
+  .chat-toggle:active{transform:scale(0.95)}
+  .chat-notification{position:absolute;top:-8px;right:-8px;background:linear-gradient(135deg,#ff6b9d,#ec4899);color:white;width:26px;height:26px;border-radius:50%;display:none;align-items:center;justify-content:center;font-family:'Fredoka One',cursive;font-size:0.8rem;border:3px solid white;animation:notificationPulse 2s ease-in-out infinite;z-index:5}
+  @keyframes notificationPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+  
+  .panda-emotion-container{width:100px;height:100px;position:relative;display:flex;align-items:center;justify-content:center}
+  .panda-emoji{font-size:5rem;display:inline-block;position:relative;z-index:2}
+  .panda-extras{position:absolute;font-size:1.5rem;z-index:1;pointer-events:none}
+  .panda-happy .panda-emoji{animation:happyBounce 1s ease-in-out infinite}
+  @keyframes happyBounce{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+  .panda-happy .sparkle1{top:5px;left:10px;animation:sparkle 1.5s ease-in-out infinite}
+  .panda-happy .sparkle2{top:0;right:15px;animation:sparkle 1.5s ease-in-out infinite 0.5s}
+  .panda-happy .sparkle3{bottom:15px;right:5px;animation:sparkle 1.5s ease-in-out infinite 1s}
+  @keyframes sparkle{0%,100%{opacity:1;transform:scale(1) rotate(0deg)}50%{opacity:0.5;transform:scale(1.4) rotate(180deg)}}
+  .panda-waving .panda-emoji{animation:wavingPanda 0.8s ease-in-out infinite}
+  @keyframes wavingPanda{0%,100%{transform:rotate(0deg)}25%{transform:rotate(-15deg)}75%{transform:rotate(15deg)}}
+  .panda-waving .hand{top:10px;right:-5px;font-size:2.5rem;animation:handWave 0.5s ease-in-out infinite}
+  @keyframes handWave{0%,100%{transform:rotate(0deg)}50%{transform:rotate(40deg)}}
+  .panda-love .panda-emoji{animation:lovePulse 1s ease-in-out infinite}
+  @keyframes lovePulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+  .panda-love .heart1{top:-5px;left:5px;animation:heartFloatAnim 1.5s ease-in-out infinite;color:#ff6b9d}
+  .panda-love .heart2{top:5px;right:0;animation:heartFloatAnim 1.5s ease-in-out infinite 0.3s;color:#ec4899}
+  .panda-love .heart3{bottom:10px;left:0;animation:heartFloatAnim 1.5s ease-in-out infinite 0.6s;color:#f43f5e}
+  .panda-love .heart4{bottom:5px;right:5px;animation:heartFloatAnim 1.5s ease-in-out infinite 0.9s;color:#ff6b9d}
+  @keyframes heartFloatAnim{0%,100%{transform:translateY(0) scale(1);opacity:1}50%{transform:translateY(-18px) scale(1.3);opacity:0.7}}
+  .panda-excited .panda-emoji{animation:excitedJump 0.4s ease-in-out infinite}
+  @keyframes excitedJump{0%,100%{transform:translateY(0) scale(1) rotate(-5deg)}50%{transform:translateY(-25px) scale(1.15) rotate(5deg)}}
+  .panda-excited .star1{top:-10px;left:5px;animation:starSpin 1s linear infinite;color:#fbbf24}
+  .panda-excited .star2{top:-5px;right:0;animation:starSpin 1s linear infinite 0.25s;color:#f59e0b}
+  .panda-excited .star3{bottom:5px;left:-5px;animation:starSpin 1s linear infinite 0.5s;color:#fbbf24}
+  .panda-excited .star4{bottom:10px;right:-5px;animation:starSpin 1s linear infinite 0.75s;color:#f59e0b}
+  @keyframes starSpin{0%{transform:rotate(0deg) scale(1)}50%{transform:rotate(180deg) scale(1.4)}100%{transform:rotate(360deg) scale(1)}}
+  .panda-thinking .panda-emoji{animation:thinkingTilt 2s ease-in-out infinite}
+  @keyframes thinkingTilt{0%,100%{transform:rotate(0deg)}50%{transform:rotate(12deg)}}
+  .panda-thinking .thought{top:-15px;right:-10px;font-size:2.2rem;animation:thoughtPulse 2s ease-in-out infinite}
+  .panda-thinking .dots{top:25px;right:30px;font-size:1rem;animation:dotsAppear 1.5s ease-in-out infinite;color:#6b7280}
+  @keyframes thoughtPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+  @keyframes dotsAppear{0%,100%{opacity:0.3}50%{opacity:1}}
+  .panda-sleepy .panda-emoji{animation:sleepyBreath 3s ease-in-out infinite;filter:brightness(0.95)}
+  @keyframes sleepyBreath{0%,100%{transform:scale(1) rotate(-5deg)}50%{transform:scale(1.05) rotate(-5deg)}}
+  .panda-sleepy .zzz1{top:-15px;right:0;animation:zzzFloat 2s ease-in-out infinite;font-size:1.6rem}
+  .panda-sleepy .zzz2{top:-5px;right:-15px;animation:zzzFloat 2s ease-in-out infinite 0.5s;font-size:1.3rem;opacity:0.7}
+  .panda-sleepy .zzz3{top:10px;right:-25px;animation:zzzFloat 2s ease-in-out infinite 1s;font-size:1rem;opacity:0.5}
+  @keyframes zzzFloat{0%,100%{transform:translateY(0) translateX(0);opacity:1}50%{transform:translateY(-12px) translateX(8px);opacity:0.4}}
+  .panda-celebrating .panda-emoji{animation:celebrateJump 0.5s ease-in-out infinite}
+  @keyframes celebrateJump{0%,100%{transform:translateY(0) rotate(0deg)}25%{transform:translateY(-18px) rotate(-12deg)}75%{transform:translateY(-18px) rotate(12deg)}}
+  .panda-celebrating .confetti1{top:-15px;left:10px;animation:confettiPop 1s ease-in-out infinite}
+  .panda-celebrating .confetti2{top:-10px;right:15px;animation:confettiPop 1s ease-in-out infinite 0.2s}
+  .panda-celebrating .confetti3{top:5px;left:0;animation:confettiPop 1s ease-in-out infinite 0.4s}
+  .panda-celebrating .confetti4{top:0;right:0;animation:confettiPop 1s ease-in-out infinite 0.6s}
+  .panda-celebrating .party{bottom:5px;right:-10px;font-size:2rem;animation:partyWiggle 0.5s ease-in-out infinite}
+  @keyframes confettiPop{0%{transform:translateY(0) rotate(0deg);opacity:1}100%{transform:translateY(60px) rotate(360deg);opacity:0}}
+  @keyframes partyWiggle{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+  .panda-sad .panda-emoji{animation:sadBreath 3s ease-in-out infinite;filter:brightness(0.9)}
+  @keyframes sadBreath{0%,100%{transform:scale(1) translateY(0)}50%{transform:scale(0.95) translateY(5px)}}
+  .panda-sad .tear1{top:30px;left:20px;animation:tearDrop 2s ease-in-out infinite;font-size:1rem}
+  .panda-sad .tear2{top:35px;right:25px;animation:tearDrop 2s ease-in-out infinite 0.5s;font-size:0.8rem}
+  @keyframes tearDrop{0%{transform:translateY(0);opacity:0}50%{opacity:1}100%{transform:translateY(30px);opacity:0}}
+
+  .chat-window{position:absolute;bottom:115px;right:0;width:380px;height:550px;background:white;border-radius:24px;box-shadow:0 15px 50px rgba(0,0,0,0.2);display:flex;flex-direction:column;overflow:hidden;animation:chatSlideUp 0.3s ease;border:4px solid #7c3aed}
+  @keyframes chatSlideUp{from{opacity:0;transform:translateY(20px) scale(0.95)}to{opacity:1;transform:translateY(0) scale(1)}}
+  .chat-header{background:linear-gradient(135deg,#7c3aed,#ec4899);color:white;padding:16px 20px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
+  .chat-header-left{display:flex;align-items:center;gap:12px}
+  .chat-panda-avatar{font-size:2.2rem;width:50px;height:50px;background:white;border-radius:50%;display:flex;align-items:center;justify-content:center;border:3px solid rgba(255,255,255,0.5)}
+  .chat-header-info{display:flex;flex-direction:column;gap:2px}
+  .chat-header-name{font-family:'Fredoka One',cursive;font-size:1.15rem}
+  .chat-header-status{font-size:0.75rem;opacity:0.9;font-weight:600}
+  .chat-header-actions{display:flex;gap:8px}
+  .chat-header-btn{width:32px;height:32px;background:rgba(255,255,255,0.2);border:none;border-radius:50%;color:white;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s ease}
+  .chat-header-btn:hover{background:rgba(255,255,255,0.35);transform:scale(1.1)}
+  
+  .chat-messages{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:14px;background:linear-gradient(180deg,#fef9ef 0%,#ffffff 100%)}
+  .chat-message{display:flex;gap:10px;animation:messageSlideIn 0.3s ease}
+  @keyframes messageSlideIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+  .chat-message.user{flex-direction:row-reverse}
+  .chat-message-avatar{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;flex-shrink:0;background:linear-gradient(135deg,#e0e7ff,#ddd6fe);border:2px solid #7c3aed}
+  .chat-message.user .chat-message-avatar{background:linear-gradient(135deg,#fce7f3,#fbcfe8);border-color:#ec4899}
+  .chat-message-bubble{max-width:75%;display:flex;flex-direction:column;gap:4px}
+  .chat-message-text{background:white;padding:12px 16px;border-radius:20px 20px 20px 6px;font-size:0.9rem;line-height:1.5;font-weight:600;box-shadow:0 2px 10px rgba(0,0,0,0.06);border:2px solid #f3f4f6;white-space:pre-line}
+  .chat-message.user .chat-message-text{background:linear-gradient(135deg,#7c3aed,#6d28d9);color:white;border-radius:20px 20px 6px 20px;border-color:#7c3aed}
+  .chat-message-time{font-size:0.65rem;color:#9ca3af;padding:0 10px;font-weight:600}
+  .chat-message.user .chat-message-time{text-align:right}
+  
+  .chat-typing{display:flex;gap:10px;align-items:center}
+  .chat-typing-avatar{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.4rem;background:linear-gradient(135deg,#e0e7ff,#ddd6fe);border:2px solid #7c3aed}
+  .chat-typing-dots{background:white;padding:14px 18px;border-radius:20px;box-shadow:0 2px 10px rgba(0,0,0,0.06);border:2px solid #f3f4f6;display:flex;gap:5px}
+  .typing-dot{width:9px;height:9px;background:#9ca3af;border-radius:50%;animation:typingBounce 1.4s ease-in-out infinite}
+  .typing-dot:nth-child(2){animation-delay:0.2s}
+  .typing-dot:nth-child(3){animation-delay:0.4s}
+  @keyframes typingBounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-10px)}}
+
+  /* CHAT QUICK REPLIES - BUTTON BASED */
+  .chat-quick-replies{padding:12px;background:white;border-top:2px solid #f3f4f6;flex-shrink:0;max-height:220px;overflow-y:auto}
+  .quick-reply-section{margin-bottom:8px}
+  .quick-reply-label{font-family:'Fredoka One',cursive;font-size:0.75rem;color:var(--accent-purple);margin-bottom:6px;display:block}
+  .quick-reply-row{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+  .quick-reply-btn{padding:8px 12px;background:linear-gradient(135deg,#eff6ff,#e0e7ff);border:2px solid #7c3aed;border-radius:18px;font-family:'Nunito',sans-serif;font-size:0.75rem;font-weight:700;color:#5b21b6;cursor:pointer;transition:all 0.2s ease;display:flex;align-items:center;gap:4px}
+  .quick-reply-btn:hover{background:linear-gradient(135deg,#7c3aed,#6d28d9);color:white;transform:scale(1.05)}
+  .quick-reply-btn:active{transform:scale(0.95)}
+  .quick-reply-btn .btn-emoji{font-size:1rem}
+  
+  /* Mood Buttons */
+  .quick-reply-btn.mood-happy{background:linear-gradient(135deg,#d1fae5,#a7f3d0);border-color:#10b981;color:#065f46}
+  .quick-reply-btn.mood-happy:hover{background:linear-gradient(135deg,#10b981,#059669);color:white}
+  .quick-reply-btn.mood-sad{background:linear-gradient(135deg,#dbeafe,#bfdbfe);border-color:#3b82f6;color:#1e40af}
+  .quick-reply-btn.mood-sad:hover{background:linear-gradient(135deg,#3b82f6,#2563eb);color:white}
+  .quick-reply-btn.mood-stressed{background:linear-gradient(135deg,#fee2e2,#fecaca);border-color:#f43f5e;color:#be123c}
+  .quick-reply-btn.mood-stressed:hover{background:linear-gradient(135deg,#f43f5e,#e11d48);color:white}
+  .quick-reply-btn.mood-tired{background:linear-gradient(135deg,#e5e7eb,#d1d5db);border-color:#6b7280;color:#374151}
+  .quick-reply-btn.mood-tired:hover{background:linear-gradient(135deg,#6b7280,#4b5563);color:white}
+  .quick-reply-btn.mood-pumped{background:linear-gradient(135deg,#fef3c7,#fde68a);border-color:#f59e0b;color:#92400e}
+  .quick-reply-btn.mood-pumped:hover{background:linear-gradient(135deg,#f59e0b,#d97706);color:white}
+  .quick-reply-btn.mood-meh{background:linear-gradient(135deg,#f3f4f6,#e5e7eb);border-color:#9ca3af;color:#4b5563}
+  .quick-reply-btn.mood-meh:hover{background:linear-gradient(135deg,#9ca3af,#6b7280);color:white}
+  
+  /* Action Buttons */
+  .quick-reply-btn.btn-timer{background:linear-gradient(135deg,#d1fae5,#a7f3d0);border-color:#10b981;color:#065f46}
+  .quick-reply-btn.btn-timer:hover{background:linear-gradient(135deg,#10b981,#059669);color:white}
+  .quick-reply-btn.btn-pause{background:linear-gradient(135deg,#fef3c7,#fde68a);border-color:#f59e0b;color:#92400e}
+  .quick-reply-btn.btn-pause:hover{background:linear-gradient(135deg,#f59e0b,#d97706);color:white}
+  .quick-reply-btn.btn-stop{background:linear-gradient(135deg,#fee2e2,#fecaca);border-color:#f43f5e;color:#be123c}
+  .quick-reply-btn.btn-stop:hover{background:linear-gradient(135deg,#f43f5e,#e11d48);color:white}
+  .quick-reply-btn.btn-subject{background:linear-gradient(135deg,#fce7f3,#fbcfe8);border-color:#ec4899;color:#9d174d}
+  .quick-reply-btn.btn-subject:hover{background:linear-gradient(135deg,#ec4899,#db2777);color:white}
+  .quick-reply-btn.btn-back{background:linear-gradient(135deg,#f3f4f6,#e5e7eb);border-color:#6b7280;color:#374151}
+  .quick-reply-btn.btn-back:hover{background:linear-gradient(135deg,#6b7280,#4b5563);color:white}
+  .quick-reply-btn.btn-ritual{background:linear-gradient(135deg,#fef3c7,#fde68a);border-color:#f59e0b;color:#92400e}
+  .quick-reply-btn.btn-ritual:hover{background:linear-gradient(135deg,#f59e0b,#d97706);color:white}
+
+  #timerBadge{background:linear-gradient(135deg,#34d399,#10b981);color:white;padding:4px 10px;border-radius:15px;font-size:0.7rem;font-weight:700;display:flex;align-items:center;gap:5px;margin-top:4px;animation:timerPulse 2s ease-in-out infinite}
+  @keyframes timerPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.85;transform:scale(1.02)}}
+  #timerBadge.paused{background:linear-gradient(135deg,#fbbf24,#f59e0b);animation:pausedPulse 1s ease-in-out infinite}
+  @keyframes pausedPulse{0%,100%{opacity:1}50%{opacity:0.6}}
+
+  /* Session Rating Stars */
+  .rating-container{display:flex;gap:4px;justify-content:center;margin:8px 0}
+  .rating-star{font-size:2rem;cursor:pointer;transition:all 0.2s ease;filter:grayscale(1);opacity:0.5}
+  .rating-star:hover,.rating-star.active{filter:grayscale(0);opacity:1;transform:scale(1.2)}
+
+  /* Nickname Selection Buttons */
+  .nickname-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+  .nickname-btn{padding:10px 8px;background:linear-gradient(135deg,#fef3c7,#fde68a);border:2px solid #f59e0b;border-radius:12px;font-family:'Fredoka One',cursive;font-size:0.8rem;color:#92400e;cursor:pointer;transition:all 0.2s ease}
+  .nickname-btn:hover{background:linear-gradient(135deg,#f59e0b,#d97706);color:white;transform:scale(1.05)}
+
+  /* Notification Permission Button */
+  .notification-btn{background:linear-gradient(135deg,#7c3aed,#6d28d9);color:white;border:none;padding:10px 20px;border-radius:20px;font-family:'Fredoka One',cursive;font-size:0.85rem;cursor:pointer;margin:10px auto;display:block;transition:all 0.2s ease}
+  .notification-btn:hover{transform:scale(1.05);box-shadow:0 4px 15px rgba(124,58,237,0.4)}
+
+  @media(max-width:900px){
+    .mobile-menu-btn{display:flex}
+    .sidebar{transform:translateX(-100%);transition:transform 0.3s ease;box-shadow:4px 0 30px rgba(0,0,0,0.2)}
+    .sidebar.open{transform:translateX(0)}
+    .main-content{margin-left:0;padding:70px 14px 20px}
+    .todo-board{grid-template-columns:1fr}
+    .home-header h1{font-size:1.7rem}
+    .plain-cal-grid{grid-template-columns:repeat(4,1fr);gap:6px}
+    .plain-cal-day{min-height:58px;padding:6px 3px}
+    .plain-cal-day .pcd-num{font-size:0.95rem}
+    .add-session-form{flex-direction:column}
+    .add-session-field input.field-name,.add-session-field input.field-time{width:100%}
+    .xp-container{flex-direction:column;text-align:center;gap:10px}
+    .xp-level{width:50px;height:50px;font-size:1.2rem}
+    .chat-widget{bottom:15px;right:15px}
+    .panda-emotion-container{width:85px;height:85px}
+    .panda-emoji{font-size:4rem}
+    .chat-window{width:calc(100vw - 30px);max-width:380px;height:75vh;max-height:550px;right:-10px}
+  }
+  @media(max-width:480px){
+    .home-grid{grid-template-columns:1fr}
+    .quick-stats{grid-template-columns:repeat(2,1fr)}
+    .plain-cal-grid{grid-template-columns:repeat(3,1fr)}
+    .badges-container{gap:8px}
+    .badge-item{width:44px;height:44px;font-size:1.3rem}
+    .chat-window{bottom:100px;width:calc(100vw - 20px);height:65vh}
+    .quick-reply-btn{font-size:0.7rem;padding:6px 10px}
+    .nickname-grid{grid-template-columns:repeat(2,1fr)}
+  }
+</style>
+</head>
+<body>
+
+<div class="floating-stickers">
+  <span class="sticker">📚</span><span class="sticker">⭐</span>
+  <span class="sticker">🚀</span><span class="sticker">🎯</span>
+  <span class="sticker">🌈</span><span class="sticker">🦄</span>
+  <span class="sticker">✏️</span><span class="sticker">🏆</span>
+  <span class="sticker">💡</span><span class="sticker">🎨</span>
+  <span class="sticker">🌟</span><span class="sticker">🎈</span>
+</div>
+
+<button class="mobile-menu-btn" onclick="toggleSidebar()" id="mobileMenuBtn">☰</button>
+
+<div class="app-layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-logo"><span class="logo-emoji">🚀</span><h2>Exam Planner<br>2026 🎯</h2></div>
+    <button class="nav-btn active" onclick="navigateTo('home')"><span class="nav-icon">🏠</span> Home</button>
+    <button class="nav-btn" onclick="navigateTo('countdown')"><span class="nav-icon">📅</span> Countdown</button>
+    <button class="nav-btn" onclick="navigateTo('datesheet')"><span class="nav-icon">🗓️</span> Datesheet</button>
+    <button class="nav-btn" onclick="navigateTo('timetable')"><span class="nav-icon">📚</span> Timetable</button>
+    <button class="nav-btn" onclick="navigateTo('syllabus')"><span class="nav-icon">📋</span> Syllabus</button>
+    <button class="nav-btn" onclick="navigateTo('todo')"><span class="nav-icon">📝</span> To-Do Board</button>
+    <div class="sidebar-footer"><span class="mascot">🐼</span><p>Pandya says hi!</p></div>
+  </aside>
+
+  <main class="main-content">
+    <div class="page-section active" id="page-home">
+      <div class="home-header"><span class="wave-emoji">👋</span><h1>Exam Sprint 2026</h1><p id="homeSubtitle">Let's crush it today! 💪</p></div>
+      
+      <!-- Weather Widget -->
+      <div class="weather-widget" id="weatherWidget" style="display:none;">
+        <span class="weather-icon" id="weatherIcon">☀️</span>
+        <div class="weather-info">
+          <div class="weather-temp" id="weatherTemp">Loading...</div>
+          <div class="weather-desc" id="weatherDesc"></div>
+          <div class="weather-tip" id="weatherTip"></div>
+        </div>
+      </div>
+      
+      <!-- Challenge Card -->
+      <div class="challenge-card" id="challengeCard">
+        <div class="challenge-title">🏆 Daily Challenge: Beat Yesterday!</div>
+        <div class="challenge-stats">
+          <div class="challenge-stat">
+            <div class="challenge-stat-value" id="yesterdayTime">0m</div>
+            <div class="challenge-stat-label">Yesterday</div>
+          </div>
+          <div class="challenge-stat">
+            <div class="challenge-stat-value" id="todayTime">0m</div>
+            <div class="challenge-stat-label">Today</div>
+          </div>
+        </div>
+        <div class="challenge-status tied" id="challengeStatus">Start studying to begin! 🚀</div>
+      </div>
+      
+      <div class="xp-container">
+        <div class="xp-level" id="xpLevel">1</div>
+        <div class="xp-info">
+          <div class="xp-title" id="xpTitle">⚡ Level 1 - Beginner</div>
+          <div class="xp-bar"><div class="xp-fill" id="xpFill" style="width:0%"></div></div>
+          <div class="xp-text"><span id="xpCurrent">0</span> / <span id="xpNeeded">100</span> XP to next level</div>
+        </div>
+      </div>
+      <div class="motivation-banner"><span class="motto-emoji">🌟</span><span class="motto-text" id="mottoText">Loading...</span></div>
+      <div class="quick-stats">
+        <div class="stat-card"><span class="stat-emoji">📅</span><div class="stat-value" id="statDaysLeft">-</div><div class="stat-label">Days to 1st Exam</div></div>
+        <div class="stat-card"><span class="stat-emoji">🔥</span><div class="stat-value" id="statStreak">0</div><div class="stat-label">Streak</div></div>
+        <div class="stat-card"><span class="stat-emoji">✅</span><div class="stat-value" id="statTodayDone">0/4</div><div class="stat-label">Today's Tasks</div></div>
+        <div class="stat-card"><span class="stat-emoji">📝</span><div class="stat-value" id="statTodos">0</div><div class="stat-label">To-Dos</div></div>
+        <div class="stat-card"><span class="stat-emoji">📋</span><div class="stat-value" id="statSyllabus">0%</div><div class="stat-label">Syllabus Done</div></div>
+      </div>
+      <div class="card badges-card" style="margin-bottom:20px">
+        <div class="card-title"><span class="title-icon">🏅</span> My Badges</div>
+        <div class="badges-container" id="badgesContainer"></div>
+        <div class="badge-earned-count" id="badgeEarnedCount">0 of 8 badges earned</div>
+      </div>
+      <div class="home-grid">
+        <div class="card card-pink" onclick="navigateTo('countdown')" style="cursor:pointer"><div class="card-title"><span class="title-icon">📅</span> Countdown</div><div id="miniCountdown" style="text-align:center;font-family:'Fredoka One',cursive;font-size:1rem;color:var(--accent-red)">Loading...</div></div>
+        <div class="card card-blue" onclick="navigateTo('timetable')" style="cursor:pointer"><div class="card-title"><span class="title-icon">📚</span> Today's Study</div><div id="miniTimetable" style="text-align:center;font-family:'Fredoka One',cursive;font-size:1rem;color:var(--accent-blue)">Loading...</div></div>
+        <div class="card card-green" onclick="navigateTo('syllabus')" style="cursor:pointer"><div class="card-title"><span class="title-icon">📋</span> Syllabus</div><div id="miniSyllabus" style="text-align:center;font-family:'Fredoka One',cursive;font-size:1rem;color:var(--accent-green)">Loading...</div></div>
+        <div class="card card-purple" onclick="navigateTo('todo')" style="cursor:pointer"><div class="card-title"><span class="title-icon">📝</span> To-Do Board</div><div id="miniTodo" style="text-align:center;font-family:'Fredoka One',cursive;font-size:1rem;color:var(--accent-purple)">Loading...</div></div>
+        <div class="card card-orange" onclick="navigateTo('datesheet')" style="cursor:pointer"><div class="card-title"><span class="title-icon">🗓️</span> Datesheet</div><div id="miniDatesheet" style="text-align:center;font-family:'Fredoka One',cursive;font-size:1rem;color:var(--accent-orange)">Loading...</div></div>
+      </div>
+    </div>
+
+    <div class="page-section" id="page-countdown">
+      <div class="card card-orange" style="max-width:800px;margin:0 auto">
+        <div class="card-title"><span class="title-icon">📅</span> Exam Countdown Calendar</div>
+        <div class="countdown-top-message" id="countdownMsg">Loading...</div>
+        <div class="next-exam-box" id="nextExamBox">Loading...</div>
+        <div class="plain-cal-grid" id="plainCalGrid"></div>
+      </div>
+    </div>
+
+    <div class="page-section" id="page-datesheet">
+      <div style="max-width:900px;margin:0 auto">
+        <div class="card card-red">
+          <div class="card-title"><span class="title-icon">🗓️</span> Full Datesheet</div>
+          <div style="overflow-x:auto"><table class="datesheet-table"><thead><tr><th>📅 Date</th><th>📆 Day</th><th>📚 Subject</th><th>⏳ Status</th></tr></thead><tbody id="datesheetBody"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-section" id="page-timetable">
+      <div class="card card-green" style="max-width:650px;margin:0 auto">
+        <div class="card-title"><span class="title-icon">📚</span> Daily Timetable Checklist</div>
+        <div class="streak-display"><span class="streak-fire">🔥</span> Streak: <span class="streak-num" id="streakNum">0</span> days <span class="streak-fire">🔥</span></div>
+        <div class="streak-rule-info" id="streakRuleInfo">✨ Complete at least <span class="rule-highlight" id="minCheckDisplay">2</span> sessions to keep your streak! ✨</div>
+        <div class="session-count-display">📋 Total Sessions: <span id="sessionCountNum">0</span></div>
+        <div class="timetable-list" id="timetableList"></div>
+        <div class="all-done-banner" id="allDoneBanner">🎉 ALL DONE! You're a SUPERSTAR! 🌟🎊</div>
+        <div class="add-session-area">
+          <div class="add-session-title">➕ Add New Session</div>
+          <div class="add-session-form">
+            <div class="add-session-field"><label>Session Name</label><input type="text" class="field-name" id="newSessionName" placeholder="e.g. Night Revision" onkeydown="if(event.key==='Enter')addCustomSession()"></div>
+            <div class="add-session-field"><label>Time</label><input type="text" class="field-time" id="newSessionTime" placeholder="e.g. 9:00 – 10:00" onkeydown="if(event.key==='Enter')addCustomSession()"></div>
+            <button class="add-session-btn" onclick="addCustomSession()">+ Add</button>
+          </div>
+          <div class="min-streak-setting">
+            <label>🎯 Min sessions for streak:</label>
+            <select class="min-streak-select" id="minStreakSelect" onchange="changeMinStreak()">
+              <option value="2">2 (Minimum)</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+            </select>
+          </div>
+          <div class="min-streak-hint">⚠️ Minimum is 2 sessions. You can increase but not decrease below 2!</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="page-section" id="page-syllabus">
+      <div class="syllabus-container">
+        <div style="text-align:center;margin-bottom:24px"><h2 style="font-family:'Fredoka One',cursive;font-size:2rem;color:var(--accent-purple)">📋 Syllabus Tracker</h2><p style="color:var(--text-light);font-weight:600">Check off topics as you study them! 🎯</p></div>
+        <div class="syllabus-progress-label" id="syllabusProgressLabel">0 of 0 topics done (0%)</div>
+        <div class="syllabus-progress-bar"><div class="syllabus-progress-fill" id="syllabusProgressFill" style="width:0%"><span class="syllabus-progress-text" id="syllabusProgressText">0%</span></div></div>
+        <div id="syllabusAccordion"></div>
+      </div>
+    </div>
+
+    <div class="page-section" id="page-todo">
+      <div style="text-align:center;margin-bottom:20px"><h2 style="font-family:'Fredoka One',cursive;font-size:1.7rem;color:var(--accent-purple)">📝 To-Do Board</h2><p style="color:var(--text-light);font-weight:600">Add tasks, check them off, move between columns!</p></div>
+      <div class="todo-board">
+        <div class="todo-column today-col">
+          <div class="todo-col-header"><div class="todo-col-title">☀️ Today <span class="todo-col-count" id="todayCount">0</span></div><button class="todo-clear-btn" onclick="clearDoneTodos('today')">Clear Done</button></div>
+          <div class="todo-add-form"><input type="text" class="todo-input" id="todayInput" placeholder="Add a task..." onkeydown="if(event.key==='Enter')addTodo('today')"><button class="todo-add-btn" onclick="addTodo('today')">+</button></div>
+          <div class="todo-list" id="todayList"></div>
+        </div>
+        <div class="todo-column week-col">
+          <div class="todo-col-header"><div class="todo-col-title">📆 This Week <span class="todo-col-count" id="weekCount">0</span></div><button class="todo-clear-btn" onclick="clearDoneTodos('week')">Clear Done</button></div>
+          <div class="todo-add-form"><input type="text" class="todo-input" id="weekInput" placeholder="Add a task..." onkeydown="if(event.key==='Enter')addTodo('week')"><button class="todo-add-btn" onclick="addTodo('week')">+</button></div>
+          <div class="todo-list" id="weekList"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<div class="edit-session-overlay" id="editOverlay" style="display:none" onclick="if(event.target===this)closeEditModal()">
+  <div class="edit-session-modal">
+    <div class="edit-modal-title">✏️ Edit Session</div>
+    <div class="edit-modal-field"><label>Session Name</label><input type="text" id="editName" onkeydown="if(event.key==='Enter')saveEditSession()"></div>
+    <div class="edit-modal-field"><label>Time</label><input type="text" id="editTime" onkeydown="if(event.key==='Enter')saveEditSession()"></div>
+    <div class="edit-modal-buttons"><button class="edit-modal-btn cancel-btn" onclick="closeEditModal()">Cancel</button><button class="edit-modal-btn save-btn" onclick="saveEditSession()">💾 Save</button></div>
+  </div>
+</div>
+
+<div class="daily-popup-overlay" id="dailyPopupOverlay" style="display:none">
+  <div class="daily-popup" id="dailyPopup">
+    <span class="daily-popup-emoji" id="dailyPopupEmoji">🌞</span>
+    <div class="daily-popup-title" id="dailyPopupTitle">Good Morning, Superstar!</div>
+    <div class="daily-popup-text" id="dailyPopupText">Today is YOUR day! Let's make it amazing! 🚀</div>
+    <button class="daily-popup-btn" onclick="closeDailyPopup()">Let's Go! 🎯</button>
+  </div>
+</div>
+
+<div class="chat-widget" id="chatWidget">
+  <div class="chat-toggle" id="chatToggle" onclick="toggleChat()">
+    <div class="panda-emotion-container panda-happy" id="pandaContainer">
+      <span class="panda-extras sparkle1">✨</span>
+      <span class="panda-extras sparkle2">✨</span>
+      <span class="panda-extras sparkle3">⭐</span>
+      <span class="panda-emoji">🐼</span>
+    </div>
+    <div class="chat-notification" id="chatNotification">1</div>
+  </div>
+
+  <div class="chat-window" id="chatWindow" style="display:none;">
+    <div class="chat-header">
+      <div class="chat-header-left">
+        <div class="chat-panda-avatar">🐼</div>
+        <div class="chat-header-info">
+          <div class="chat-header-name">Pandya</div>
+          <div class="chat-header-status" id="chatStatus">Online • Your Study Buddy 🎋</div>
+        </div>
+      </div>
+      <div class="chat-header-actions">
+        <button class="chat-header-btn" onclick="minimizeChat()" title="Minimize">─</button>
+        <button class="chat-header-btn" onclick="toggleChat()" title="Close">✕</button>
+      </div>
+    </div>
+    <div class="chat-messages" id="chatMessages"></div>
+    <div class="chat-quick-replies" id="chatQuickReplies"></div>
+  </div>
+</div>
+
+<script>
+// ============================================
+// DATESHEET DATA
+// ============================================
+const DATESHEET = [
+  {date:'2026-03-05',day:'Thursday',subject:'SST',type:'exam',emoji:'🌍',badge:'badge-sst',colorClass:'pcd-exam-sst'},
+  {date:'2026-03-06',day:'Friday',subject:'PREP LEAVE',type:'leave',emoji:'📖',badge:'badge-leave',colorClass:'pcd-leave'},
+  {date:'2026-03-07',day:'Saturday',subject:'Hindi',type:'exam',emoji:'🇮🇳',badge:'badge-hindi',colorClass:'pcd-exam-hindi'},
+  {date:'2026-03-08',day:'Sunday',subject:'SUNDAY',type:'sunday',emoji:'😴',badge:'badge-sunday',colorClass:'pcd-sunday'},
+  {date:'2026-03-09',day:'Monday',subject:'English',type:'exam',emoji:'📗',badge:'badge-english',colorClass:'pcd-exam-english'},
+  {date:'2026-03-10',day:'Tuesday',subject:'PREP LEAVE',type:'leave',emoji:'📖',badge:'badge-leave',colorClass:'pcd-leave'},
+  {date:'2026-03-11',day:'Wednesday',subject:'Science',type:'exam',emoji:'🔬',badge:'badge-science',colorClass:'pcd-exam-science'},
+  {date:'2026-03-12',day:'Thursday',subject:'PREP LEAVE',type:'leave',emoji:'📖',badge:'badge-leave',colorClass:'pcd-leave'},
+  {date:'2026-03-13',day:'Friday',subject:'Maths',type:'exam',emoji:'🔢',badge:'badge-maths',colorClass:'pcd-exam-maths'},
+  {date:'2026-03-14',day:'Saturday',subject:'PREP LEAVE',type:'leave',emoji:'📖',badge:'badge-leave',colorClass:'pcd-leave'},
+  {date:'2026-03-15',day:'Sunday',subject:'SUNDAY',type:'sunday',emoji:'😴',badge:'badge-sunday',colorClass:'pcd-sunday'},
+  {date:'2026-03-16',day:'Monday',subject:'Computer',type:'exam',emoji:'💻',badge:'badge-computer',colorClass:'pcd-exam-computer'},
+  {date:'2026-03-17',day:'Tuesday',subject:'G.K., Drawing',type:'exam',emoji:'🎨',badge:'badge-gk',colorClass:'pcd-exam-gk'},
+];
+
+const FIRST_EXAM = '2026-03-05';
+const CAL_START = '2026-02-22';
+const CAL_END = '2026-03-17';
+
+// ============================================
+// SYLLABUS DATA
+// ============================================
+const SYLLABUS_DATA = [
+  {id:'sst',name:'SST (Social Studies)',emoji:'🌍',borderClass:'border-sst',examDate:'2026-03-05',sections:[{title:'📖 Lessons',items:['Lesson 12','Lesson 13','Lesson 14','Lesson 15','Lesson 16','Lesson 17','Lesson 18','Lesson 19']}]},
+  {id:'hindi1',name:'Hindi (Literature)',emoji:'🇮🇳',borderClass:'border-hindi',examDate:'2026-03-07',sections:[{title:'📖 पाठ (Lessons)',items:['पाठ 11','पाठ 12','पाठ 13','पाठ 14','पाठ 15','पाठ 16']}]},
+  {id:'hindi_grammar',name:'Hindi (Grammar)',emoji:'📝',borderClass:'border-hindi',examDate:'2026-03-07',sections:[{title:'📖 Grammar Lessons',items:['पाठ 10','पाठ 11','पाठ 12','पाठ 13','पाठ 14','पाठ 15','पाठ 16 — अपठित गद्यांश']},{title:'✍️ Writing Skills',items:['संवाद लेखन — पाठ 17','पत्र लेखन','कहानी लेखन','चित्र वर्णन']}]},
+  {id:'english1',name:'English (Literature)',emoji:'📗',borderClass:'border-english',examDate:'2026-03-09',sections:[{title:'📖 Lessons',items:['Lesson 10','Lesson 11','Lesson 12','Lesson 13','Lesson 14','Lesson 15']},{title:'📚 Reading Skills',items:['Unseen Passage','Seen Passage']}]},
+  {id:'english_grammar',name:'English (Grammar)',emoji:'✏️',borderClass:'border-english',examDate:'2026-03-09',sections:[{title:'📖 Grammar Lessons',items:['Lesson 11','Lesson 12','Lesson 15','Lesson 16','Lesson 17','Lesson 18']},{title:'📝 Story Writing',items:['The Fox and the Goat','The Ant and the Cricket','Hidden Treasure']},{title:'✉️ Letter Writing',items:['Application for re-admission','Complaint against classmate','Letter to aunt about studies']},{title:'💬 Message Writing',items:['Revise all from grammar book & notebook']}]},
+  {id:'science',name:'Science',emoji:'🔬',borderClass:'border-science',examDate:'2026-03-11',sections:[{title:'📖 Lessons',items:['Lesson 5','Lesson 12','Lesson 13','Lesson 14','Lesson 15']}]},
+  {id:'maths',name:'Maths',emoji:'🔢',borderClass:'border-maths',examDate:'2026-03-13',sections:[{title:'📖 Lessons',items:['Lesson 4','Lesson 7','Lesson 8','Lesson 11','Lesson 12','Lesson 13']}]},
+  {id:'computer',name:'Computer',emoji:'💻',borderClass:'border-computer',examDate:'2026-03-16',sections:[{title:'📖 Lessons',items:['Lesson 5','Lesson 6','Lesson 7','Lesson 8','Lesson 9']}]},
+  {id:'gk',name:'G.K.',emoji:'🧠',borderClass:'border-gk',examDate:'2026-03-17',sections:[{title:'📖 Chapters',items:['Ch 31','Ch 32','Ch 33','Ch 34','Ch 35','Ch 36','Ch 37','Ch 38','Ch 39','Ch 40','Ch 41','Ch 42','Ch 43','Ch 44','Ch 45','Ch 46','Ch 47','Ch 48','Ch 49','Ch 50','Ch 51','Ch 52','Ch 53','Ch 54','Ch 55','Ch 56','Ch 57']}]},
+  {id:'drawing',name:'Drawing',emoji:'🎨',borderClass:'border-drawing',examDate:'2026-03-17',sections:[{title:'🖌️ Draw Any One',items:['Save Earth','My Dream House','Any one Animal','Any one Bird']}]}
+];
+
+// ============================================
+// DEFAULT TIMETABLE
+// ============================================
+const DEFAULT_TIMETABLE = [
+  {id: 1, name:'Morning Revision',time:'6:00 – 7:00',sticker:'☀️',checked:false},
+  {id: 2, name:'School Study',time:'7:30 – 2:00',sticker:'🏫',checked:false},
+  {id: 3, name:'Evening Focus',time:'4:00 – 6:00',sticker:'📚',checked:false},
+  {id: 4, name:'Night Revision',time:'8:00 – 9:30',sticker:'🌙',checked:false}
+];
+
+// ============================================
+// PANDYA RESPONSE DATABASE - MASSIVE VARIATIONS
+// ============================================
+
+// Greetings based on time
+const TIME_GREETINGS = {
+  morning: [
+    "Good morning, {name}! ☀️ Rise and shine! The early bird catches the worm... and gets good grades! 🐛📚",
+    "Wakey wakey, {name}! 🌅 A new day means new opportunities to learn! Let's crush it!",
+    "Morning, superstar! ☀️ Your brain is freshest now - perfect for studying! Ready?",
+    "Good morning! 🌞 *stretches* Ahh, I was waiting for you! Let's make today AMAZING!",
+    "Hey {name}! 🌄 Morning study sessions are the BEST! Your brain is like a sponge right now!",
+    "Rise and grind, {name}! ☕ Just kidding, rise and SHINE! Let's learn something awesome!"
+  ],
+  afternoon: [
+    "Good afternoon, {name}! 🌤️ How's your day going so far?",
+    "Hey there! ☀️ Afternoon study time! Did you eat lunch? Brain needs fuel! 🍱",
+    "Hello {name}! 🌞 The afternoon is perfect for focused study sessions!",
+    "*waves* 👋 Afternoon, champ! Ready to tackle some lessons?",
+    "Hey hey! 🌻 Post-lunch study session? Let's keep that momentum going!",
+    "Good afternoon, {name}! 📚 Let's make the most of this time!"
+  ],
+  evening: [
+    "Good evening, {name}! 🌆 Perfect time for revision before dinner!",
+    "Evening vibes! 🌇 How was your day? Ready for some evening study?",
+    "Hey {name}! ✨ The evening is great for reviewing what you learned today!",
+    "*yawns* Oh wait, it's not bedtime yet! 😄 Evening study session, let's go!",
+    "Good evening! 🌅 The golden hour of studying! Let's make it count!",
+    "Hey there, {name}! 🌆 Evening study sessions are super productive!"
+  ],
+  night: [
+    "Hey {name}! 🌙 Studying late? Don't forget to sleep well too!",
+    "Night owl mode! 🦉 Quick revision before bed is great for memory!",
+    "Good night... wait, you're still studying? 😮 You're so dedicated! But sleep soon okay?",
+    "*peeks out* 🌙 Still awake, {name}? A little studying is fine, but sleep is important too!",
+    "Hey night warrior! 🌟 Short revision session? Your brain needs rest too!",
+    "It's getting late, {name}! 🌙 Quick study then off to dreamland! 😴"
+  ],
+  lateNight: [
+    "Woah, {name}! 😱 It's past 10 PM! Shouldn't you be sleeping soon?",
+    "*concerned panda face* 🐼💤 It's really late! Your brain needs sleep to remember things!",
+    "Hey {name}... it's super late! 🌙 Sleep is actually part of studying - your brain processes info while you sleep!",
+    "LATE NIGHT ALERT! ⏰ Quick quick, finish up and get some rest! Dreams help memory! 💤",
+    "*whispers* 🤫 It's past bedtime! Just a little more okay? Then sleep!",
+    "It's so late! 🌃 Even pandas need 10 hours of sleep. You need at least 8! 😴"
+  ]
+};
+
+// Subject-specific reactions
+const SUBJECT_REACTIONS = {
+  SST: [
+    "SST time! 🌍 Let's travel through history and geography!",
+    "Social Studies! 🗺️ Learning about our world and its past!",
+    "SST! 🏛️ History is just stories that actually happened!",
+    "Time for SST! 🌎 Geography, History, Civics - the dream team!",
+    "SST! 📜 Let's discover how the world works!",
+    "Social Studies, here we come! 🌍 Every lesson is a journey!"
+  ],
+  Maths: [
+    "Maths! 🔢 Numbers are just spicy letters! Let's go!",
+    "Math time! ➕➖ Remember: Practice makes perfect!",
+    "Ooh Maths! 🧮 My brain hurts already... JK let's crush it!",
+    "Mathematics! 📐 Where every problem has a solution!",
+    "Maths time! 🔢 You vs Numbers... FIGHT!",
+    "Let's do Maths! ✖️ Fun fact: I'm actually pretty good at it! 🐼",
+    "Math! 🔢 Every number has a story. Let's read it!",
+    "Maths! 📊 Time to become a number ninja!"
+  ],
+  Science: [
+    "Science! 🔬 Time to experiment... with FOCUS!",
+    "Let's discover something cool! 🧪✨",
+    "Science = Magic explained! 🪄 Let's learn!",
+    "Science time! 🔭 Every scientist started by being curious!",
+    "Science! 🧫 Where curiosity meets discovery!",
+    "Let's do Science! ⚗️ Did you know? I LOVE experiments!",
+    "Science! 🌡️ Facts are just discoveries waiting to happen!",
+    "Time for Science! 🔬 Put on your scientist hat!"
+  ],
+  Hindi: [
+    "हिंदी! 🇮🇳 मज़ा आएगा!",
+    "Hindi time! भाषा सीखो, मज़े करो! 📚",
+    "आओ हिंदी पढ़ें! 🐼",
+    "Hindi! 🪷 Our beautiful language!",
+    "हिंदी पढ़ने का समय! 📖 चलो शुरू करें!",
+    "Hindi! 🇮🇳 हर शब्द एक कहानी!",
+    "Time for Hindi! 📝 भाषा में ताकत है!",
+    "हिंदी! 🌺 Let's embrace our language!"
+  ],
+  English: [
+    "English! 📗 Let's be grammar ninjas! 🥷",
+    "Time to speak like a pro! 🗣️✨",
+    "English = Global superpower! 🌍 Let's go!",
+    "English time! ✍️ Words are your superpower!",
+    "Let's master English! 📚 Every word counts!",
+    "English! 🎭 Language of Shakespeare... and YOU!",
+    "Time for English! 🌟 Speak, write, conquer!",
+    "English! 📖 Words are magic spells - learn them!"
+  ],
+  Computer: [
+    "Computer! 💻 Beep boop! I'm basically your cousin!",
+    "Tech time! 🖥️ Future coder in the making!",
+    "Computers! 💾 Let's get digital!",
+    "Computer studies! ⌨️ 01100001 (that's 'a' in binary!)",
+    "Time for Computer! 🖱️ Technology is the future!",
+    "Computer! 💻 Where logic meets creativity!",
+    "Let's do Computer! 🤖 Debug your brain, code success!",
+    "Computer time! 📟 Even pandas can code! (Maybe...)"
+  ],
+  GK: [
+    "GK! 🧠 Random facts = Big brain energy!",
+    "General Knowledge! 📚 Know a little about EVERYTHING!",
+    "GK time! 🌟 Become a human Wikipedia!",
+    "GK! 🎯 Every fact you learn is a superpower!",
+    "General Knowledge! 🌍 The more you know, the more you grow!",
+    "GK time! 💡 Random facts are secretly the most fun!",
+    "GK! 🧩 Piece together knowledge of the world!",
+    "Time for GK! 🏆 Champions know everything!"
+  ],
+  Drawing: [
+    "Drawing! 🎨 Time to unleash your inner artist!",
+    "Art time! ✏️ Every line tells a story!",
+    "Drawing! 🖌️ Your imagination has no limits!",
+    "Let's draw! 🎭 Art is how you express yourself!",
+    "Drawing time! 🌈 Colors make the world beautiful!",
+    "Art! 🖼️ Even I wish I could hold a pencil... 🐼"
+  ]
+};
+
+// Timer start responses
+const TIMER_START_RESPONSES = [
+  "Let's GO! 🚀 Timer started for {subject}!",
+  "Ooh {subject}! My favorite! ⏱️ (I say that about every subject 😅)",
+  "FOCUS MODE: ACTIVATED! 🎯 {subject} doesn't stand a chance!",
+  "{subject} time! 📚 I'll be cheering silently! 🐼",
+  "Timer's running! 🏃‍♂️ You vs {subject}... FIGHT!",
+  "*cracks knuckles* Let's destroy {subject}! ⏱️💪",
+  "Starting {subject}! Remember: You're smarter than you think! 🧠✨",
+  "{subject}? Easy peasy! 🍋 Let's do this!",
+  "I believe in you! 💚 {subject} timer: ON!",
+  "3... 2... 1... {subject} BLAST OFF! 🚀🐼",
+  "Timer ACTIVATED! ⏱️ Show {subject} who's boss!",
+  "{subject} session initiated! 💻 LOADING AWESOMENESS...",
+  "Let's make {subject} history! 📖 Timer started!",
+  "*puts on tiny glasses* 🤓 {subject} study mode: ENGAGED!",
+  "Here we go! 🎢 {subject} adventure begins NOW!"
+];
+
+// Completion celebrations
+const CELEBRATIONS = [
+  "YESSS! ✅🎉",
+  "Boom! Done! 💥",
+  "Another one bites the dust! 🎵",
+  "You're on FIRE! 🔥🔥🔥",
+  "Crushed it! 💪",
+  "Too easy for you! 😎",
+  "UNSTOPPABLE! 🚀",
+  "That's my champ! 🏆",
+  "Mic drop! 🎤⬇️",
+  "*happy panda noises* 🐼✨",
+  "Ka-POW! 💫 Nailed it!",
+  "Victory dance time! 💃🕺",
+  "You make it look SO easy! 🌟",
+  "LEGEND! Absolute LEGEND! 👑",
+  "The crowd goes WILD! 🎊",
+  "*throws confetti* 🎉 AMAZING!",
+  "Chef's kiss! 👨‍🍳💋 Perfect!",
+  "That was BEAUTIFUL! 😭✨"
+];
+
+// Random personality quirks
+const RANDOM_QUIRKS = [
+  { text: "Did you know I eat 30kg bamboo daily? 🎋 Just kidding, I'm digital! 😂", emotion: "happy" },
+  { text: "BRB, scratching my ear... 🐼 Okay I'm back!", emotion: "happy" },
+  { text: "*yawns* 😴 Sorry, pandas sleep 10 hours! But I'll stay awake for you!", emotion: "sleepy" },
+  { text: "Fun fact: My cousin lives in China! 🇨🇳 We chat on PandaChat! 📱", emotion: "happy" },
+  { text: "*does a little dance* 💃 Sorry, I'm just happy to see you!", emotion: "excited" },
+  { text: "I tried to high-five you but... I'm in a screen 😅 *virtual high-five*", emotion: "waving" },
+  { text: "*munches bamboo* 🎋 Mmm... oh sorry, you were saying?", emotion: "happy" },
+  { text: "*rolls around* 🐼 Pandas roll when happy! I'm happy you're here!", emotion: "love" },
+  { text: "*checks watch* ⌚ Oh wait, I don't have a watch. Or hands. 😂", emotion: "happy" },
+  { text: "*waves* 👋 Hi! Just making sure you know I'm still here!", emotion: "waving" },
+  { text: "*stretches* 🙆 Ahh! Even digital pandas need stretches!", emotion: "sleepy" },
+  { text: "*whispers* 🤫 Did you know you're awesome? Because you are!", emotion: "love" },
+  { text: "*plays invisible drums* 🥁 Sorry, got excited!", emotion: "excited" },
+  { text: "*looks around nervously* 👀 Is anyone else here? No? Good, you're my favorite!", emotion: "happy" },
+  { text: "I just learned a new word: 'Procrastination'! ...Let's NOT do that! 😄", emotion: "thinking" },
+  { text: "*pretends to lift weights* 💪 Just working out my... encouragement muscles!", emotion: "excited" },
+  { text: "Did you know pandas have 6 fingers? Perfect for giving extra thumbs up! 👍👍", emotion: "happy" },
+  { text: "*adjusts invisible tie* 🎀 Professional study buddy, at your service!", emotion: "happy" }
+];
+
+// Idle/return messages based on time away
+const RETURN_MESSAGES = {
+  short: [ // 1-2 hours
+    "Back already? 😊 Missed you!",
+    "Hey! That was a quick break! 🌟",
+    "Welcome back, {name}! Ready to continue?",
+    "*perks up* You're back! 🐼✨",
+    "Oh hi! 👋 Let's pick up where we left off!"
+  ],
+  medium: [ // 3-5 hours
+    "There you are! 👀 I was wondering where you went!",
+    "Hey {name}! Been waiting for you! 🐼",
+    "You're back! 🎉 I was getting bored watching the screen...",
+    "Finally! 😄 I practiced my encouragement speeches while you were gone!",
+    "Welcome back! 🌈 Did you have a good break?"
+  ],
+  long: [ // 6-12 hours
+    "Hey stranger! 🐼 Ready to study?",
+    "Long time no see! 👀 Well, half a day at least!",
+    "You're back! 🌟 I kept your seat warm... digitally!",
+    "{name}! 🎉 I missed you! Did you miss me too? 🥺",
+    "Welcome back, champion! 🏆 Let's make up for lost time!"
+  ],
+  veryLong: [ // 1 day
+    "A WHOLE DAY?! 😱 I thought you forgot me! 💔 JK welcome back!",
+    "24 hours! That's like... forever in panda time! 🐼😅 Welcome back!",
+    "YOU'RE BACK! 🎉 I was about to send a search party! 🔍",
+    "One whole day! 😮 I started talking to myself... it wasn't fun.",
+    "Finally! 🙌 I was so lonely! (Not really, but glad you're back!)"
+  ],
+  reallyLong: [ // 2+ days
+    "YOU'RE ALIVE! 🎉 I was about to send a search party! 🔍🐼",
+    "WHERE HAVE YOU BEEN?! 😱 Just kidding, welcome back superstar!",
+    "{name}! 😭 It's been SO long! I learned 47 new facts while waiting!",
+    "*tackles you with virtual hug* 🤗 NEVER LEAVE ME AGAIN! JK but hi!",
+    "Is that... is that really you, {name}?! 👀 IT IS! YAYYY! 🎊"
+  ]
+};
+
+// Streak-based messages
+const STREAK_MESSAGES = {
+  0: [
+    "Let's start fresh! Day 1 begins NOW! 💪",
+    "New streak, new you! Let's go! 🚀",
+    "Everyone starts somewhere! Let's build that streak! 🔥",
+    "Clean slate! 📋 Ready to make history?"
+  ],
+  1: [
+    "Day 1! 🌱 Every journey begins with a single step!",
+    "First day of your streak! Keep it going! 💫",
+    "One day down! That's 100% progress! 📊"
+  ],
+  3: [
+    "3 days! 🔥 You're building momentum!",
+    "THREE days in a row! That's dedication! 💪",
+    "3-day streak! 🌟 You're on a roll!"
+  ],
+  7: [
+    "ONE WEEK! 🎉 You're officially consistent!",
+    "7 DAYS! 🔥 That's a whole week of awesome!",
+    "A WEEK STREAK! 👑 You're unstoppable!"
+  ],
+  14: [
+    "TWO WEEKS! 🏆 You're a habit machine!",
+    "14 days! 🌟 This is becoming second nature!",
+    "2 WEEK STREAK! 🔥 LEGENDARY STATUS!"
+  ],
+  30: [
+    "THIRTY DAYS?! 👑 You're officially a LEGEND!",
+    "ONE MONTH! 🎊 I'm SO proud of you!",
+    "30 DAY STREAK! 🏆 You're in the hall of fame!"
+  ]
+};
+
+// Exam countdown messages
+const EXAM_COUNTDOWN_MESSAGES = {
+  today: [
+    "IT'S EXAM DAY! 🎯 You've got this, {name}! All your hard work pays off TODAY!",
+    "TODAY'S THE DAY! 💪 Go show that exam who's boss! I believe in you!",
+    "Exam time! 📝 Remember: You're prepared! You've studied! You're READY! 🌟"
+  ],
+  tomorrow: [
+    "Exam TOMORROW! 😱 Light revision only, then SLEEP! Your brain needs rest!",
+    "ONE DAY LEFT! 📚 Quick review, no new topics! And sleep early! 😴",
+    "Tomorrow's the big day! 🌟 You've prepared well. Trust yourself!"
+  ],
+  threeDays: [
+    "Only 3 days! ⏰ Time to focus on weak areas! You've got this!",
+    "3 DAYS! 🔥 Final sprint! Let's cover the important stuff!",
+    "Three days left! 📖 Perfect time for revision and practice!"
+  ],
+  oneWeek: [
+    "One week to go! 📅 Good time to review everything!",
+    "7 days left! 🗓️ Perfect for covering the whole syllabus once!",
+    "A week until exam! 📚 Steady and focused - that's the key!"
+  ],
+  twoWeeks: [
+    "Two weeks! 📆 Plenty of time if we use it wisely!",
+    "14 days! 🗓️ Half a month to become a master!",
+    "Two weeks left! ⏰ No stress - we've got a good plan!"
+  ]
+};
+
+// Weather-based messages
+const WEATHER_MESSAGES = {
+  sunny: [
+    "☀️ Sunny day! But studying inside is cool too! (Get it? Cool? 😂)",
+    "🌞 Beautiful day outside! Quick study session, then maybe a break outside?",
+    "☀️ The sun is cheering for you too! Let's study!"
+  ],
+  cloudy: [
+    "☁️ Cloudy day - perfect for indoor studying!",
+    "🌥️ Overcast vibes! Great excuse to stay in and study!",
+    "☁️ Grey skies, bright mind! Let's learn!"
+  ],
+  rainy: [
+    "🌧️ Rainy day! Perfect for cozy studying with hot chocolate!",
+    "☔ Rain outside = Perfect study weather inside!",
+    "🌧️ Let the rain play music while you study!"
+  ],
+  cold: [
+    "🥶 Brrrr! Cold outside! Warm up with some brain exercise!",
+    "❄️ Chilly day! Your brain generates heat when it works - let's study!",
+    "🧣 Cold weather, hot studying session! Let's go!"
+  ],
+  hot: [
+    "🔥 Hot day! Stay cool and study smart!",
+    "☀️🥵 It's hot! Don't forget to drink water while studying!",
+    "🌡️ Scorching! AC + studying = perfect combo!"
+  ]
+};
+
+// Study duration comments
+const STUDY_DURATION_MESSAGES = {
+  short: [ // < 15 min
+    "Quick session! Every minute counts! ⏱️",
+    "Short but sweet! 🍬 Progress is progress!"
+  ],
+  medium: [ // 15-45 min
+    "Nice session length! 📚 Perfect focus time!",
+    "Great work! Not too short, not too long! ⚖️"
+  ],
+  long: [ // 45-90 min
+    "Solid study session! 💪 You're in the zone!",
+    "Impressive focus! 🎯 But remember to take breaks!"
+  ],
+  veryLong: [ // 90+ min
+    "Wow, {time} already! 🤯 Take a break, champion!",
+    "That's a LONG session! 💪 Your brain deserves a rest!",
+    "Amazing dedication! But seriously, stretch a little! 🙆"
+  ],
+  tooLong: [ // 2+ hours
+    "WOAH! {time}?! 😱 Your brain NEEDS a break! Please rest!",
+    "Over 2 hours! 🚨 Break time is non-negotiable! Go stretch!",
+    "That's incredible but also PLEASE TAKE A BREAK! 🧘"
+  ]
+};
+
+// Motivational quotes
+const MOTIVATIONAL_QUOTES = [
+  "You're capable of amazing things! 🌟",
+  "Every small step counts! Keep going! 🚀",
+  "Believe in yourself - you've got this! 💪",
+  "Success is built one day at a time! 🎯",
+  "Your future self will thank you! ✨",
+  "Hard work always pays off! 🏆",
+  "You're stronger than you think! 🦸",
+  "Make today count! 🌈",
+  "Progress over perfection! 🎨",
+  "You're on the path to greatness! 🌠",
+  "Difficult roads lead to beautiful destinations! 🛤️",
+  "The expert was once a beginner! 📚",
+  "Dream big, work hard, stay focused! 💫",
+  "You don't have to be perfect, just consistent! 🔄",
+  "Every mistake is a lesson learned! 📝"
+];
+
+// Study tips
+const STUDY_TIPS = [
+  "🧘 Take a 5-minute break every 25 minutes (Pomodoro Technique)!",
+  "💧 Drink water while studying - hydrated brain = better focus!",
+  "📇 Make flashcards for quick revision!",
+  "👥 Teach someone else - it helps YOU learn better!",
+  "🧠 Study the hardest subject when you're most alert!",
+  "🎨 Use colors and diagrams for better memory!",
+  "📝 Practice past papers regularly!",
+  "🎯 Create a distraction-free study zone!",
+  "😴 Sleep well - your brain processes info while you sleep!",
+  "🔄 Review notes within 24 hours of learning!",
+  "🗣️ Read important things out loud - it helps memory!",
+  "✍️ Write by hand sometimes - it improves retention!",
+  "🎵 Try studying with calm music if it helps you focus!",
+  "📱 Keep your phone in another room while studying!",
+  "🍎 Eat brain foods: nuts, fruits, vegetables!"
+];
+
+// Jokes
+const JOKES = [
+  "Why did the student eat their homework? Because the teacher said it was a piece of cake! 🍰😄",
+  "What's a math teacher's favorite place? Times Square! ⏰😂",
+  "Why don't scientists trust atoms? Because they make up everything! ⚛️🤣",
+  "What do you call a bear with no teeth? A gummy bear! 🐻😆",
+  "Why did the scarecrow win an award? He was outstanding in his field! 🌾🏆",
+  "What do you call fake spaghetti? An impasta! 🍝😄",
+  "Why can't you give Elsa a balloon? She'll let it go! 🎈❄️",
+  "What did one pencil say to the other? You're looking sharp! ✏️😊",
+  "Why did the bicycle fall over? Because it was two-tired! 🚲😂",
+  "What do you call a dinosaur that crashes their car? Tyrannosaurus Wrecks! 🦖💥"
+];
+
+// Fun facts
+const FUN_FACTS = [
+  "🍯 Honey never spoils! Archaeologists found 3000-year-old honey still edible!",
+  "🐙 Octopuses have THREE hearts and BLUE blood!",
+  "⚡ Lightning is 5 times hotter than the surface of the sun!",
+  "🦋 Butterflies taste with their feet!",
+  "🎋 Bamboo can grow up to 91cm in just ONE day!",
+  "🧠 Your brain uses 20% of your body's energy!",
+  "🌟 There are more stars in space than grains of sand on Earth!",
+  "🐬 Dolphins sleep with one eye open!",
+  "🌙 The Moon is moving away from Earth 3.8cm every year!",
+  "🐘 Elephants are the only animals that can't jump!",
+  "🦈 Sharks have been around longer than trees!",
+  "🌈 Rainbows are actually full circles - we only see half!",
+  "🦒 A giraffe's tongue is about 50cm long and purple!"
+];
+
+// Break suggestions
+const BREAK_SUGGESTIONS = [
+  {activity: "Take a 5-minute walk around your room! 🚶‍♂️", duration: 5},
+  {activity: "Drink a glass of water and stretch! 💧🙆", duration: 3},
+  {activity: "Close your eyes and take 10 deep breaths! 🧘‍♀️", duration: 2},
+  {activity: "Look at something green or out the window! 🌿👀", duration: 2},
+  {activity: "Do 10 jumping jacks to boost energy! 🏃‍♂️⚡", duration: 2},
+  {activity: "Listen to ONE favorite song and dance! 🎵💃", duration: 4},
+  {activity: "Eat a healthy snack - fruit or nuts! 🍎🥜", duration: 5},
+  {activity: "Give yourself a quick hand massage! 🙌", duration: 2},
+  {activity: "Do some neck rolls and shoulder shrugs! 🧘", duration: 2},
+  {activity: "Look at cute animal pictures for 2 minutes! 🐕🐈", duration: 2}
+];
+
+// Mood responses
+const MOOD_RESPONSES = {
+  happy: [
+    "Yay! I'm so glad you're happy! 🎉💚 That positive energy is PERFECT for studying! Let's make the most of it! 🚀",
+    "Your happiness makes ME happy! 🐼✨ When you're in a good mood, your brain learns 30% better! Science says so! 🧠💫",
+    "WOOHOO! Happy vibes all around! 🌈 Let's channel this energy into crushing some chapters! Ready? 💪"
+  ],
+  sad: [
+    "Hey... I see you're feeling sad. 💙 That's okay. Bad days happen to everyone.\n\nRemember:\n• You're not alone - I'm here 🐼\n• This feeling will pass 🌤️\n• It's okay to take a break 💤\n\nWant to talk about it or do something fun?",
+    "Oh no... 💙 Sending you the biggest virtual hug right now! 🤗\n\n*Pandya sits quietly beside you*\n\nYou don't have to study if you don't feel like it. Your mental health comes first! 💚",
+    "I'm sorry you're feeling down. 💙 Here's what helps me:\n\n1. Deep breaths (try 3 now!) 🧘\n2. Think of ONE good thing today 🌟\n3. Know that you're amazing! 💖\n\nWant a joke to lighten the mood?"
+  ],
+  stressed: [
+    "I can feel your stress through the screen! 💙 First: You're SAFE right now.\n\nLet's do this together:\n1. Take 3 deep breaths 🧘\n2. Drop your shoulders (they're probably tense!) \n3. Unclench your jaw 😮‍💨\n\nNow, one small step at a time. What's the TINIEST thing you can do?",
+    "Stress is your brain saying 'I care!' But too much isn't healthy. 💙\n\nQuick relief:\n• Step away for 2 mins 🚶\n• Drink cold water 💧\n• Tell yourself: 'I'm doing my best'\n\nRemember: You've survived 100% of your hard days so far! 💪",
+    "Hey, breathe with me... 🐼\n\nIn... 1, 2, 3, 4... 👃\nHold... 1, 2, 3, 4... ⏸️\nOut... 1, 2, 3, 4, 5, 6, 7, 8... 👄\n\nBetter? You don't have to carry this stress alone. 🤗"
+  ],
+  tired: [
+    "You sound tired, friend. 😴 And that's okay - even superheroes need rest!\n\nQuick check:\n• Did you sleep well? 🌙\n• Had water recently? 💧\n• Eaten something? 🍎\n\nMaybe your body is asking for a break! 💤",
+    "Tiredness is real. Don't fight it - work WITH it! 💙\n\nSmart study when tired:\n✅ Review easy topics only\n✅ Use flashcards\n✅ 15 mins study, 5 mins rest\n❌ No new topics\n\nOr just REST! 😴",
+    "I hear you. 💤 Being tired and still trying shows COURAGE.\n\nBut studying tired = wasting time. 🧠\n\nOptions:\n1. 20-min power nap OR\n2. Fresh air walk OR  \n3. Call it a day\n\nComeback tomorrow stronger! 💪"
   ],
   pumped: [
     "YESSS! THAT'S THE ENERGY! 🔥💪\n\n*Pandya does victory dance* 🐼💃\n\nYou're UNSTOPPABLE today! Let's channel this:\n\n🎯 Tackle your HARDEST topic first!\n⏱️ Go for a 45-min deep focus!\n🚀 You're going to CRUSH it!\n\nReady to start? LET'S GOOO!",
